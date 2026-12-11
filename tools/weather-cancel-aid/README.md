@@ -47,6 +47,18 @@ Add your park as another JSON under `venues/` and open a PR.
 Sacramento-valley storm day (Flood Advisory + Wind Advisory):  
 [`examples/2026-11-18-sacramento-valley-storm.md`](examples/2026-11-18-sacramento-valley-storm.md)
 
+## Open-hours call (hour by hour)
+
+`open_hours_call.py` scores one festival day over its open hours only, using the NWS hourly gridpoint data (rain chance, rain amount, wind, gusts, thunder) plus alerts. Rain before opening or after closing doesn't count. Returns `RUN`, `WATCH`, `CANCEL` or `NO FORECAST YET`.
+
+```bash
+python3 open_hours_call.py --venue venues/eglny-elk-grove.json --date 2027-02-13 \
+  --policy policy.open-hours.example.json --save-raw runs/raw.json
+python3 open_hours_call.py --replay runs/raw.json --date 2027-02-13 --policy your-policy.json
+```
+
+Thresholds: [`policy.open-hours.example.json`](policy.open-hours.example.json). Fork it for your venue.
+
 ## Agent use
 
 After `git clone https://github.com/cPALSs/festival.git`:

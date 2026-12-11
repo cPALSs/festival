@@ -1,0 +1,16 @@
+{
+  "id": "open-hours-example-v1",
+  "status": "example",
+  "notes": "Example thresholds for open_hours_call.py. Fork and tune for your venue, fire authority and insurance. Humans make the call.",
+  "open_hours_local": ["10:00", "18:00"],
+  "watch_fraction": 0.75,
+  "cancel_if_any": {
+    "rain_chance_pct_min_with_gust": 70,
+    "gust_mph_min_with_rain": 25,
+    "open_hours_rain_inches_min": 0.5,
+    "sustained_wind_mph_min": 25,
+    "gust_mph_min": 40,
+    "nws_products": ["Flood Watch", "Wind Advisory", "Thunderstorm"]
+  },
+  "ignore_rain_outside_open_hours": true
+}
