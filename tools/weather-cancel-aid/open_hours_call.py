@@ -18,6 +18,7 @@ Policy JSON (see policy.open-hours.example.json):
   open_hours_local        ["10:00", "18:00"]
   cancel_if_any           thresholds; any one met in open hours means CANCEL
   watch_fraction          a reading at this share of a cancel line means WATCH (default 0.75)
+  cancel_if_any.rain_gust_min_hours      open hours that must meet the rain+gust pair (default 1)
   cancel_if_any.thunder_chance_pct_min   NWS thunder chance that counts as thunder (default 15)
 """
 
@@ -199,8 +200,12 @@ def score(raw: dict, day: date, policy: dict, tz: str) -> dict[str, Any]:
                if (r["rain_chance_pct"] or 0) >= pmin and (r["gust_mph"] or 0) >= gmin]
         near = [r["hour_local"] for r in rows
                 if (r["rain_chance_pct"] or 0) >= pmin * frac and (r["gust_mph"] or 0) >= gmin * frac]
-        if hit:
+        need = int(c.get("rain_gust_min_hours", 1))
+        if len(hit) >= need:
             cancel.append(f"Rain chance {pmin}%+ with gusts {gmin}+ mph at {', '.join(hit)}")
+        elif hit:
+            watch.append(f"Rain chance {pmin}%+ with gusts {gmin}+ mph at {', '.join(hit)} "
+                         f"(under the {need}-hour line)")
         elif near:
             watch.append(f"Rain chance and gusts close to the cancel line at {', '.join(near)}")
 
