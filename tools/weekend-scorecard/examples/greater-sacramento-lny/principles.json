@@ -91,7 +91,7 @@
     },
     "three_day": {
       "label": "3-day holiday weekend",
-      "principle": "MLK Day and Presidents Day weekends score lower (2): families travel. Flip it if your crowd stays local and the free Monday helps",
+      "principle": "MLK Day and Presidents Day weekends score 2, assuming families travel. Evidence is thin (EGLNY 2026 drew 5–6K on Presidents Day weekend), so weight 0 by default until a holiday vs non-holiday attendance comparison sets the direction",
       "voice": "Festival director",
       "source": "decision engine F7 (holiday-travel weekends)",
       "status": "proposed",
@@ -127,7 +127,7 @@
       "superbowl": 1,
       "sb_product": 0,
       "valentine_product": 0,
-      "three_day": 1,
+      "three_day": 0,
       "school": 1,
       "weather": 1
     },
@@ -143,7 +143,7 @@
       "superbowl": 1,
       "sb_product": 0,
       "valentine_product": 0,
-      "three_day": 1,
+      "three_day": 0,
       "school": 1,
       "weather": 1
     },
@@ -159,7 +159,7 @@
       "superbowl": 1,
       "sb_product": 0,
       "valentine_product": 0,
-      "three_day": 1,
+      "three_day": 0,
       "school": 1,
       "weather": 1
     },
@@ -169,7 +169,7 @@
       "mardi_gras": 1,
       "sb_product": 0,
       "valentine_product": 0,
-      "three_day": 1,
+      "three_day": 0,
       "school": 2,
       "weather": 1
     }

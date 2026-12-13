@@ -24,7 +24,7 @@ Each candidate weekend, from two weeks before Tết to three weeks after, gets a
 | Precedent | Weekends where the region's LNY / Chinese New Year celebrations have historically landed |
 | LNY competition | Less competing draw from other Lunar New Year events that weekend (attendance, not event counts). Pulls against precedent |
 | Mardi Gras competition | Away from the weekend before Fat Tuesday and from the local Mardi Gras parade (or its usual window when the date isn't out) |
-| 3-day holiday weekend | Not MLK Day or Presidents Day weekend, when families travel |
+| 3-day holiday weekend | Not MLK Day or Presidents Day weekend, if families travel. Weight 0 by default: the evidence is thin |
 | Dry odds | Lower wet-weekend rate for that week of the year |
 | School / exams | Clear of SAT/ACT and known exam weekends |
 
