@@ -1,0 +1,92 @@
+{
+  "about": "Other Greater Sacramento Mid-Autumn events, names exactly as on the GLF season calendar (greatlantern.com, data/season-events.json). A year with no known date is projected moon-relative from the latest year we have, and counts half.",
+  "maf_days": {
+    "2026": "2026-09-25",
+    "2027": "2027-09-15"
+  },
+  "events": [
+    {
+      "name": "Autumn Moon Festival",
+      "host": "Asian Resources, Inc. (ARI)",
+      "draw": "small",
+      "dates": {
+        "2026": "2026-09-24",
+        "2027": "2027-09-09"
+      }
+    },
+    {
+      "name": "Mid-Autumn Festival",
+      "host": "California Is My Home",
+      "elk_grove": true,
+      "draw": "medium",
+      "dates": {
+        "2026": "2026-09-20",
+        "2027": "2027-09-19"
+      }
+    },
+    {
+      "name": "Mid-Autumn Noodle Festival",
+      "host": "Asian Resources, Inc. (ARI)",
+      "draw": "small",
+      "dates": {
+        "2027": "2027-09-24"
+      }
+    },
+    {
+      "name": "Mid-Autumn Community Festival",
+      "host": "Riverside United Methodist Church",
+      "draw": "small",
+      "dates": {
+        "2026": "2026-09-12"
+      }
+    },
+    {
+      "name": "Asian Fest + Music Fest",
+      "host": "CAAPS",
+      "draw": "large",
+      "dates": {
+        "2026": "2026-09-19"
+      }
+    },
+    {
+      "name": "Harvest Moon Festival",
+      "host": "JSSCC + CSUS Asian Studies",
+      "draw": "small",
+      "dates": {
+        "2026": "2026-09-20"
+      }
+    },
+    {
+      "name": "APIDA Night Lights — Illuminating the Hive",
+      "host": "Sac State APIDA Center",
+      "draw": "medium",
+      "dates": {
+        "2026": "2026-09-21"
+      }
+    },
+    {
+      "name": "4th Annual Autumn Moon Movie Night",
+      "host": "Assemblymember Stephanie Nguyen",
+      "draw": "medium",
+      "dates": {
+        "2026": "2026-09-26"
+      }
+    },
+    {
+      "name": "Chu Niên 13 & Mid-Autumn Moon Festival",
+      "host": "GĐPT Thiền Tôn",
+      "draw": "small",
+      "dates": {
+        "2026": "2026-09-27"
+      }
+    },
+    {
+      "name": "Tết Trung Thu",
+      "host": "Đoàn Kitô Vua Sacramento",
+      "draw": "small",
+      "dates": {
+        "2026": "2026-10-03"
+      }
+    }
+  ]
+}

@@ -34,3 +34,11 @@ MLK and Presidents Day weekends are filled in for any year. Season entries overr
 - HTML: one self-contained page with a year switcher, a weight slider per factor, presets, and notes on hover.
 
 Scales are proposals. Weights are a judgment call; the page exists so people can see each other's.
+
+## Mid-Autumn variant
+
+`"kind": "mid-autumn"` in `principles.json` loads `mid_autumn.py`: Saturday-only candidates around Mid-Autumn Day
+(`maf_day` in the season JSON), scored on moon proximity, moon in the sky during lantern hours, lantern time after
+civil dusk, afternoon heat (`climate.json` → `heat_2_9pm_by_mmdd`), Mid-Autumn peers (`peers.json`, projected
+moon-relative when a year's date isn't known), the Giant Pumpkin Festival and Labor Day. Example:
+`examples/greater-sacramento-mid-autumn/`.

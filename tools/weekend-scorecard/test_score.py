@@ -1,3 +1,5 @@
+import json
+from pathlib import Path
 import unittest
 from datetime import date
 from score import score_weekend, total
@@ -52,6 +54,20 @@ class T(unittest.TestCase):
         s29 = {"lny": "2029-02-13", "offsets": []}
         self.assertEqual(score_weekend(-1, s29)[1]["mardi_gras"], 2)   # Feb 10, 2029: before Fat Tuesday Feb 13
         self.assertEqual(score_weekend(1, s29)[1]["mardi_gras"], 2)    # Feb 24: City of Trees window
+    def test_mid_autumn(self):
+        import mid_autumn as m
+        cfg = Path(__file__).parent / "examples" / "greater-sacramento-mid-autumn"
+        season = json.loads((cfg / "mid-autumn-2027.json").read_text())
+        peers = m.load_peers(cfg, season)
+        rows = {sat.isoformat(): (sc, n) for sat, sc, n in (m.score_saturday(o, season, m.load_heat(cfg), peers) for o in season["offsets"])}
+        self.assertEqual(list(rows), ["2027-09-04", "2027-09-11", "2027-09-18", "2027-09-25", "2027-10-02"])
+        self.assertEqual(rows["2027-09-04"][0]["labor_day"], 1)
+        self.assertEqual(rows["2027-10-02"][0]["gpf"], 0)          # first Saturday of October
+        self.assertEqual(rows["2027-09-18"][0]["moon_near"], 5)
+        self.assertGreater(rows["2027-09-11"][0]["moon_night"], rows["2027-09-18"][0]["moon_night"])  # waning moon rises late
+        self.assertIn("California Is My Home", rows["2027-09-18"][1]["peers"])
+        sunset, dusk = m.sun_times(date(2027, 9, 18))
+        self.assertAlmostEqual(dusk, 19 + 35 / 60, delta=0.05)    # 7:35 PM per the 2027 Ideal Booking Dates sheet
     def test_missing_data_skipped(self):
         self.assertEqual(total({"a": 5, "b": None}, {"a": 1, "b": 1}), 100)
 

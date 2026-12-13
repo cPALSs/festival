@@ -5,7 +5,7 @@ layout: default
 
 Organizers weigh festival weekends differently. One cares most about spending, another about family time, another about the weather. The **Weekend Scorecard** shows every factor's score on its own, so people can see where they disagree before anyone adds the scores up. Then each person sets their own weights and watches the totals move.
 
-**[Open the Greater Sacramento LNY example (2028–2030)](weekend-scorecard/greater-sacramento-lny.html)**
+**[Open the Greater Sacramento LNY example (2028–2030)](weekend-scorecard/greater-sacramento-lny.html)** · **[Mid-Autumn variant (2027–2029)](weekend-scorecard/greater-sacramento-mid-autumn.html)**
 
 ## How it works
 
@@ -36,6 +36,24 @@ Every scale is a **proposal**. Change it in the JSON, not in the page.
 git clone https://github.com/cPALSs/festival.git
 cd festival/tools/weekend-scorecard
 python3 score.py --config examples/greater-sacramento-lny --html my-scorecard.html lny-2028.json lny-2029.json lny-2030.json
+```
+
+## Mid-Autumn variant
+
+Lantern festivals pick a **Saturday** near Mid-Autumn Day, not a weekend near Tết. Set `"kind": "mid-autumn"` in `principles.json` and the scorer switches factors:
+
+| Factor | What scores high |
+|---|---|
+| Close to Mid-Autumn Day | Fewer days from the 15th of the 8th lunar month |
+| Moon in the sky | A bright moon up during lantern hours. After full, moonrise slips ~50 minutes a night, so the Saturday a few days *after* Mid-Autumn often has no moon until after close |
+| Lantern time after dusk | More time between civil dusk and the public close |
+| Afternoon heat | Cooler 2–9 PM climatology (smoke and air quality are a week-of call) |
+| Mid-Autumn peers | Fewer other Mid-Autumn events within three days, weighted by draw and same-city |
+| Giant Pumpkin Festival | Away from the region's big early-October festival weekend |
+| Labor Day weekend | Not Labor Day weekend |
+
+```
+python3 score.py --config examples/greater-sacramento-mid-autumn --html out.html mid-autumn-2027.json mid-autumn-2028.json mid-autumn-2029.json
 ```
 
 Copy `examples/greater-sacramento-lny/` to make your own config: your season dates, your precedent and competition maps, your climate table. Tool: [github.com/cPALSs/festival/tree/main/tools/weekend-scorecard](https://github.com/cPALSs/festival/tree/main/tools/weekend-scorecard)

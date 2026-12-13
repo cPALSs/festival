@@ -1,0 +1,101 @@
+{
+  "kind": "mid-autumn",
+  "title": "Greater Sacramento Mid-Autumn Saturday scorecard",
+  "note": "Not scored: venue availability (a hard filter; Elk Grove Regional Park is out about a month either side of the Giant Pumpkin Festival) and rain (0–6% wet weekends in these weeks).",
+  "factors": {
+    "moon_near": {
+      "group": "Timing around the moon",
+      "label": "Close to Mid-Autumn Day",
+      "principle": "Fewer days from Mid-Autumn Day scores higher: ≤3 days 5, ≤6 4, ≤10 3, ≤14 2, ≤17 1",
+      "voice": "Decision engine",
+      "source": "Mid-Autumn decision engine F1",
+      "status": "proposed"
+    },
+    "moon_night": {
+      "group": "Timing around the moon",
+      "label": "Moon in the sky",
+      "principle": "A bright moon up during lantern hours. Waxing and full moons are up at dusk; after full, moonrise slips ~50 min a night, so a few days after Mid-Autumn the moon rises after we close. Score ≈ 5 × fraction lit when it's up before close",
+      "voice": "Festival director",
+      "source": "Mid-Autumn decision engine F2; mean lunar phase (±~half a day)",
+      "status": "proposed"
+    },
+    "dusk": {
+      "group": "Lantern conditions",
+      "label": "Lantern time after dusk",
+      "principle": "More time between civil dusk and the public close scores higher (~1.5 h → 2, ~2.3 h → 5). Sunset slides ~45 min earlier from early September to early October",
+      "voice": "Festival director",
+      "source": "NOAA solar approximation at Elk Grove; 2027 Ideal Booking Dates hours (2:30–9:30 PM)",
+      "status": "proposed"
+    },
+    "heat": {
+      "group": "Lantern conditions",
+      "label": "Afternoon heat",
+      "principle": "Cooler 2–9 PM means score higher: ≤76°F 5, ≤78 4, ≤80 3, ≤82 2, ≤84 1. Smoke and air quality are a week-of call, not scored",
+      "voice": "Festival director",
+      "source": "Open-Meteo archive 1991–2025; decision engine F6",
+      "status": "proposed"
+    },
+    "peers": {
+      "group": "Competing draws",
+      "label": "Mid-Autumn peers",
+      "principle": "Other Mid-Autumn events near our Saturday: same day 3 points of pressure, ±1 day 2, ±2–3 days 1, times draw (small ½, medium 1, large 2), ×1.5 in Elk Grove, ×½ when the date is only projected from 2026",
+      "voice": "Festival director",
+      "source": "GLF season calendar (exact names); decision engine F3",
+      "status": "proposed"
+    },
+    "gpf": {
+      "group": "Competing draws",
+      "label": "Giant Pumpkin Festival",
+      "principle": "Avoid the Giant Pumpkin Festival (~75K, Elk Grove Regional Park, first weekend of October): its weekend 0, the weekend before 2, the weekend after 3. Elk Grove Regional Park itself is a no-go about a month either side",
+      "voice": "Festival director",
+      "source": "Cosumnes CSD; 2027 MAF Season Sites (park blackout)",
+      "status": "proposed"
+    },
+    "labor_day": {
+      "group": "Calendar",
+      "label": "Labor Day weekend",
+      "principle": "Labor Day weekend Saturday scores 1 (travel, last-of-summer plans), others 5",
+      "voice": "Decision engine",
+      "source": "Mid-Autumn decision engine F4",
+      "status": "proposed"
+    }
+  },
+  "lenses": {
+    "Recommended": {
+      "moon_near": 3,
+      "moon_night": 2,
+      "dusk": 1,
+      "heat": 2,
+      "peers": 3,
+      "gpf": 2,
+      "labor_day": 1
+    },
+    "Equal weights": {
+      "moon_near": 1,
+      "moon_night": 1,
+      "dusk": 1,
+      "heat": 1,
+      "peers": 1,
+      "gpf": 1,
+      "labor_day": 1
+    },
+    "Moon first": {
+      "moon_near": 3,
+      "moon_night": 3,
+      "dusk": 1,
+      "heat": 1,
+      "peers": 1,
+      "gpf": 1,
+      "labor_day": 1
+    },
+    "Comfort first": {
+      "moon_near": 1,
+      "moon_night": 1,
+      "dusk": 2,
+      "heat": 3,
+      "peers": 1,
+      "gpf": 1,
+      "labor_day": 1
+    }
+  }
+}
