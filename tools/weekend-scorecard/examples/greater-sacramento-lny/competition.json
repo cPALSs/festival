@@ -1,12 +1,33 @@
 {
-  "about": "Regional competition: Σ estimated draw of other public events on the same Tết-relative weekend (draw intensity, not event counts; decision engine F3). Lower competing draw scores higher. Built from the 2026 Greater Sacramento draw map; the host festival's own draw is left out. Scale status: proposed.",
+  "about": "LNY competition: Σ estimated draw of other public Lunar New Year events (Mardi Gras and the Super Bowl are their own factors) on the same Tết-relative weekend (draw intensity, not event counts; decision engine F3). Lower competing draw scores higher. Built from the 2026 Greater Sacramento draw map; the host festival's own draw is left out. Scale status: proposed.",
   "scale": {
-    "-3": {"score": 5, "basis": "No LNY-season events this early on the 2026 map"},
-    "-2": {"score": 2, "basis": "~5K competing draw in 2026 (Creative Space, CNYCA, Arden Fair)"},
-    "-1": {"score": 3, "basis": "~3.5K competing draw in 2026 (District56, Locke, Martyrs eve, Fairytale), not counting EGLNY"},
-    "0":  {"score": 5, "basis": "~0.4K in 2026: season lull"},
-    "1":  {"score": 0, "basis": "~12–16K in 2026: City of Trees / SacTown Mardi Gras"},
-    "2":  {"score": 4, "basis": "~1.3K locally in 2026 (Cache Creek concert); SF Chinese New Year Parade is regional, ~2 hours away"},
-    "3":  {"score": 5, "basis": "No events on the 2026 map"}
+    "-3": {
+      "score": 5,
+      "basis": "No LNY-season events this early on the 2026 map"
+    },
+    "-2": {
+      "score": 2,
+      "basis": "~5K competing draw in 2026 (Creative Space, CNYCA, Arden Fair)"
+    },
+    "-1": {
+      "score": 3,
+      "basis": "~3.5K competing draw in 2026 (District56, Locke, Martyrs eve, Fairytale), not counting EGLNY"
+    },
+    "0": {
+      "score": 5,
+      "basis": "~0.4K in 2026: season lull"
+    },
+    "1": {
+      "score": 4,
+      "basis": "Little LNY draw in 2026 (Honor, Chason's: small); the Mardi Gras crowd is scored under Mardi Gras"
+    },
+    "2": {
+      "score": 4,
+      "basis": "~1.3K in 2026 (Cache Creek VN concert); SF Chinese New Year Parade is regional, ~2 hours away"
+    },
+    "3": {
+      "score": 5,
+      "basis": "No events on the 2026 map"
+    }
   }
 }

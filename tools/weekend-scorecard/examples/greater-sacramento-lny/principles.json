@@ -29,6 +29,13 @@
       "source": "LNY decision engine (Tết Tailgate)",
       "status": "proposed"
     },
+    "valentine_product": {
+      "label": "Valentine's product",
+      "principle": "We have a date-night product (e.g. couples' lantern hour) that draws couples on Valentine's weekend. Scores only that weekend (Feb 14's own weekend, else the one before); off by default (weight 0)",
+      "voice": "Festival director",
+      "source": "EGLNY organizers, 2026-12-13",
+      "status": "proposed"
+    },
     "rollup": {
       "label": "Roll-up",
       "principle": "Smaller events need room before ours to build toward it: more season weekends before ours scores higher (0 before = 0, 1 = 2, 2 = 4, 3+ = 5; season opens the first weekend clear of New Year)",
@@ -58,10 +65,24 @@
       "status": "proposed"
     },
     "competition": {
-      "label": "Regional competition",
-      "principle": "Less competing draw on the same weekend scores higher (Σ estimated attendance of other public events, not event counts; decision engine F3). Pulls against precedent: be in the season people expect, not on the biggest draw's weekend",
+      "label": "LNY competition",
+      "principle": "Less competing draw from other Lunar New Year events on the same weekend scores higher (Σ estimated attendance, not event counts; decision engine F3). Pulls against precedent: be in the season people expect, not on the biggest LNY draw's weekend",
       "voice": "Decision engine",
       "source": "LNY decision engine F3 + 2026 draw map; competition.json",
+      "status": "proposed"
+    },
+    "mardi_gras": {
+      "label": "Mardi Gras competition",
+      "principle": "Avoid Mardi Gras: the weekend before Fat Tuesday loses 3; Sacramento's City of Trees parade weekend loses 5 when its date is known, 3 across its usual window (Feb 20 – Mar 10) when it isn't",
+      "voice": "Festival director",
+      "source": "City of Trees dates: 2024 Mar 9, 2025 Feb 22, 2026 Feb 28",
+      "status": "proposed"
+    },
+    "three_day": {
+      "label": "3-day holiday weekend",
+      "principle": "MLK Day and Presidents Day weekends score lower (2): families travel. Flip it if your crowd stays local and the free Monday helps",
+      "voice": "Festival director",
+      "source": "decision engine F7 (holiday-travel weekends)",
       "status": "proposed"
     },
     "weather": {
@@ -73,7 +94,7 @@
     },
     "school": {
       "label": "School / exams",
-      "principle": "Engine F7: avoid SAT/ACT and holiday-travel weekends",
+      "principle": "Avoid SAT/ACT and known exam weekends (3-day holiday weekends are their own factor)",
       "voice": "Decision engine",
       "source": "Engine section 1.8",
       "status": "provisional"
@@ -85,11 +106,14 @@
       "family": 1,
       "superbowl": 1,
       "sb_product": 0,
+      "valentine_product": 0,
       "rollup": 1,
       "afterglow": 1,
       "tet_near": 1,
       "precedent": 1,
       "competition": 1,
+      "mardi_gras": 1,
+      "three_day": 1,
       "weather": 1,
       "school": 1
     },
@@ -98,11 +122,14 @@
       "family": 1,
       "superbowl": 1,
       "sb_product": 0,
+      "valentine_product": 0,
       "rollup": 1,
       "afterglow": 1,
       "tet_near": 1,
       "precedent": 1,
       "competition": 1,
+      "mardi_gras": 1,
+      "three_day": 1,
       "weather": 1,
       "school": 1
     },
@@ -111,18 +138,24 @@
       "family": 3,
       "superbowl": 1,
       "sb_product": 0,
+      "valentine_product": 0,
       "rollup": 1,
       "afterglow": 1,
       "tet_near": 1,
       "precedent": 1,
       "competition": 1,
+      "mardi_gras": 1,
+      "three_day": 1,
       "weather": 1,
       "school": 1
     },
     "Decision engine 1.4": {
       "sb_product": 0,
+      "valentine_product": 0,
       "tet_near": 3,
       "competition": 2,
+      "mardi_gras": 1,
+      "three_day": 1,
       "weather": 1,
       "school": 2
     }

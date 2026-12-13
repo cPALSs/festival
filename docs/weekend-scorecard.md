@@ -16,14 +16,17 @@ Each candidate weekend, from two weeks before Tết to three weeks after, gets a
 | Spending capture | Earlier weekends, before holiday spending is gone |
 | Family time | Weekends away from families' own Tết gatherings; after Tết beats before |
 | Super Bowl | Weekends without the Super Bowl |
+| Valentine's product | Only on Valentine's weekend: a date-night offer that draws couples. Weight 0 by default |
 | Super Bowl product | Only on Super Bowl weekend: a strong offer for the sports crowd (e.g. a Tết Tailgate) that offsets the Super Bowl factor. Weight 0 by default |
 | Roll-up | Room for smaller events before yours ([P1](principles.html)) |
 | Afterglow | Room for events after yours ([P1](principles.html)) |
 | Close to Tết | Weekends near Tết, before it becomes a distant memory |
 | Precedent | Weekends where the region's LNY / Chinese New Year celebrations have historically landed |
-| Regional competition | Less competing draw from other events that weekend (attendance, not event counts). Pulls against precedent |
+| LNY competition | Less competing draw from other Lunar New Year events that weekend (attendance, not event counts). Pulls against precedent |
+| Mardi Gras competition | Away from the weekend before Fat Tuesday and from the local Mardi Gras parade (or its usual window when the date isn't out) |
+| 3-day holiday weekend | Not MLK Day or Presidents Day weekend, when families travel |
 | Dry odds | Lower wet-weekend rate for that week of the year |
-| School / exams | Clear of holiday-travel and exam weekends |
+| School / exams | Clear of SAT/ACT and known exam weekends |
 
 Every scale is a **proposal**. Change it in the JSON, not in the page.
 

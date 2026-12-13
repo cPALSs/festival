@@ -2,10 +2,18 @@
   "festival": "EGLNY 2028",
   "lny": "2028-01-26",
   "super_bowl": "2028-02-13",
-  "offsets": [-2, -1, 0, 1, 2, 3],
+  "offsets": [
+    -2,
+    -1,
+    0,
+    1,
+    2,
+    3
+  ],
   "school": {
-    "2028-01-15": {"score": 3, "why": "MLK holiday weekend"},
-    "2028-02-19": {"score": 3, "why": "Presidents Day travel"},
-    "2028-02-26": {"score": 0, "why": "projected ACT"}
+    "2028-02-26": {
+      "score": 0,
+      "why": "projected ACT"
+    }
   }
 }

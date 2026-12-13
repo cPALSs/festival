@@ -38,8 +38,20 @@ class T(unittest.TestCase):
         self.assertEqual(total(sc[2], {"superbowl": 1, "sb_product": 1}), 50)
     def test_competition(self):
         sc = {o: score_weekend(o, S)[1] for o in range(-2, 4)}
-        self.assertEqual(sc[1]["competition"], 0)   # Mardi Gras weekend
+        self.assertEqual(sc[1]["competition"], 4)   # little LNY draw; Mardi Gras is its own factor
         self.assertEqual(sc[0]["competition"], 5)   # 2026 lull
+    def test_holiday_mardi_gras_valentine(self):
+        from score import easter, valentines_weekend
+        self.assertEqual(easter(2028), date(2028, 4, 16))
+        self.assertEqual(valentines_weekend(2028), date(2028, 2, 12))   # Mon Feb 14 -> weekend before
+        self.assertEqual(valentines_weekend(2027), date(2027, 2, 13))   # Sun Feb 14 -> its own weekend
+        sc = {o: score_weekend(o, S)[1] for o in range(-2, 4)}
+        self.assertEqual(sc[-2]["three_day"], 2)          # Jan 15, 2028: MLK weekend
+        self.assertEqual(sc[2]["valentine_product"], 5)   # Feb 12, 2028
+        self.assertEqual(sc[0]["mardi_gras"], 5)
+        s29 = {"lny": "2029-02-13", "offsets": []}
+        self.assertEqual(score_weekend(-1, s29)[1]["mardi_gras"], 2)   # Feb 10, 2029: before Fat Tuesday Feb 13
+        self.assertEqual(score_weekend(1, s29)[1]["mardi_gras"], 2)    # Feb 24: City of Trees window
     def test_missing_data_skipped(self):
         self.assertEqual(total({"a": 5, "b": None}, {"a": 1, "b": 1}), 100)
 
