@@ -115,6 +115,22 @@
     }
   },
   "lenses": {
+    "Recommended": {
+      "tet_near": 3,
+      "family": 2,
+      "spending": 1,
+      "rollup": 1,
+      "afterglow": 1,
+      "precedent": 2,
+      "competition": 3,
+      "mardi_gras": 2,
+      "superbowl": 1,
+      "sb_product": 0,
+      "valentine_product": 0,
+      "three_day": 0,
+      "school": 1,
+      "weather": 2
+    },
     "Equal weights": {
       "tet_near": 1,
       "family": 1,
@@ -161,16 +177,6 @@
       "valentine_product": 0,
       "three_day": 0,
       "school": 1,
-      "weather": 1
-    },
-    "Decision engine 1.4": {
-      "tet_near": 3,
-      "competition": 2,
-      "mardi_gras": 1,
-      "sb_product": 0,
-      "valentine_product": 0,
-      "three_day": 0,
-      "school": 2,
       "weather": 1
     }
   }
