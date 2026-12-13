@@ -51,6 +51,7 @@ Lantern festivals pick a **Saturday** near Mid-Autumn Day, not a weekend near Tá
 | Mid-Autumn peers | Fewer other Mid-Autumn events within three days, weighted by draw and same-city |
 | Giant Pumpkin Festival | Away from the region's big early-October festival weekend |
 | Labor Day weekend | Not Labor Day weekend |
+| SAT / ACT Saturday | No national SAT or ACT that Saturday (left out until a year's dates are known) |
 
 ```
 python3 score.py --config examples/greater-sacramento-mid-autumn --html out.html mid-autumn-2027.json mid-autumn-2028.json mid-autumn-2029.json

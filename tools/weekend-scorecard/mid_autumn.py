@@ -136,6 +136,17 @@ def labor_day(sat):
     return (1, f"Labor Day weekend (Mon {ld:%b} {ld.day}): travel and last-of-summer plans") if sat == ld - timedelta(2) else (5, "")
 
 
+def tests_score(sat, season):
+    """SAT / ACT on our Saturday: an official or anticipated date costs 2, a projected one 1. None when the
+    season lists no test dates (factor left out)."""
+    tests = season.get("tests")
+    if tests is None:
+        return None, "Test dates not published yet; left out"
+    hits = [t for t in tests if t["date"] == sat.isoformat()]
+    score = 5 - sum(1 if t.get("projected") else 2 for t in hits)
+    return score, "; ".join(f"{t['name']} ({t['source']})" for t in hits)
+
+
 def load_peers(config, season):
     """Season JSON "peers" wins; else peers.json, projecting a missing year moon-relative from the latest known one."""
     if "peers" in season:
@@ -183,7 +194,7 @@ def score_saturday(offset, season, heat, peers=None):
     scores = {"moon_near": near_score((sat - maf).days), "dusk": dusk_score(lantern),
               "heat": None if hf is None else heat_score(hf)}
     for k, fn in (("moon_night", lambda: moon(sat, close_h)), ("peers", lambda: peers_score(sat, peers or [])),
-                  ("gpf", lambda: gpf_score(sat, season)), ("labor_day", lambda: labor_day(sat))):
+                  ("gpf", lambda: gpf_score(sat, season)), ("labor_day", lambda: labor_day(sat)), ("tests", lambda: tests_score(sat, season))):
         scores[k], notes[k] = fn()
     return sat, scores, notes
 

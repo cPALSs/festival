@@ -8,5 +8,23 @@
     1,
     2
   ],
-  "close": "21:30"
+  "close": "21:30",
+  "tests": [
+    {
+      "name": "SAT",
+      "date": "2027-09-18",
+      "source": "College Board anticipated 2027–28 date"
+    },
+    {
+      "name": "SAT",
+      "date": "2027-10-09",
+      "source": "College Board anticipated 2027–28 date"
+    },
+    {
+      "name": "ACT",
+      "date": "2027-09-18",
+      "source": "projected: third Saturday of September, as in 2026",
+      "projected": true
+    }
+  ]
 }

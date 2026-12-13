@@ -66,6 +66,8 @@ class T(unittest.TestCase):
         self.assertEqual(rows["2027-09-18"][0]["moon_near"], 5)
         self.assertGreater(rows["2027-09-11"][0]["moon_night"], rows["2027-09-18"][0]["moon_night"])  # waning moon rises late
         self.assertIn("California Is My Home", rows["2027-09-18"][1]["peers"])
+        self.assertEqual(rows["2027-09-18"][0]["tests"], 2)        # SAT (anticipated) + ACT (projected)
+        self.assertEqual(rows["2027-09-11"][0]["tests"], 5)
         sunset, dusk = m.sun_times(date(2027, 9, 18))
         self.assertAlmostEqual(dusk, 19 + 35 / 60, delta=0.05)    # 7:35 PM per the 2027 Ideal Booking Dates sheet
     def test_missing_data_skipped(self):
