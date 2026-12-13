@@ -1,0 +1,42 @@
+import unittest
+from datetime import date
+from score import score_weekend, total
+
+S = {"lny": "2028-01-26", "super_bowl": "2028-02-13", "offsets": []}
+
+class T(unittest.TestCase):
+    def test_dates(self):
+        self.assertEqual(score_weekend(-1, S)[0], date(2028, 1, 22))
+        self.assertEqual(score_weekend(0, S)[0], date(2028, 1, 29))
+    def test_principles(self):
+        sc = {o: score_weekend(o, S)[1] for o in range(-2, 4)}
+        self.assertEqual([sc[o]["spending"] for o in range(-2, 4)], [5, 4, 3, 2, 1, 0])
+        self.assertEqual(sc[0]["family"], 0)
+        self.assertGreater(sc[1]["family"], sc[-1]["family"])
+        self.assertEqual(sc[2]["superbowl"], 0)
+        self.assertEqual(sc[1]["superbowl"], 5)
+    def test_tet_near_and_precedent(self):
+        sc = {o: score_weekend(o, S)[1] for o in range(-2, 4)}
+        self.assertEqual(sc[0]["tet_near"], 5)
+        self.assertGreater(sc[1]["tet_near"], sc[3]["tet_near"])
+        self.assertEqual(sc[-2]["precedent"], 5)  # Sacramento warm-up mass, 2026
+        self.assertEqual(sc[2]["precedent"], 3)   # SF parade, week +2 in 2024-2026
+    def test_every_lens_weights_tet(self):
+        import json
+        from pathlib import Path
+        cfg = json.loads((Path(__file__).parent / "examples" / "greater-sacramento-lny" / "principles.json").read_text())
+        for name, w in cfg["lenses"].items():
+            self.assertGreater(w.get("tet_near", 0), 0, name)
+    def test_rollup_afterglow_and_sb_product(self):
+        sc = {o: score_weekend(o, S)[1] for o in range(-2, 4)}
+        self.assertEqual(sc[-2]["rollup"], 2)      # Jan 15: one season weekend (Jan 8) before
+        self.assertEqual(sc[3]["afterglow"], 2)    # Feb 19: one weekend (Feb 26) after
+        self.assertEqual(sc[2]["sb_product"], 5)
+        self.assertIsNone(sc[1]["sb_product"])
+        # weight 0 by default: SB weekend total unchanged by the product factor
+        self.assertEqual(total(sc[2], {"superbowl": 1, "sb_product": 0}), 0)
+        self.assertEqual(total(sc[2], {"superbowl": 1, "sb_product": 1}), 50)
+    def test_missing_data_skipped(self):
+        self.assertEqual(total({"a": 5, "b": None}, {"a": 1, "b": 1}), 100)
+
+unittest.main()

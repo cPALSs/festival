@@ -1,0 +1,9 @@
+{
+  "festival": "EGLNY 2030",
+  "lny": "2030-02-02",
+  "lny_note": "Vietnam's Tết falls on Sat Feb 2; Chinese New Year is Sun Feb 3",
+  "super_bowl": "2030-02-10",
+  "super_bowl_note": "projected: second Sunday in February",
+  "offsets": [-2, -1, 0, 1, 2, 3],
+  "school": {}
+}

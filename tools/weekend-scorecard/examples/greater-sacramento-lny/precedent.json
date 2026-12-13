@@ -1,0 +1,92 @@
+{
+  "about": "Historical precedent: where NorCal public Lunar New Year / Chinese New Year celebrations have landed, by Tết-relative weekend (week 0 = the Saturday on or after Tết). Higher = the community already expects LNY festivals that weekend. The host festival's own dates and Mardi Gras events are left out so the factor isn't circular. Scale status: proposed.",
+  "seasons": {
+    "2024": {
+      "lny": "2024-02-10",
+      "events": [
+        {
+          "name": "SF Chinese New Year Parade",
+          "date": "2024-02-24",
+          "week": 2,
+          "source": "KQED / chineseparade.com"
+        }
+      ]
+    },
+    "2025": {
+      "lny": "2025-01-29",
+      "events": [
+        {
+          "name": "SF Chinese New Year Parade",
+          "date": "2025-02-15",
+          "week": 2,
+          "source": "Time Out SF"
+        }
+      ]
+    },
+    "2026": {
+      "lny": "2026-02-17",
+      "events": [
+        {
+          "name": "Creative Space · CNYCA · Arden Fair (+ ARI Fri)",
+          "week": -2,
+          "draw": "~5.0K",
+          "source": "FSN LNY decision engine, 2026 draw map"
+        },
+        {
+          "name": "District56 · Locke · Martyrs eve (FBO) · Fairytale Sun",
+          "week": -1,
+          "draw": "~3.5K (EGLNY's 5–6K left out)",
+          "source": "FSN LNY decision engine, 2026 draw map"
+        },
+        {
+          "name": "Rooftop · Rice Bowl Fri",
+          "week": 0,
+          "draw": "~0.4K",
+          "source": "FSN LNY decision engine, 2026 draw map"
+        },
+        {
+          "name": "SF Chinese New Year Parade",
+          "date": "2026-03-07",
+          "week": 2,
+          "source": "The Bold Italic / chineseparade.com"
+        },
+        {
+          "name": "Cache Creek VN concert",
+          "week": 2,
+          "draw": "~1.2–1.4K",
+          "source": "FSN LNY decision engine, 2026 draw map"
+        }
+      ]
+    }
+  },
+  "scale": {
+    "-3": {
+      "score": 1,
+      "basis": "No NorCal LNY precedent this early; New Year's tail"
+    },
+    "-2": {
+      "score": 5,
+      "basis": "Sacramento's biggest LNY warm-up mass in 2026 (~5.0K: CNYCA, Arden Fair, Creative Space)"
+    },
+    "-1": {
+      "score": 4,
+      "basis": "Civic + FBO cluster in 2026 (~3.5K without EGLNY)"
+    },
+    "0": {
+      "score": 2,
+      "basis": "Lull in 2026 (~0.4K): families keep Tết week itself"
+    },
+    "1": {
+      "score": 1,
+      "basis": "Twin season: Mardi Gras dominates (City of Trees); little LNY"
+    },
+    "2": {
+      "score": 3,
+      "basis": "SF Chinese New Year Parade, week +2 in 2024, 2025 and 2026: the regional CNY anchor"
+    },
+    "3": {
+      "score": 0,
+      "basis": "No LNY events on the 2026 map"
+    }
+  }
+}

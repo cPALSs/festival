@@ -20,6 +20,8 @@ Autumn hosts also use [Venue factors](autumn/venue-factors.html) before asking t
 
 ## Related
 
+- [Weekend Scorecard](weekend-scorecard.html) — each factor scored separately, with adjustable weights
+
 - [Season Coordinator](season-coordination.html) — how your weekend sits in the regional roll-up
 - [Market Landscape](research.html) — who else is already on those dates
 - [Weather Risk Monitor](weather-cancel-aid.html) — after you book, watch storm products

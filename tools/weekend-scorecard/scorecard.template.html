@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>__TITLE__</title>
+<style>
+  :root {
+    --ink: #2b2420; --muted: #75685f; --line: #e6dccb; --card: #fffdf8; --bg: #f7f1e6;
+    --rust: #8c2328; --gold: #c9962b; --ok: #2f6b45;
+    font-family: "Metropolis", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); }
+  main { max-width: 1100px; margin: 0 auto; padding: 1.5rem 1rem 3rem; }
+  .eyebrow { color: var(--rust); font-size: 0.75rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; margin: 0; }
+  h1 { margin: 0.2rem 0 0.4rem; font-size: 1.7rem; }
+  .lead { margin: 0 0 1.25rem; color: var(--muted); max-width: 46rem; line-height: 1.45; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 1rem 1.1rem; margin-bottom: 1rem; }
+  h2 { font-size: 1.05rem; margin: 0 0 0.75rem; }
+  .lenses { display: flex; flex-wrap: wrap; gap: 0.4rem; align-items: center; margin-bottom: 0.9rem; }
+  .lenses span { font-size: 0.85rem; color: var(--muted); margin-right: 0.25rem; }
+  button.pill { border: 1px solid var(--line); background: #f8f0da; color: var(--ink); border-radius: 999px; padding: 0.35rem 0.8rem; font: inherit; font-size: 0.82rem; font-weight: 600; cursor: pointer; }
+  button.pill[aria-pressed="true"] { background: var(--rust); border-color: var(--rust); color: #fff; }
+  .scroll { overflow-x: auto; }
+  table { border-collapse: separate; border-spacing: 0; width: 100%; min-width: 760px; }
+  th, td { padding: 0.45rem 0.5rem; text-align: center; font-size: 0.88rem; }
+  thead th { font-weight: 700; border-bottom: 1px solid var(--line); vertical-align: bottom; }
+  thead th small { display: block; font-weight: 500; color: var(--muted); font-size: 0.75rem; }
+  thead th.tet { color: var(--rust); }
+  th.factor { text-align: left; min-width: 13rem; font-weight: 600; }
+  th.factor .status { display: inline-block; margin-left: 0.35rem; font-size: 0.66rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; padding: 0.05rem 0.4rem; border-radius: 999px; background: #f1e6c8; color: #6b5212; vertical-align: 1px; }
+  th.factor .status.data, th.factor .status.published { background: #dcebe0; color: var(--ok); }
+  td.weight { min-width: 9.5rem; white-space: nowrap; }
+  td.weight input { width: 6rem; vertical-align: middle; accent-color: var(--rust); }
+  td.weight output { display: inline-block; width: 1.4rem; font-weight: 700; text-align: right; }
+  td.cell { font-weight: 700; border-radius: 6px; position: relative; }
+  td.cell[title] { cursor: help; }
+  td.cell[title]::after { content: ""; position: absolute; top: 4px; right: 4px; width: 5px; height: 5px; border-radius: 50%; background: currentColor; opacity: 0.45; }
+  tr.off td.cell { opacity: 0.25; }
+  tbody tr td, tbody tr th { border-bottom: 1px solid #f1eadc; }
+  tfoot th, tfoot td { padding-top: 0.8rem; }
+  .bar { height: 8rem; display: flex; flex-direction: column; justify-content: flex-end; align-items: center; gap: 0.25rem; }
+  .bar i { display: block; width: 70%; border-radius: 6px 6px 2px 2px; background: #d9c9a8; transition: height 0.2s; }
+  .bar.best i { background: var(--rust); }
+  .bar b { font-size: 1rem; }
+  .bar.best b { color: var(--rust); }
+  .legend { display: flex; gap: 0.3rem; align-items: center; font-size: 0.78rem; color: var(--muted); margin-top: 0.75rem; flex-wrap: wrap; }
+  .legend i { width: 1.4rem; height: 1rem; border-radius: 4px; display: inline-block; }
+  dl { margin: 0; display: grid; grid-template-columns: minmax(10rem, 14rem) 1fr; gap: 0.55rem 1rem; font-size: 0.88rem; line-height: 1.4; }
+  dt { font-weight: 700; }
+  dd { margin: 0; color: var(--ink); }
+  dd small { display: block; color: var(--muted); }
+  .note { font-size: 0.82rem; color: var(--muted); margin: 0.75rem 0 0; line-height: 1.45; }
+  @media (max-width: 640px) { dl { grid-template-columns: 1fr; } dt { margin-top: 0.4rem; } }
+</style>
+</head>
+<body>
+<main>
+  <p class="eyebrow">Proposed · for discussion</p>
+  <h1 id="title"></h1>
+  <div class="lenses" id="years" role="tablist" aria-label="Festival year"></div>
+  <p class="lead" id="lead"></p>
+
+  <section class="card">
+    <h2>Weights</h2>
+    <div class="lenses" id="lenses"><span>Start from:</span></div>
+    <div class="scroll">
+      <table>
+        <thead><tr id="head"><th class="factor">Factor (score 0–5)</th><th>Weight</th></tr></thead>
+        <tbody id="body"></tbody>
+        <tfoot><tr id="foot"><th class="factor">Total<br><small style="font-weight:500;color:var(--muted)">% of the maximum, with these weights</small></th><td></td></tr></tfoot>
+      </table>
+    </div>
+    <div class="legend">Score: <i style="background:#f3d9d4"></i>0 <i style="background:#f6e7c6"></i>2–3 <i style="background:#d6ead9"></i>5 · Weight 0 leaves a factor out · A dot means the cell has a note (hover it).</div>
+  </section>
+
+  <section class="card">
+    <h2>Where each factor comes from</h2>
+    <dl id="sources"></dl>
+    <p class="note">Every scale here is proposed until the committee adopts it. Not scored yet: park availability and same-weekend community-event collisions. Scores come from the JSON config folder; rerun <code>score.py --html</code> to change them. The sliders only change weights, in this browser. Tool: <a href="https://github.com/cPALSs/festival/tree/main/tools/weekend-scorecard">Festival Season Network weekend scorecard</a>.</p>
+  </section>
+</main>
+<script>
+const D = __DATA__;
+const keys = Object.keys(D.factors);
+const weights = {};
+let S = D.seasons[0];
+const $ = (id) => document.getElementById(id);
+
+function color(v) {
+  if (v === null || v === undefined) return ["#efe9df", "#9a8f84"];
+  const stops = [[243,217,212],[246,226,204],[246,231,198],[238,234,200],[222,236,212],[214,234,217]];
+  const t = ["#7a2a22","#7a4a22","#6b5212","#5d5a1a","#2f6b45","#245a39"];
+  const i = Math.max(0, Math.min(5, Math.round(v)));
+  return [`rgb(${stops[i]})`, t[i]];
+}
+
+const yearBox = $("years");
+D.seasons.forEach((season, i) => {
+  const b = document.createElement("button");
+  b.className = "pill"; b.type = "button"; b.setAttribute("role", "tab");
+  b.textContent = season.lny.slice(0, 4);
+  b.addEventListener("click", () => { S = season; build(); });
+  yearBox.appendChild(b);
+});
+
+const head = $("head"), body = $("body"), foot = $("foot");
+
+function build() {
+  yearBox.querySelectorAll("button").forEach((b) => b.setAttribute("aria-selected", String(b.textContent === S.lny.slice(0, 4))));
+  yearBox.querySelectorAll("button").forEach((b) => b.setAttribute("aria-pressed", b.getAttribute("aria-selected")));
+  $("title").textContent = `${S.festival} weekend scorecard`;
+  const tet = new Date(S.lny + "T12:00:00");
+  $("lead").textContent = `Tết falls on ${tet.toLocaleDateString("en-US", { weekday: "long", month: "long", day: "numeric", year: "numeric" })}${S.lny_note ? ` (${S.lny_note})` : ""}. Each candidate weekend gets a 0–5 score per factor (higher is better). Set how much each factor matters and the totals update. Weights carry across years.`;
+  head.querySelectorAll("th:nth-child(n+3)").forEach((n) => n.remove());
+  foot.querySelectorAll("td:nth-child(n+3)").forEach((n) => n.remove());
+  body.innerHTML = "";
+  S.weekends.forEach((w) => {
+    const th = document.createElement("th");
+    if (w.rel === "Tết weekend") th.className = "tet";
+    th.innerHTML = `${w.label}<small>${w.rel}</small>`;
+    head.appendChild(th);
+    const td = document.createElement("td");
+    td.innerHTML = `<div class="bar"><b></b><i></i></div>`;
+    foot.appendChild(td);
+  });
+  keys.forEach((k) => {
+    const f = D.factors[k];
+    const tr = document.createElement("tr");
+    tr.dataset.key = k;
+    tr.innerHTML = `<th class="factor">${f.label}<span class="status ${f.status}">${f.status}</span></th><td class="weight"><input type="range" min="0" max="5" step="1" aria-label="Weight for ${f.label}"> <output></output></td>`;
+    tr.querySelector("input").addEventListener("input", (e) => { weights[k] = +e.target.value; clearLens(); render(); });
+    S.weekends.forEach((w) => {
+      const v = w.scores[k];
+      const td = document.createElement("td");
+      td.className = "cell";
+      const [bg, fg] = color(v);
+      td.style.background = bg; td.style.color = fg;
+      td.textContent = v === null || v === undefined ? "–" : v;
+      const note = (S.notes[k] || {})[w.label] || (v === null || v === undefined ? "No data for this weekend; left out of the total" : "");
+      if (note) td.title = note;
+      tr.appendChild(td);
+    });
+    body.appendChild(tr);
+  });
+  render();
+}
+
+const lensBox = $("lenses");
+Object.keys(D.lenses).forEach((name) => {
+  const b = document.createElement("button");
+  b.className = "pill"; b.type = "button"; b.textContent = name;
+  b.addEventListener("click", () => applyLens(name));
+  lensBox.appendChild(b);
+});
+function clearLens() { lensBox.querySelectorAll("button").forEach((b) => b.setAttribute("aria-pressed", "false")); }
+function applyLens(name) {
+  keys.forEach((k) => { weights[k] = D.lenses[name][k] || 0; });
+  lensBox.querySelectorAll("button").forEach((b) => b.setAttribute("aria-pressed", String(b.textContent === name)));
+  render();
+}
+
+function total(scores) {
+  let num = 0, den = 0;
+  keys.forEach((k) => {
+    const v = scores[k], w = weights[k] || 0;
+    if (v === null || v === undefined || !w) return;
+    num += v * w; den += 5 * w;
+  });
+  return den ? Math.round((100 * num) / den) : 0;
+}
+
+function render() {
+  body.querySelectorAll("tr").forEach((tr) => {
+    const k = tr.dataset.key;
+    tr.querySelector("input").value = weights[k] || 0;
+    tr.querySelector("output").textContent = weights[k] || 0;
+    tr.classList.toggle("off", !(weights[k] || 0));
+  });
+  const totals = S.weekends.map((w) => total(w.scores));
+  const best = Math.max(...totals);
+  [...foot.querySelectorAll(".bar")].forEach((bar, i) => {
+    bar.querySelector("b").textContent = totals[i];
+    bar.querySelector("i").style.height = `${Math.max(2, totals[i]) * 0.8}%`;
+    bar.classList.toggle("best", totals[i] === best && best > 0);
+  });
+}
+
+const sources = $("sources");
+keys.forEach((k) => {
+  const f = D.factors[k];
+  sources.insertAdjacentHTML("beforeend", `<dt>${f.label}</dt><dd>${f.principle}<small>${f.voice} · ${f.source} · ${f.status}</small></dd>`);
+});
+
+keys.forEach((k) => { weights[k] = D.lenses[Object.keys(D.lenses)[0]][k] || 0; });
+build();
+applyLens(Object.keys(D.lenses)[0]);
+</script>
+</body>
+</html>
