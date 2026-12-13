@@ -22,6 +22,7 @@ No dependencies beyond Python 3.
 |------|------|
 | `principles.json` | Factors (label, principle, voice, source, status) and preset weightings |
 | `precedent.json` | Tết-relative precedent scale with the events behind it |
+| `competition.json` | Tết-relative competing-draw scale (other events' estimated attendance) |
 | `climate.json` | Wet-weekend rate by ISO week for your venue |
 | `lny-YYYY.json` | One season: Tết date, Super Bowl date, weekend offsets, known school/exam weekends |
 

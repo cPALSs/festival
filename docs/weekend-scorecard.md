@@ -21,6 +21,7 @@ Each candidate weekend, from two weeks before Tết to three weeks after, gets a
 | Afterglow | Room for events after yours ([P1](principles.html)) |
 | Close to Tết | Weekends near Tết, before it becomes a distant memory |
 | Precedent | Weekends where the region's LNY / Chinese New Year celebrations have historically landed |
+| Regional competition | Less competing draw from other events that weekend (attendance, not event counts). Pulls against precedent |
 | Dry odds | Lower wet-weekend rate for that week of the year |
 | School / exams | Clear of holiday-travel and exam weekends |
 
@@ -34,7 +35,7 @@ cd festival/tools/weekend-scorecard
 python3 score.py --config examples/greater-sacramento-lny --html my-scorecard.html lny-2028.json lny-2029.json lny-2030.json
 ```
 
-Copy `examples/greater-sacramento-lny/` to make your own config: your season dates, your precedent map, your climate table. Tool: [github.com/cPALSs/festival/tree/main/tools/weekend-scorecard](https://github.com/cPALSs/festival/tree/main/tools/weekend-scorecard)
+Copy `examples/greater-sacramento-lny/` to make your own config: your season dates, your precedent and competition maps, your climate table. Tool: [github.com/cPALSs/festival/tree/main/tools/weekend-scorecard](https://github.com/cPALSs/festival/tree/main/tools/weekend-scorecard)
 
 ## Related
 

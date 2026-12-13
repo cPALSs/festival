@@ -44,13 +44,22 @@ def school_notes(season, year):
     return out
 
 
-def load_precedent(config=None):
-    p = Path(config or CONFIG) / "precedent.json"
+def _scale(name, config=None):
+    p = Path(config or CONFIG) / name
     return {int(k): v for k, v in json.loads(p.read_text())["scale"].items()} if p.exists() else {}
 
 
-def score_weekend(offset, season, precedent=None, wet_by_week=None):
+def load_precedent(config=None):
+    return _scale("precedent.json", config)
+
+
+def load_competition(config=None):
+    return _scale("competition.json", config)
+
+
+def score_weekend(offset, season, precedent=None, wet_by_week=None, competition=None):
     precedent = load_precedent() if precedent is None else precedent
+    competition = load_competition() if competition is None else competition
     wet_by_week = load_wet() if wet_by_week is None else wet_by_week
     lny = date.fromisoformat(season["lny"])
     sat = saturday_on_or_after(lny) + timedelta(weeks=offset)
@@ -74,6 +83,7 @@ def score_weekend(offset, season, precedent=None, wet_by_week=None):
         "afterglow": ROOM[min(after, 3)],
         "tet_near": round({0: 3, 1: 2, 2: 1 if offset > 0 else 0}.get(abs(offset), 0) * 5 / 3),
         "precedent": precedent.get(offset, {}).get("score"),
+        "competition": competition.get(offset, {}).get("score"),
         "weather": None if wet is None else (5 if wet <= 35 else 3 if wet <= 45 else 0),
         "school": school_notes(season, year).get(sat.isoformat(), {}).get("score", 5),
     }
@@ -96,8 +106,8 @@ def rel(offset):
 
 
 def report(season, cfg, config=None):
-    prec, wet = load_precedent(config), load_wet(config)
-    rows = [score_weekend(o, season, prec, wet) for o in season["offsets"]]
+    prec, wet, comp = load_precedent(config), load_wet(config), load_competition(config)
+    rows = [score_weekend(o, season, prec, wet, comp) for o in season["offsets"]]
     head = [label(s) for s, _ in rows]
 
     def table(first, lines):
@@ -117,13 +127,15 @@ def report(season, cfg, config=None):
     return "\n".join(out) + "\n"
 
 
-def season_view(season, cfg, prec, wet):
-    rows = [score_weekend(o, season, prec, wet) for o in season["offsets"]]
+def season_view(season, cfg, prec, wet, comp):
+    rows = [score_weekend(o, season, prec, wet, comp) for o in season["offsets"]]
     notes = {k: {} for k in cfg["factors"]}
     sb = season.get("super_bowl")
     for o, (sat, _) in zip(season["offsets"], rows):
         if o in prec:
             notes["precedent"][label(sat)] = prec[o]["basis"]
+        if o in comp and "competition" in notes:
+            notes["competition"][label(sat)] = comp[o]["basis"]
         why = school_notes(season, sat.year).get(sat.isoformat(), {}).get("why")
         if why:
             notes["school"][label(sat)] = why
@@ -140,8 +152,8 @@ def season_view(season, cfg, prec, wet):
 
 
 def html_page(seasons, cfg, config=None, title=None):
-    prec, wet = load_precedent(config), load_wet(config)
-    data = {"seasons": [season_view(s, cfg, prec, wet) for s in seasons], "factors": cfg["factors"], "lenses": cfg["lenses"]}
+    prec, wet, comp = load_precedent(config), load_wet(config), load_competition(config)
+    data = {"seasons": [season_view(s, cfg, prec, wet, comp) for s in seasons], "factors": cfg["factors"], "lenses": cfg["lenses"]}
     tpl = (HERE / "scorecard.template.html").read_text()
     title = title or cfg.get("title") or "Weekend scorecard"
     return tpl.replace("__TITLE__", _html.escape(title)).replace(

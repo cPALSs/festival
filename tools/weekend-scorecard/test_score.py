@@ -36,6 +36,10 @@ class T(unittest.TestCase):
         # weight 0 by default: SB weekend total unchanged by the product factor
         self.assertEqual(total(sc[2], {"superbowl": 1, "sb_product": 0}), 0)
         self.assertEqual(total(sc[2], {"superbowl": 1, "sb_product": 1}), 50)
+    def test_competition(self):
+        sc = {o: score_weekend(o, S)[1] for o in range(-2, 4)}
+        self.assertEqual(sc[1]["competition"], 0)   # Mardi Gras weekend
+        self.assertEqual(sc[0]["competition"], 5)   # 2026 lull
     def test_missing_data_skipped(self):
         self.assertEqual(total({"a": 5, "b": None}, {"a": 1, "b": 1}), 100)
 
