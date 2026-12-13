@@ -39,6 +39,8 @@
   td.cell[title]::after { content: ""; position: absolute; top: 4px; right: 4px; width: 5px; height: 5px; border-radius: 50%; background: currentColor; opacity: 0.45; }
   tr.off td.cell { opacity: 0.25; }
   tbody tr td, tbody tr th { border-bottom: 1px solid #f1eadc; }
+  tbody tr.group th { text-align: left; padding: 1rem 0.5rem 0.35rem; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--rust); border-bottom: 1px solid var(--line); }
+  tbody tr.group:first-child th { padding-top: 0.5rem; }
   tfoot th, tfoot td { padding-top: 0.8rem; }
   .bar { height: 8rem; display: flex; flex-direction: column; justify-content: flex-end; align-items: center; gap: 0.25rem; }
   .bar i { display: block; width: 70%; border-radius: 6px 6px 2px 2px; background: #d9c9a8; transition: height 0.2s; }
@@ -49,6 +51,8 @@
   .legend i { width: 1.4rem; height: 1rem; border-radius: 4px; display: inline-block; }
   dl { margin: 0; display: grid; grid-template-columns: minmax(10rem, 14rem) 1fr; gap: 0.55rem 1rem; font-size: 0.88rem; line-height: 1.4; }
   dt { font-weight: 700; }
+  dt.group { grid-column: 1 / -1; margin-top: 0.6rem; font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--rust); }
+  dd.group { display: none; }
   dd { margin: 0; color: var(--ink); }
   dd small { display: block; color: var(--muted); }
   .note { font-size: 0.82rem; color: var(--muted); margin: 0.75rem 0 0; line-height: 1.45; }
@@ -125,8 +129,16 @@ function build() {
     td.innerHTML = `<div class="bar"><b></b><i></i></div>`;
     foot.appendChild(td);
   });
+  let group = null;
   keys.forEach((k) => {
     const f = D.factors[k];
+    if (f.group && f.group !== group) {
+      group = f.group;
+      const gr = document.createElement("tr");
+      gr.className = "group";
+      gr.innerHTML = `<th colspan="${2 + S.weekends.length}">${group}</th>`;
+      body.appendChild(gr);
+    }
     const tr = document.createElement("tr");
     tr.dataset.key = k;
     tr.innerHTML = `<th class="factor">${f.label}<span class="status ${f.status}">${f.status}</span></th><td class="weight"><input type="range" min="0" max="5" step="1" aria-label="Weight for ${f.label}"> <output></output></td>`;
@@ -172,7 +184,7 @@ function total(scores) {
 }
 
 function render() {
-  body.querySelectorAll("tr").forEach((tr) => {
+  body.querySelectorAll("tr[data-key]").forEach((tr) => {
     const k = tr.dataset.key;
     tr.querySelector("input").value = weights[k] || 0;
     tr.querySelector("output").textContent = weights[k] || 0;
@@ -188,8 +200,13 @@ function render() {
 }
 
 const sources = $("sources");
+let srcGroup = null;
 keys.forEach((k) => {
   const f = D.factors[k];
+  if (f.group && f.group !== srcGroup) {
+    srcGroup = f.group;
+    sources.insertAdjacentHTML("beforeend", `<dt class="group">${f.group}</dt><dd class="group"></dd>`);
+  }
   sources.insertAdjacentHTML("beforeend", `<dt>${f.label}</dt><dd>${f.principle}<small>${f.voice} · ${f.source} · ${f.status}</small></dd>`);
 });
 

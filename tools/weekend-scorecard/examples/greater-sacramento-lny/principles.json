@@ -1,163 +1,177 @@
 {
   "title": "Greater Sacramento LNY weekend scorecard (EGLNY worked example)",
   "factors": {
-    "spending": {
-      "label": "Spending capture",
-      "principle": "Hold it early to capture personal spending: earlier scores higher",
-      "voice": "Sponsor / spending lens",
-      "source": "EGLNY organizers, 2026-12-13",
-      "status": "proposed"
+    "tet_near": {
+      "label": "Close to Tết",
+      "principle": "Near Tết scores higher: a weekend too far from Tết becomes too distant a memory (scale: week 0 = 5, ±1 = 3, +2 = 2, else 0)",
+      "voice": "Festival director",
+      "source": "scale from LNY weekend booking decision engine F1",
+      "status": "proposed",
+      "group": "Timing around Tết"
     },
     "family": {
       "label": "Family time",
       "principle": "Don't compete with family Tết time: further from the Tết weekend scores higher; after it preferred",
       "voice": "Family lens",
       "source": "EGLNY organizers, 2026-12-13",
-      "status": "proposed"
+      "status": "proposed",
+      "group": "Timing around Tết"
     },
-    "superbowl": {
-      "label": "Super Bowl",
-      "principle": "Super Bowl weekend counts against",
-      "voice": "Festival director",
+    "spending": {
+      "label": "Spending capture",
+      "principle": "Hold it early to capture personal spending: earlier scores higher",
+      "voice": "Sponsor / spending lens",
       "source": "EGLNY organizers, 2026-12-13",
-      "status": "proposed"
-    },
-    "sb_product": {
-      "label": "Super Bowl product",
-      "principle": "We have something compelling for the sports crowd (e.g. a Tết Tailgate), which offsets the Super Bowl factor. Scores only the Super Bowl weekend; off by default (weight 0)",
-      "voice": "Festival director",
-      "source": "LNY decision engine (Tết Tailgate)",
-      "status": "proposed"
-    },
-    "valentine_product": {
-      "label": "Valentine's product",
-      "principle": "We have a date-night product (e.g. couples' lantern hour) that draws couples on Valentine's weekend. Scores only that weekend (Feb 14's own weekend, else the one before); off by default (weight 0)",
-      "voice": "Festival director",
-      "source": "EGLNY organizers, 2026-12-13",
-      "status": "proposed"
+      "status": "proposed",
+      "group": "Timing around Tết"
     },
     "rollup": {
       "label": "Roll-up",
       "principle": "Smaller events need room before ours to build toward it: more season weekends before ours scores higher (0 before = 0, 1 = 2, 2 = 4, 3+ = 5; season opens the first weekend clear of New Year)",
       "voice": "Festival Season Network",
       "source": "FSN Principles P1",
-      "status": "proposed"
+      "status": "proposed",
+      "group": "Season shape"
     },
     "afterglow": {
       "label": "Afterglow",
       "principle": "Events after ours carry the glow forward: more season weekends after ours scores higher (0 after = 0, 1 = 2, 2 = 4, 3+ = 5; season closes the last weekend of February, or 3 weeks after the Tết weekend if later)",
       "voice": "Festival Season Network",
       "source": "FSN Principles P1",
-      "status": "proposed"
-    },
-    "tet_near": {
-      "label": "Close to Tết",
-      "principle": "Near Tết scores higher: a weekend too far from Tết becomes too distant a memory (scale: week 0 = 5, ±1 = 3, +2 = 2, else 0)",
-      "voice": "Festival director",
-      "source": "scale from LNY weekend booking decision engine F1",
-      "status": "proposed"
+      "status": "proposed",
+      "group": "Season shape"
     },
     "precedent": {
       "label": "NorCal precedent",
       "principle": "Weekends where NorCal LNY / Chinese New Year celebrations have historically landed score higher (Sacramento 2026 draw map + SF Chinese New Year Parade 2024–2026)",
       "voice": "Festival director",
       "source": "LNY decision engine, 2026 draw map; precedent.json",
-      "status": "proposed"
+      "status": "proposed",
+      "group": "Season shape"
     },
     "competition": {
       "label": "LNY competition",
       "principle": "Less competing draw from other Lunar New Year events on the same weekend scores higher (Σ estimated attendance, not event counts; decision engine F3). Pulls against precedent: be in the season people expect, not on the biggest LNY draw's weekend",
       "voice": "Decision engine",
       "source": "LNY decision engine F3 + 2026 draw map; competition.json",
-      "status": "proposed"
+      "status": "proposed",
+      "group": "Competing draws"
     },
     "mardi_gras": {
       "label": "Mardi Gras competition",
       "principle": "Avoid Mardi Gras: the weekend before Fat Tuesday loses 3; Sacramento's City of Trees parade weekend loses 5 when its date is known, 3 across its usual window (Feb 20 – Mar 10) when it isn't",
       "voice": "Festival director",
       "source": "City of Trees dates: 2024 Mar 9, 2025 Feb 22, 2026 Feb 28",
-      "status": "proposed"
+      "status": "proposed",
+      "group": "Competing draws"
+    },
+    "superbowl": {
+      "label": "Super Bowl",
+      "principle": "Super Bowl weekend counts against",
+      "voice": "Festival director",
+      "source": "EGLNY organizers, 2026-12-13",
+      "status": "proposed",
+      "group": "Competing draws"
+    },
+    "sb_product": {
+      "label": "Super Bowl product",
+      "principle": "We have something compelling for the sports crowd (e.g. a Tết Tailgate), which offsets the Super Bowl factor. Scores only the Super Bowl weekend; off by default (weight 0)",
+      "voice": "Festival director",
+      "source": "LNY decision engine (Tết Tailgate)",
+      "status": "proposed",
+      "group": "Competing draws"
+    },
+    "valentine_product": {
+      "label": "Valentine's product",
+      "principle": "We have a date-night product (e.g. couples' lantern hour) that draws couples on Valentine's weekend. Scores only that weekend (Feb 14's own weekend, else the one before); off by default (weight 0)",
+      "voice": "Festival director",
+      "source": "EGLNY organizers, 2026-12-13",
+      "status": "proposed",
+      "group": "Competing draws"
     },
     "three_day": {
       "label": "3-day holiday weekend",
       "principle": "MLK Day and Presidents Day weekends score lower (2): families travel. Flip it if your crowd stays local and the free Monday helps",
       "voice": "Festival director",
       "source": "decision engine F7 (holiday-travel weekends)",
-      "status": "proposed"
-    },
-    "weather": {
-      "label": "Dry odds",
-      "principle": "Engine F5: wet-weekend rate by ISO week",
-      "voice": "Decision engine",
-      "source": "Engine section 2.1",
-      "status": "data"
+      "status": "proposed",
+      "group": "Calendar and conditions"
     },
     "school": {
       "label": "School / exams",
       "principle": "Avoid SAT/ACT and known exam weekends (3-day holiday weekends are their own factor)",
       "voice": "Decision engine",
       "source": "Engine section 1.8",
-      "status": "provisional"
+      "status": "provisional",
+      "group": "Calendar and conditions"
+    },
+    "weather": {
+      "label": "Dry odds",
+      "principle": "Engine F5: wet-weekend rate by ISO week",
+      "voice": "Decision engine",
+      "source": "Engine section 2.1",
+      "status": "data",
+      "group": "Calendar and conditions"
     }
   },
   "lenses": {
     "Equal weights": {
-      "spending": 1,
+      "tet_near": 1,
       "family": 1,
-      "superbowl": 1,
-      "sb_product": 0,
-      "valentine_product": 0,
+      "spending": 1,
       "rollup": 1,
       "afterglow": 1,
-      "tet_near": 1,
       "precedent": 1,
       "competition": 1,
       "mardi_gras": 1,
+      "superbowl": 1,
+      "sb_product": 0,
+      "valentine_product": 0,
       "three_day": 1,
-      "weather": 1,
-      "school": 1
+      "school": 1,
+      "weather": 1
     },
     "Spending first": {
-      "spending": 3,
+      "tet_near": 1,
       "family": 1,
-      "superbowl": 1,
-      "sb_product": 0,
-      "valentine_product": 0,
+      "spending": 3,
       "rollup": 1,
       "afterglow": 1,
-      "tet_near": 1,
       "precedent": 1,
       "competition": 1,
       "mardi_gras": 1,
+      "superbowl": 1,
+      "sb_product": 0,
+      "valentine_product": 0,
       "three_day": 1,
-      "weather": 1,
-      "school": 1
+      "school": 1,
+      "weather": 1
     },
     "Family first": {
-      "spending": 1,
+      "tet_near": 1,
       "family": 3,
-      "superbowl": 1,
-      "sb_product": 0,
-      "valentine_product": 0,
+      "spending": 1,
       "rollup": 1,
       "afterglow": 1,
-      "tet_near": 1,
       "precedent": 1,
       "competition": 1,
       "mardi_gras": 1,
-      "three_day": 1,
-      "weather": 1,
-      "school": 1
-    },
-    "Decision engine 1.4": {
+      "superbowl": 1,
       "sb_product": 0,
       "valentine_product": 0,
+      "three_day": 1,
+      "school": 1,
+      "weather": 1
+    },
+    "Decision engine 1.4": {
       "tet_near": 3,
       "competition": 2,
       "mardi_gras": 1,
+      "sb_product": 0,
+      "valentine_product": 0,
       "three_day": 1,
-      "weather": 1,
-      "school": 2
+      "school": 2,
+      "weather": 1
     }
   }
 }
