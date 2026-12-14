@@ -27,5 +27,5 @@ python3 -m unittest tests/test_engine.py -v
 ## Related
 
 - [Market Landscape](research.html) — season context for vendor demand
-- [Auspicious Date Picker](auspicious-date-picker.html) — weekend choice before vendor lock
+- [Weekend Scorecard](weekend-scorecard.html) — weekend choice before vendor lock
 - [Weather Risk Monitor](weather-cancel-aid.html) — rain/wind posture on festival days

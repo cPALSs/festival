@@ -27,7 +27,7 @@ Shared Drive layout: **`Festival Network / Research`** (not Marketing) for marke
 
 Start from the [homepage toolkit](/) — tools any festival organizer can fork:
 
-- [Auspicious Date Picker](auspicious-date-picker.html) — which weekend to book
+- [Weekend Scorecard](weekend-scorecard.html) — which weekend to book
 - [Weather Risk Monitor](weather-cancel-aid.html) — NWS clear / modify / cancel posture
 - [Food Menu Curator](food-menu-curator.html) — vendor composition + public menu
 - [Season Coordinator](season-coordination.html) · [Market Landscape](research.html) · [Staff Recruitment](staff-recruitment-checklist.html)
