@@ -1,71 +1,37 @@
 ---
-title: Google Workspace MCP (cPALSs)
+title: Google Workspace MCP
 layout: default
 ---
 
-Cursor agents use a **local** [workspace-mcp](https://github.com/taylorwilsdon/google_workspace_mcp) stdio server (taylorwilsdon) for Drive, Docs, Sheets, Slides, Gmail, Calendar, and related Workspace APIs as **bao@cpalss.com**.
+An AI agent can read and update your festival's Google Drive, Docs, Sheets, Slides, Gmail and Calendar through an **MCP server** (Model Context Protocol). We use the open-source [workspace-mcp](https://github.com/taylorwilsdon/google_workspace_mcp) server, run locally on the organizer's own computer, so the agent works with the same files and permissions the organizer already has.
 
-This replaces Google’s hosted product MCP endpoints (`drivemcp.googleapis.com`, etc.), which often return `PERMISSION_DENIED` on data tools even after successful OAuth.
+We run it locally rather than through Google's hosted MCP endpoints, which in our testing often refused data requests even after sign-in succeeded.
 
-## Cursor MCP config
+## What you need
 
-Wired in the coalition monorepo `.cursor/mcp.json`:
+- A Google account for the festival (a shared organization account works better than a personal one).
+- A **Google Cloud project** the festival controls.
+- [uv](https://github.com/astral-sh/uv), which runs the server.
+- An AI tool that supports MCP servers, such as Cursor or Claude Code.
 
-| Cursor server id | Account | Launcher |
-|------------------|---------|----------|
-| `workspace-cpalss` | bao@cpalss.com | `~/tools/workspace-mcp/start-cpalss.sh` |
+## Set it up
 
-Bao Thoughts multi-root companion:
+1. **Create a Google Cloud project** for the festival, or reuse one you already have.
+2. **Turn on the APIs** you plan to use, under *APIs & Services*: Drive, Docs, Sheets, Slides, Gmail, Calendar, and People if you want contacts. The regular product APIs are all you need. The hosted `*mcp.googleapis.com` services are not required.
+3. **Create an OAuth client** of type *Web application*, and add the server's local callback as a redirect URI (for example `http://localhost:8000/oauth2callback`). Download the client JSON and keep it outside any git repository.
+4. **Add the server to your AI tool's MCP config**, pointing it at a small launcher script that sets the client file, the account and the port. Give each Google account its own server entry and its own port, so tokens never mix.
+5. **Make the first tool call.** A browser window opens for Google consent. Approve it as the festival account. The token is stored on your computer and refreshed automatically.
 
-| Cursor server id | Account | Launcher |
-|------------------|---------|----------|
-| `workspace-baohouse` | bao@baohouse.net | `~/tools/workspace-mcp/start-baohouse.sh` |
+workspace-mcp has tool tiers (`core`, `extended`, `complete`). `extended` covers everyday festival work.
 
-Also on cPALSs: `zoom-workspace` via `~/tools/zoom-mcp` (credentials in vault root).
+## Good habits
 
-OAuth client JSON (gitignored home paths):
-
-- cPALSs: `~/.config/google-workspace-mcp/profiles/cpalss/cursor-remote-oauth-web-client.json` (fallback: `credentials.json`)
-- Baohouse: `~/.config/google-workspace-mcp/profiles/baohouse/…`
-
-Per-account token store (created on first consent):
-
-- `~/.google_workspace_mcp/credentials/cpalss/`
-- `~/.google_workspace_mcp/credentials/baohouse/`
-
-### Redirect URIs (required)
-
-Register on each project’s Web OAuth client:
-
-- cPALSs (`cpalss-hub`): `http://localhost:8802/oauth2callback`
-- Baohouse (`baohouse-hub`): `http://localhost:8801/oauth2callback`
-
-Tool tier default: **extended** (`TOOL_TIER=core|extended|complete` overrides).
-
-Requires [uv/uvx](https://github.com/astral-sh/uv). First tool call opens browser consent for that account.
-
-### Google Cloud project APIs
-
-Project for cPALSs OAuth: `cpalss-hub` (`138932533147`). Enable **classic** product APIs:
-
-Drive, Docs, Sheets, Slides, Gmail, Calendar (`calendar-json.googleapis.com`), People (as needed).
-
-Hosted `*mcp.googleapis.com` services are **not** required for local workspace-mcp.
-
-### OAuth client
-
-Web application client is fine when redirect URIs above are registered. Script auth (Node publishers) remains separate: `Operations/Festival Network/scripts/lib/google-workspace-auth.mjs` and `.google-workspace-oauth.json`.
-
-## Agent usage
-
-Discover tools with `GetMcpTools` on `workspace-cpalss`. Prefer live Sheets/Drive over inventing vault rows. Shared Drive root: `0APxvAne5TWRdUk9PVA`. Folder create/rename/move/delete → mirror vault structure per the vault ↔ Drive sync rule.
-
-**MCP first for Sheets/Drive.** Ordinary reads/writes use MCP tools. When MCP cannot express the edit (notably mid-sheet **row insert/delete** — no `insertDimension` tool), call the Sheets API from Node using the **live MCP session** at `~/.google_workspace_mcp/credentials/cpalss/bao@cpalss.com.json` — not profile `tokens.json` alone (often stale while MCP still works). Full agent rule: [`.cursor/rules/google-workspace-mcp.mdc`](../../../.cursor/rules/google-workspace-mcp.mdc).
-
-After syncing vault markdown into a Google Doc, apply the cPALSs Doc theme and run table optimize — see the markdown-to-google-doc Cursor rule.
+- **Read the live file, don't copy it.** Agents should read the current Sheet or Doc each time instead of keeping their own copy that goes stale.
+- **Fall back to the API for gaps.** Some edits, such as inserting or deleting rows in the middle of a sheet, aren't MCP tools yet. A short script calling the Sheets API with the same signed-in token handles those.
+- **Keep credentials local.** Client secrets and tokens never go in a repository, a shared doc or a chat.
+- **Format after import.** When an agent turns Markdown into a Google Doc, apply your Doc theme and fix table widths afterward. Native import leaves tables cramped.
 
 ## Related
 
-- Sheets registries: [google-sheets-mcp.html](google-sheets-mcp)
-- Drive/Docs festival notes: [google-drive-mcp.html](google-drive-mcp)
-- Launcher README: `~/tools/workspace-mcp/README.md`
+- [Gmail](google-gmail-mcp) · [Calendar](google-calendar-mcp) · [Drive and Docs](google-drive-mcp) · [Sheets](google-sheets-mcp)
+- [Zoom MCP](zoom-mcp) for meeting summaries and transcripts

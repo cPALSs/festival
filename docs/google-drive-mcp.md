@@ -1,82 +1,27 @@
 ---
-title: Google Drive + Docs MCP Setup
+title: Drive and Docs with an AI agent
 layout: default
 ---
 
-Google Docs and Drive folders for **specific festivals** live in each **project folder** in the coalition cPALSs monorepo — not in the public [festival](https://github.com/cPALSs/festival) repo. Cursor agents read and write via **`workspace-cpalss`** / **`workspace-cpalss`** — see [Google Workspace MCP](google-workspace-mcp).
+Drive and Docs run through the same [Google Workspace MCP](google-workspace-mcp) server as Sheets and Gmail.
 
-## Drive registries (per festival)
+## Keep festival files in the festival's Drive
 
-Festival Network holds an **index** only: [drive-registry.json](https://github.com/cPALSs/festival/blob/main/assets/drive-registry.json)
+Each festival keeps its live Docs and Sheets (sponsorship packet, budget, vendor quotes, staff directory) in its own Shared Drive. This public site holds only methods, templates and an [index of Drive registries](https://github.com/cPALSs/festival/blob/main/assets/drive-registry.json). A **Drive registry** is a small JSON file in each festival's project folder that lists the IDs of its key Docs and Sheets, so scripts and agents can find them without searching.
 
-| Festival | Registry file (coalition monorepo) |
-|----------|-------------------------------------|
-| MAF 2026 | `Programs/Mid-Autumn Festival/2026/drive-registry.json` |
-| LNY 2026 | `Programs/Lunar New Year/2026/drive-registry.json` |
+## Reusable templates
 
-Project scripts (export PDF, sync sheets, etc.) live under each project's `scripts/` folder and import shared OAuth helpers from `Operations/Festival Network/scripts/lib/` in the monorepo.
+The [festival repository](https://github.com/cPALSs/festival) has templates any organizer can copy into Drive: a cash sponsorship packet, sponsorship PDF settings, a media sponsor brief, online sponsorship and crowdfunding, a post-event sponsor report and a post-event metrics inventory.
 
-## Generic templates (Festival Network monorepo)
+## Working rules
 
-Reusable across festivals — copy or upload to Drive from project setup scripts:
+- **The Google Doc is the source of truth** for live copy such as a sponsorship packet. Edit there, then export the PDF.
+- **Don't upload raw Markdown** with the `text/markdown` type and call it done. It imports as plain formatting. Convert it, then apply your Doc theme.
+- **Watch for Markdown traps on import:**
+  - A pair of `~` becomes strikethrough. Write "about 2,000" instead of "~2,000".
+  - `*` and `_` inside words can turn into italics or bold.
+  - Tables import with cramped columns. Fix column widths after every sync.
 
-| Template | Path (coalition monorepo) |
-|----------|---------------------------|
-| Sponsorship packet standard (cash PDF) | `Operations/Festival Network/scripts/content/sponsorship-packet-standard.md` |
-| Sponsorship PDF generation (portrait, margins) | `Operations/Festival Network/scripts/content/sponsorship-pdf-generation.md` |
-| Media sponsor brief standard | `Operations/Festival Network/scripts/content/media-sponsor-brief-standard.md` |
-| Online sponsorship & crowdfunding | `Operations/Festival Network/scripts/content/online-sponsorship-crowdfunding-standard.md` |
-| Post-event sponsor report | `Operations/Festival Network/scripts/content/post-event-sponsor-report-template.md` |
-| Post-event metrics inventory | `Operations/Festival Network/scripts/content/post-event-metrics-inventory.md` |
+## Related
 
-Festival-specific seeds (packet copy, debrief templates, staff directory) belong in the **project repo**, not the public festival site.
-
-## Auth
-
-MCP auth: [Google Workspace MCP](google-workspace-mcp) (Cursor servers `workspace-cpalss`, `workspace-cpalss`, …).
-
-Script OAuth (PDF export, publish pipelines) still uses `.google-workspace-oauth.json` at the cPALSs root:
-
-```bash
-npm run mcp:oauth -w festival
-```
-
-## Agent tools (Drive / Docs)
-
-Via **`workspace-cpalss`** and **`workspace-cpalss`**. Discover exact tool names with Cursor’s MCP tool list (`GetMcpTools`) — official Google Workspace MCP names differ from the retired `@dguido/google-workspace-mcp` tools.
-
-**Policy docs:** Repo markdown is draft source; publish formatted copies with:
-
-```bash
-node "Governance/People/scripts/publish-volunteer-policy-docs.mjs"
-```
-
-Do **not** upload raw `.md` via Drive `text/markdown` — it renders as unformatted markdown in Docs.
-
-## Markdown import gotchas
-
-When pushing `.md` to Google Docs via Drive (`media: text/markdown`):
-
-- **`~` (tilde)** — paired tildes become strikethrough. Use `about 2,000` instead of `~2,000`.
-- **`*` / `_`** — mid-word emphasis can become bold/italic unintentionally.
-- **Tables** — native import does not set readable column widths. After every Markdown→Doc sync, run `optimizeDocumentTables` from `scripts/lib/markdown-to-google-doc.mjs`. If preferred width exceeds the body content column, ask before switching to landscape / wider page.
-
-## Operating rules
-
-- **Google Doc = source of truth** for live sponsorship packet copy in each festival project
-- **Festival Network** = OAuth tooling, generic templates, market landscape sheets — not festival-specific copy or Drive IDs
-- **Sheets** for market landscape research — see [google-sheets-mcp.html](google-sheets-mcp) (same Workspace MCP)
-
-## Example: MAF 2026 project scripts
-
-From `Programs/Mid-Autumn Festival/2026/` in the coalition monorepo:
-
-```bash
-npm run export-sponsorship-pdf   # after Google Doc edits
-npm run sponsor-setup            # pipeline, templates, packet seed → Doc
-npm run export-budget-sheet
-npm run vendor-quotes
-npm run staff-directory
-```
-
-See that project's `drive-registry.json` for Doc/Sheet IDs and folder links.
+- [Google Workspace MCP](google-workspace-mcp) · [Gmail](google-gmail-mcp) · [Calendar](google-calendar-mcp) · [Sheets](google-sheets-mcp)

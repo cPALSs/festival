@@ -1,35 +1,44 @@
 ---
-title: Meeting workflow (Zoom MCP + local repo)
+title: Meeting workflow
 layout: default
+redirect_from:
+  - /zapier-deprecation.html
+  - /zapier-deprecation
 ---
 
-cPALSs no longer exports Zoom AI summaries to Notion via Zapier. Agents and humans use this flow instead.
+Our committee meets weekly on Zoom. Instead of copying every AI summary into a notes app, we leave summaries, transcripts and recordings in Zoom and pull them on demand with the [Zoom MCP](zoom-mcp). Only the decisions and open tasks move into the places people actually work.
 
 ## After a meeting
 
-1. **Daily sync** — The [daily project brief](../../../.cursor/skills/daily-project-brief/SKILL.md) pulls **cPALSs Board Weekly** and **Festival Projects Weekly** summaries / next steps, reconciles Bao / Festivals Chair tasks onto the Festivals tracker, and **refreshes the upcoming Board agenda** when those tasks moved. See [zoom.md](../../../.cursor/skills/daily-project-brief/zoom.md) · [board-agenda.md](../../../.cursor/skills/daily-project-brief/board-agenda.md).
-2. **On demand** — Ask Cursor to pull any other call from Zoom (`search` `zoom_meeting` → `get_meeting_assets` / `get_recording_resource`).
-3. **Save locally only if substantive** — Create or update a file under `Operations/Board Desk/` when:
-   - The meeting produced decisions worth re-reading later (e.g. board debrief).
-   - You need a **living checklist** with open items (rare for routine standups).
-   - Festivals Committee / Festival Projects Weekly open actions → `Operations/Festivals Committee/Festivals Committee Tracker.md` (not Board Desk).
-4. **Skip** creating extra files when the Zoom recap plus tracker / agenda update is enough.
+1. **Update the tracker.** Read the summary and next steps, and move each action item onto the committee's task tracker with an owner.
+2. **Update the next agenda.** If a task on the upcoming agenda moved, refresh the agenda so the next meeting starts from the current state.
+3. **Write a note only when it earns one.** Save a separate meeting note when the meeting produced decisions worth re-reading later, or when you need a living checklist. Skip it when the summary plus the tracker update is enough.
+4. **Pull anything else on demand.** Ask the agent to search Zoom for any other call (`search_meetings`, then `get_meeting_assets` or `get_recording_resource`).
 
-Filling **minutes** after a held Board meeting is a separate skill (`board-minutes`) — not the daily brief. Republishing the **next** agenda Doc when status moved **is** the daily brief.
+Formal **minutes** for a board meeting are their own step, written after the meeting is held. Refreshing the next agenda is part of the regular follow-up.
 
 ## Before a meeting
 
-- Update the relevant agenda in `Community/meeting-notes/` (e.g. `VACOS/Festival Projects Weekly agenda.md`) or Board drafts under `Operations/Board Desk/` when publishing Board minutes.
-- Operational finance checklists stay in the relevant project season folder (e.g. `Programs/Lunar New Year/2026/Finance & Administration/`).
+- Update the agenda from the tracker and anything that came in since the last meeting.
+- Keep money and sponsor checklists in that season's folder, next to the work they track.
 
 ## Where things live
 
-| Content | Location |
-|---------|----------|
-| AI summary, transcript, recording | Zoom (via MCP) |
-| Pinned meeting notes | `Operations/Board Desk/*.md` |
-| Finance / sponsor checklists | `Programs/Lunar New Year/2026/Finance & Administration/LNY-2026-*.md` |
-| Tabular research | Google Sheets |
-| Official coalition docs | Google Drive |
+| Content | Home |
+|---------|------|
+| AI summary, transcript, recording | Zoom (pulled through MCP) |
+| Action items | The committee task tracker |
+| Decisions worth re-reading | A short meeting note |
+| Finance and sponsor checklists | The season's folder |
+| Research tables | Google Sheets |
+| Official documents | Google Drive |
 
-Agent rules: `.cursor/rules/zoom-mcp.mdc` and `.cursor/rules/local-ops.mdc` in the coalition monorepo.
+## Why we stopped exporting to a notes app
+
+We used to run a Zapier automation that copied every Zoom summary into Notion. Most pages were never opened again, the copies drifted from what people actually did, and it was one more subscription. Pulling from Zoom on demand gives the same summaries with nothing to maintain.
+
+If you're making the same switch:
+
+1. Set up the [Zoom MCP](zoom-mcp) and test that it returns a recent summary.
+2. Turn off the automation that writes meeting summaries to your notes app, and any CSV export that goes with it.
+3. Move anything still in use (open checklists, decisions) to its new home, then cancel the notes-app plan once you no longer need the old pages.

@@ -22,7 +22,7 @@ python3 -m unittest tests/test_engine.py -v
 ## Naming & public menus
 
 - [Food menu item naming guidelines](lny/food-menu-item-naming-guidelines) — guest-facing dish names
-- Eventeny apply-time patterns (LNY 2027): [vendor platform migration notes](lny/lny-2027-vendor-platform-eventeny-migration)
+- Eventeny apply-time patterns (LNY 2027): [Moving vendor applications to Eventeny](lny/lny-2027-vendor-platform-eventeny-migration)
 
 ## Related
 

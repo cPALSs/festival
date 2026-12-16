@@ -1,12 +1,10 @@
-> **Canonical (cPALSs vault):** `Programs/Lunar New Year/2027/Business Development/Food Menu Item Naming Guidelines.md` — edit there; this copy is for the festival git tree.
+---
+title: Food menu item naming guidelines
+---
 
-# LNY 2027 — Food menu item naming guidelines
+**Audience:** food, drink and snack vendors applying to a festival, and the staff who review them and publish the public menu. Written for Elk Grove Lunar New Year Tết 2027; reusable by any festival with an online food menu.
 
-**Audience:** Food / drink / snack applicants (Eventeny Q1 capability + Q2 signatures)  
-**Also for:** Vendor Director review, public menu publish, guest “By type / By cuisine” browse  
-**Status:** Install for 2027 application copy · paste Eventeny help text below  
-
-Related: [Eventeny Migration — Food application](lny-2027-vendor-platform-eventeny-migration.md#food-application-eventeny-custom-questions) · [Food Flow Model](Food%20Flow%20Model.md)
+Related: [Moving vendor applications to Eventeny](lny-2027-vendor-platform-eventeny-migration#food-application-questions) · [Food Menu Curator](../food-menu-curator)
 
 ---
 
@@ -105,7 +103,6 @@ Under **meals** (and sometimes snacks), we add a **second level** for the public
 | Mexican / Latin | tacos, elote, carnitas, aguas, pupusas |
 | Japanese / Korean | teriyaki, musubi, katsu, bulgogi *(only when present)* |
 | Asian | Pan-Asian generics (fried rice, noodle soup, sticky rice, rice plates, pork belly over rice) when no tighter lane fits |
-| Mexican / Latin | tacos, elote, carnitas, aguas, pupusas |
 | Mediterranean | chicken/lamb over rice, gyros, shawarma |
 | American / fair classics | funnel cake, corn dog, turkey leg, loaded fries |
 | Fusion | Explicit fusion names / tags only |
@@ -127,7 +124,7 @@ Applicants are **not** required to pick a DoorDash-style cuisine on day one. **S
 
 Cuisine lanes: Vietnamese · Chinese · Filipino · Lao / Thai · Japanese / Korean · Asian · Mexican / Latin · Mediterranean · American / fair classics · Fusion · Other · Snacks · Sweets · Drinks.
 
-**Classify the food item first.** Vendor name / optional `menu_concept` is guidance only when the dish name is ambiguous (e.g. “Skewers” at Lien’s Chinese → Chinese; Rhome’s “Filipino fusion” helps *The Gang Wangs*). Do **not** stamp commodity sides (**Bottled water**, **Canned soda**) with the vendor’s cuisine — they belong under **Drinks**.
+**Classify the food item first.** Vendor name / optional `menu_concept` is guidance only when the dish name is ambiguous (e.g. “Skewers” from a Chinese kitchen → Chinese; a “Filipino fusion” menu concept places a branded item name). Do **not** stamp commodity sides (**Bottled water**, **Canned soda**) with the vendor’s cuisine — they belong under **Drinks**.
 
 Optional `cuisine` on an **item** overrides inference. Format: `meals` · `snacks` · `sweets` · `drinks`. Snacks / sweets may **double-list** under a known cuisine lane and their format section. Unclassified snacks/sweets stay under **Snacks** / **Sweets** only — not **Other** or **Fusion**.
 
@@ -167,7 +164,7 @@ Do **not** put the note in parentheses in the title. If a vendor submits `Bánh 
 ### Social media (Instagram preferred; Facebook OK)
 
 > Business Instagram or Facebook (Instagram preferred if you have both).  
-> Examples: `@rhomes_bistro` · `instagram.com/rhomes_bistro` · Facebook page URL.  
+> Examples: `@yourbusiness` · `instagram.com/yourbusiness` · Facebook page URL.  
 > We use this for menu scoring and occasional food highlight posts — **not** to post every menu item.  
 > No public page? Write **none**. Optional: TikTok on a second line.
 
@@ -202,7 +199,7 @@ Do **not** put the note in parentheses in the title. If a vendor submits `Bánh 
 
 ## Staff checklist (review)
 
-- [ ] Menu concept on file when item names are branded/generic (e.g. Filipino fusion for Rhome’s); use for staff cuisine hints — do **not** stamp commodity sides with it.
+- [ ] Menu concept on file when item names are branded/generic (e.g. “Filipino fusion”); use for staff cuisine hints — do **not** stamp commodity sides with it.
 - [ ] Social on file — Instagram preferred, Facebook OK (`instagram_handle` and/or FB URL), or explicit **none**. Do not leave blank and hunt later.
 - [ ] Q2 count ≤ booth `signature_limit` (flag `SIGNATURE_OVER_LIMIT` if not).
 - [ ] Public publish = accepted offer items only — never full Q1 capability.
@@ -216,6 +213,5 @@ Do **not** put the note in parentheses in the title. If a vendor submits `Bánh 
 
 ## Out of scope here
 
-- Dietary / allergen checkboxes — see Eventeny Migration § Menu metadata  
-- Primary archetype / throughput — see [Food Flow Model](Food%20Flow%20Model.md)  
-- Booth fees and SKUs — see Eventeny Migration § Vendor product SKUs  
+- Dietary and allergen checkboxes, and the primary food category: see [Moving vendor applications to Eventeny](lny-2027-vendor-platform-eventeny-migration#menu-tags-filled-in-together)  
+- Booth fees: see the festival's [vendor booths page](https://eglny.com/vendor-booths/)  

@@ -1,26 +1,25 @@
 ---
-title: Google Gmail MCP (coalition monorepo)
+title: Gmail with an AI agent
 layout: default
 ---
 
-Gmail is **`workspace-cpalss`**. Setup and auth: [Google Workspace MCP](google-workspace-mcp).
+Gmail runs through the same [Google Workspace MCP](google-workspace-mcp) server as Drive and Sheets. No separate server is needed.
 
-## Prerequisites
+## Set it up
 
-1. In Google Cloud → **APIs & Services** → enable **Gmail API** (same project as Drive / Workspace MCP).
-2. In Cursor **Settings → MCP**, connect/authenticate **`workspace-cpalss`** as **bao@cpalss.com** with compose scope if you need drafts/send.
+1. In your Google Cloud project, turn on the **Gmail API** (*APIs & Services*).
+2. Sign in to the Workspace MCP server as the festival account. Include the compose scope only if you want the agent to write drafts or send mail.
 
-## Agent tools (high level)
+## What agents can do
 
-Discover exact tool names with Cursor’s MCP tool list (`GetMcpTools`). Typical intents: search/read threads, draft or send mail (when scopes allow), label/triage.
+Search and read threads, draft replies, send mail when the scope allows it, and apply labels for triage. Your AI tool's MCP tool list shows the exact tool names.
 
-## Board reminder fan-out
+## Good habits
 
-After auth, agents can send the email leg of [Board Reminder Fan-out Process](../../../Board%20Desk/Board%20Reminder%20Fan-out%20Process.md) to `board@` · `advisory@` · `chairs@`. SMS stays manual until carriers/gateways are ready.
+- **Draft first.** Let the agent write drafts and have a person send anything that goes outside the team.
+- **Mind volume.** A personal or staff mailbox is the wrong tool for announcements to large lists. Use a mailing-list service with unsubscribe links, so your normal mail keeps landing in inboxes.
+- **Write HTML bodies.** Gmail doesn't render Markdown, so `**bold**` and `[links](…)` arrive as literal characters unless the body is converted to HTML first.
 
 ## Related
 
-- Workspace MCP: [google-workspace-mcp.html](google-workspace-mcp)
-- Calendar: [google-calendar-mcp.html](google-calendar-mcp)
-- Drive/Docs: [google-drive-mcp.html](google-drive-mcp)
-- Sheets: [google-sheets-mcp.html](google-sheets-mcp)
+- [Google Workspace MCP](google-workspace-mcp) · [Calendar](google-calendar-mcp) · [Drive and Docs](google-drive-mcp) · [Sheets](google-sheets-mcp)

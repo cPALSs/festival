@@ -1,27 +1,21 @@
 ---
-title: Google Calendar MCP (coalition monorepo)
+title: Google Calendar with an AI agent
 layout: default
 ---
 
-Calendar is **`workspace-cpalss`**. Setup and auth: [Google Workspace MCP](google-workspace-mcp).
+Calendar runs through the same [Google Workspace MCP](google-workspace-mcp) server as Drive and Gmail.
 
-## Prerequisites
+## Set it up
 
-1. In Google Cloud → **APIs & Services** → enable **Google Calendar API** (same project as Drive / Workspace MCP).
-2. In Cursor **Settings → MCP**, connect/authenticate **`workspace-cpalss`** as **bao@cpalss.com**.
+1. In your Google Cloud project, turn on the **Google Calendar API** (*APIs & Services*).
+2. Sign in to the Workspace MCP server as the festival account.
 
-Script OAuth (non-MCP) still uses `.google-workspace-oauth.json`:
+## What agents can do
 
-```bash
-npm run mcp:oauth -w festival
-```
+List calendars and events, check free/busy, and create, update or delete events when the scope allows it. Your AI tool's MCP tool list shows the exact tool names.
 
-## Agent tools (high level)
-
-Discover exact tool names with Cursor’s MCP tool list (`GetMcpTools`). Typical intents: list calendars/events, create/update/delete events when scopes allow, free/busy.
+**Check the date.** Before an agent sends an invite or writes "this Saturday" anywhere, have it confirm the weekday against the calendar date. That's the most common scheduling slip.
 
 ## Related
 
-- Workspace MCP: [google-workspace-mcp.html](google-workspace-mcp)
-- Drive/Docs: [google-drive-mcp.html](google-drive-mcp)
-- Sheets: [google-sheets-mcp.html](google-sheets-mcp)
+- [Google Workspace MCP](google-workspace-mcp) · [Gmail](google-gmail-mcp) · [Drive and Docs](google-drive-mcp) · [Sheets](google-sheets-mcp)
