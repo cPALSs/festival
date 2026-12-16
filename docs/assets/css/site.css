@@ -188,3 +188,8 @@
 .walkthrough details.organizer-note[open] summary {
   margin-bottom: 0.65rem;
 }
+
+.fr-prose table.fr-years td:last-child,
+.fr-prose table.fr-years th:last-child {
+  white-space: nowrap;
+}

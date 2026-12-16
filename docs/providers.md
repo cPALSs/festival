@@ -36,7 +36,7 @@ Site, stage, safety and sanitation providers.
 
 | Provider | Service | Used |
 |----------|---------|--------------|
-| [Capitol Tent City](http://capitoltentcity.com/) | Frame tents, stage tents, tables, chairs, 10×10 canopies, delivery | 2024–2026 |
+| [Capitol Tent City](http://capitoltentcity.com/) | Frame tents, stage tents, tables, chairs, 10×10 canopies, delivery | 2024–26 |
 | [Rental Guys](https://rentalguys.com/) | Generators, spider boxes, light towers | 2026 |
 | Chinh Kieu Production | Main stage sound, lights and trussing | 2026 |
 | [Canaan Sound & Light](https://canaansoundandlight.com/) | Trailer stage (with engineering stamp) | 2026 |
@@ -47,7 +47,7 @@ Site, stage, safety and sanitation providers.
 | Golden Protection | Private security: unarmed officers, shift supervisors, crowd managers | 2026 |
 | [Neumann Enterprises](https://neumannlimo.com/) | Event and valet parking, attended lots, traffic direction | — |
 | [Fun & Game Rentals](https://www.funandgamerentals.com/) | Carnival rides and electric train (revenue share) | 2026 |
-{: .table-scroll}
+{: .table-scroll .fr-years}
 
 ## Insurance
 
@@ -57,7 +57,7 @@ Event liability (and liquor, if you pour) is usually required by the park and th
 |----------|---------|--------------|
 | [Bass Underwriters](https://www.bassuw.com/) | Event general liability and liquor liability (broker) | 2026 |
 | [Inszone Insurance](https://www.inszoneinsurance.com/) | Event general liability and liquor liability (broker) | 2026 |
-{: .table-scroll}
+{: .table-scroll .fr-years}
 
 ## Print and promotion
 
@@ -66,7 +66,7 @@ Event liability (and liquor, if you pour) is usually required by the park and th
 | Mack Lab | Festival posters and fliers | 2026 |
 | Champion Printing | Banners | 2026 |
 | [NDS Print & Promotions](https://nds-solutions.com/) | Volunteer apparel, signage, festival maps, branded merch, fulfillment | — |
-{: .table-scroll}
+{: .table-scroll .fr-years}
 
 ## Photography and video
 
@@ -78,7 +78,7 @@ Event liability (and liquor, if you pour) is usually required by the park and th
 | [Mad Lad Visuals](https://www.madladvisuals.com/) | Photography | 2026 |
 | [Alessandra Chaves Photography](https://alessandrachaves.photography/) | Photography | 2026 |
 | [Avci Photography](https://www.instagram.com/avci.photo/) | Event photography | — |
-{: .table-scroll}
+{: .table-scroll .fr-years}
 
 ## Get listed
 
