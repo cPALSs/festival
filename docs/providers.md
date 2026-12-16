@@ -74,11 +74,6 @@ Site, stage, safety and sanitation providers.
     <tr class="fr-group-row"><th scope="rowgroup" colspan="3">Rides and attractions</th></tr>
     <tr><td><a href="https://www.funandgamerentals.com/">Fun &amp; Game Rentals</a></td><td>Carnival rides and electric train (revenue share)</td><td>2026</td></tr>
   </tbody>
-  <tbody>
-    <tr class="fr-group-row"><th scope="rowgroup" colspan="3">Kids activities</th></tr>
-    <tr><td>Fairy Good Face Paint</td><td>Face painting team, as a vendor or for hire</td><td>—</td></tr>
-    <tr><td><a href="https://getsasna.com/">SASNA Kids Club</a></td><td>Parent-present creative-play zone with games and crafts, ages 4–10</td><td>—</td></tr>
-  </tbody>
 </table>
 </div>
 
