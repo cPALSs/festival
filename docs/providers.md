@@ -18,7 +18,7 @@ Parks and public agencies that host and permit the festival.
     <tr><th scope="col">Provider</th><th scope="col">Service</th><th scope="col">Used</th></tr>
   </thead>
   <tbody>
-    <tr><td><a href="https://www.yourcsd.com/">Cosumnes Community Services District</a></td><td>Elk Grove Regional Park, the EGLNY festival site; park use and event permits</td><td>2026</td></tr>
+    <tr><td><a href="https://www.yourcsd.com/">Cosumnes Community Services District</a></td><td>Elk Grove Regional Park, the EGLNY festival site; park use and event permits</td><td>2024–2026</td></tr>
   </tbody>
 </table>
 </div>
