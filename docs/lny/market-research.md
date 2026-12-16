@@ -16,16 +16,16 @@ Seeded from the 2026 **Lunar New Year Season** flyer (12 events Jan 24–Mar 7) 
 - **2027** / **2026** — filtered views sorted by date
 - Use **Attendance source** and **Data gap** honestly; do not invent numbers
 
-See [Using market research](../research.html) for methodology and contributing.
+See [Using market research](../research) for methodology and contributing.
 
 ## Season coordination
 
-**[Lane assignment](../season-coordination.html)** — cross-season practice (crowded calendars, intentional roles). Autumn 2026 is the worked example; the same logic applies to LNY.
+**[Lane assignment](../season-coordination)** — cross-season practice (crowded calendars, intentional roles). Autumn 2026 is the worked example; the same logic applies to LNY.
 
 ## Weekend booking
 
-**[Decision engine](weekend-booking-decision-engine.html)** — reusable method: venue hard gate, Tet-relative labels, draw-based collisions, Super Bowl Sunday product mode.  
-**[2027 example (Elk Grove)](weekend-booking-2027-example.html)** — two weekends left after park inventory; provisional recommendation.
+**[Decision engine](weekend-booking-decision-engine)** — reusable method: venue hard gate, Tet-relative labels, draw-based collisions, Super Bowl Sunday product mode.  
+**[2027 example (Elk Grove)](weekend-booking-2027-example)** — two weekends left after park inventory; provisional recommendation.
 
 ## Planning with AI
 

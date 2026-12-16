@@ -61,16 +61,16 @@ season: cross
 - [ ] Sensory-friendly hour vs lion drum / firecracker conflict
 - [ ] Minimum viable fit-tag directory on festival site (build vs PDF)
 
-Per–age-band rally checklists (public): [Director rally checklists](director-rally-checklists.html)
+Per–age-band rally checklists (public): [Director rally checklists](director-rally-checklists)
 
 ---
 
 ## Status & contribute
 
-**Phase 0 stub** — cohort pages and Sacramento comps seeded. [LNY 2027 Saturday walkthrough](walkthroughs/lny-2027.html) drafted; Sunday narrative TBD.
+**Phase 0 stub** — cohort pages and Sacramento comps seeded. [LNY 2027 Saturday walkthrough](walkthroughs/lny-2027) drafted; Sunday narrative TBD.
 
 See [Contributing](https://github.com/cPALSs/festival/blob/main/CONTRIBUTING.md) · [contact@cpalss.com](mailto:contact@cpalss.com)
 
 ---
 
-[← Local synergies](local-synergies.html) · [Overview](overview.html)
+[← Local synergies](local-synergies) · [Overview](overview)

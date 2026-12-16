@@ -1,4 +1,5 @@
 ---
+permalink: /child-audience/walkthroughs/
 title: Walkthroughs
 asset_type: guide
 season: cross
@@ -8,8 +9,8 @@ Narrative pages that walk a reader through a **proposed capstone program** — h
 
 | Walkthrough | Status |
 |-------------|--------|
-| [LNY 2027 programming design](lny-2027.html) | **Draft** — Saturday zone + program by age band |
+| [LNY 2027 programming design](lny-2027) | **Draft** — Saturday zone + program by age band |
 
 ---
 
-[← Child audience overview](overview.html)
+[← Child audience overview](../overview)

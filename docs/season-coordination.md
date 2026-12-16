@@ -13,9 +13,9 @@ redirect_from:
 
 Season coordination is **not season-specific**. Lunar New Year and Autumn both run crowded regional calendars — multiple hosts, overlapping weekends, shared vendors and volunteers. The practice is the same in every season: **assign lanes** instead of treating the list like a turf war.
 
-Below is one organizer's read, using **Greater Sacramento autumn 2026** as the worked example. The same lane logic applies to [LNY](lny/market-research.html) and any other festival season.
+Below is one organizer's read, using **Greater Sacramento autumn 2026** as the worked example. The same lane logic applies to [LNY](lny/market-research) and any other festival season.
 
-**Live calendars:** [Autumn market landscape](https://docs.google.com/spreadsheets/d/1Va0oCv09nyW98-JnWL9DuYYTsXG35cxjf_WqBZsySrA/edit) · [LNY market landscape](https://docs.google.com/spreadsheets/d/1IB6beiKHC9R05r2o0imkh8MX_2u-qmhlVxTV3pxibs0/edit) · [Using market research](research.html)
+**Live calendars:** [Autumn market landscape](https://docs.google.com/spreadsheets/d/1Va0oCv09nyW98-JnWL9DuYYTsXG35cxjf_WqBZsySrA/edit) · [LNY market landscape](https://docs.google.com/spreadsheets/d/1IB6beiKHC9R05r2o0imkh8MX_2u-qmhlVxTV3pxibs0/edit) · [Using market research](research)
 
 ---
 
@@ -100,4 +100,4 @@ The line I keep coming back to: **If your vendors and core team can repeat next 
 
 On a season calendar and want to compare lanes — or help sister hosts? [contact@cpalss.com](mailto:contact@cpalss.com)
 
-**Related on this site:** [Principles (P1–P4)](principles.html) · [Using market research](research.html) · [Autumn market research](autumn/market-research.html) · [LNY market research](lny/market-research.html) · [LNY weekend booking](lny/weekend-booking-decision-engine.html)
+**Related on this site:** [Principles (P1–P4)](principles) · [Using market research](research) · [Autumn market research](autumn/market-research) · [LNY market research](lny/market-research) · [LNY weekend booking](lny/weekend-booking-decision-engine)

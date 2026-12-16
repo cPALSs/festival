@@ -89,4 +89,4 @@ Capstone scale may **combine** roles; product specs stay split so one compromise
 
 ---
 
-[← Cohort C4 — teens](cohorts-teens.html) · [Local synergies](local-synergies.html)
+[← Cohort C4 — teens](cohorts-teens) · [Local synergies](local-synergies)

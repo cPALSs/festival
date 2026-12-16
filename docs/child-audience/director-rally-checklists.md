@@ -4,9 +4,9 @@ asset_type: guide
 season: cross
 ---
 
-> **Stub** — per–age-band checklists for programming directors: what to **rally into your zone** (infrastructure, owned assets, booked activators, schedule grammar). Each activation should earn **cohort credits** when zone, time window, and [fit tags](fit-tags.html) align — not a single “family-friendly” label for the whole site.
+> **Stub** — per–age-band checklists for programming directors: what to **rally into your zone** (infrastructure, owned assets, booked activators, schedule grammar). Each activation should earn **cohort credits** when zone, time window, and [fit tags](fit-tags) align — not a single “family-friendly” label for the whole site.
 
-See also: [Site plan & programming](site-and-zoning.html) · [Cohorts C0–C3](cohorts-young.html) · [Cohort C4 — teens](cohorts-teens.html) · [Implementation](implementation.html)
+See also: [Site plan & programming](site-and-zoning) · [Cohorts C0–C3](cohorts-young) · [Cohort C4 — teens](cohorts-teens) · [Implementation](implementation)
 
 ---
 
@@ -22,7 +22,7 @@ See also: [Site plan & programming](site-and-zoning.html) · [Cohorts C0–C3](c
 
 ## Access overlay — SN-* (all directors)
 
-Cross-cuts every band. [Access cohorts](cohorts-access.html).
+Cross-cuts every band. [Access cohorts](cohorts-access).
 
 - [ ] Quiet corral buffered from drums / lion dance / strobe
 - [ ] Visual schedule board + sensory notes on website before boost
@@ -300,4 +300,4 @@ Cross-cuts every band. [Access cohorts](cohorts-access.html).
 
 ---
 
-[← Implementation](implementation.html) · [Overview](overview.html)
+[← Implementation](implementation) · [Overview](overview)

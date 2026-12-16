@@ -20,14 +20,14 @@ Community festivals often label everything **“family-friendly.”** That hides
 
 | Page | What's inside |
 |------|----------------|
-| [Fit tags (menu model)](fit-tags.html) | Per-activation labels — like allergen lines on a food menu |
-| [Cohorts C0–C3 (≈0–12)](cohorts-young.html) | Stroller-bound through school age · design axes |
-| [Cohort C4 — teens (≈13–17)](cohorts-teens.html) | Peer discoverability · crew calls · teen fit tags |
-| [Access cohorts SN-*](cohorts-access.html) | Sensory · developmental · mobility — cross-cut all ages |
-| [Site plan & programming](site-and-zoning.html) | Modalities matrix · village vs teen lane · staffing |
-| [Local synergies](local-synergies.html) | Theme dressing · Sacramento comps · marketing · metrics |
-| [Implementation](implementation.html) | Checklists · product gaps · open questions |
-| [Director rally checklists](director-rally-checklists.html) | Per age band — infrastructure · assets · activators to rally |
+| [Fit tags (menu model)](fit-tags) | Per-activation labels — like allergen lines on a food menu |
+| [Cohorts C0–C3 (≈0–12)](cohorts-young) | Stroller-bound through school age · design axes |
+| [Cohort C4 — teens (≈13–17)](cohorts-teens) | Peer discoverability · crew calls · teen fit tags |
+| [Access cohorts SN-*](cohorts-access) | Sensory · developmental · mobility — cross-cut all ages |
+| [Site plan & programming](site-and-zoning) | Modalities matrix · village vs teen lane · staffing |
+| [Local synergies](local-synergies) | Theme dressing · Sacramento comps · marketing · metrics |
+| [Implementation](implementation) | Checklists · product gaps · open questions |
+| [Director rally checklists](director-rally-checklists) | Per age band — infrastructure · assets · activators to rally |
 
 ### Walkthroughs *(coming)*
 
@@ -35,7 +35,7 @@ Narrative pages that walk a reader through a **proposed capstone program** — n
 
 | Walkthrough | Status |
 |-------------|--------|
-| [LNY 2027 programming design](walkthroughs/lny-2027.html) | **Draft** — Saturday zone + program by age band |
+| [LNY 2027 programming design](walkthroughs/lny-2027) | **Draft** — Saturday zone + program by age band |
 
 ---
 
@@ -68,7 +68,7 @@ Narrative pages that walk a reader through a **proposed capstone program** — n
 
 ### Veto power timeline
 
-One record per age band — see [content patterns](content-patterns.html#pattern-a--record-blocks-multi-field-rows).
+One record per age band — see [content patterns](../content-patterns#pattern-a--record-blocks-multi-field-rows).
 
 #### 0–2 (C0)
 
@@ -110,4 +110,4 @@ One record per age band — see [content patterns](content-patterns.html#pattern
 
 ## Related
 
-[Principles P2 — group attendance](../principles.html#p2--group-attendance) · [Autumn group-activity kits](https://github.com/cPALSs/festival/tree/main/assets/autumn/group-activities) · [Contributing](https://github.com/cPALSs/festival/blob/main/CONTRIBUTING.md)
+[Principles P2 — group attendance](../principles#p2--group-attendance) · [Autumn group-activity kits](https://github.com/cPALSs/festival/tree/main/assets/autumn/group-activities) · [Contributing](https://github.com/cPALSs/festival/blob/main/CONTRIBUTING.md)

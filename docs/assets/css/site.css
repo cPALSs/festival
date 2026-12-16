@@ -58,9 +58,9 @@
 
 /* Breadcrumbs */
 .fr-breadcrumb {
-  max-width: 1200px;
+  max-width: var(--ls-doc-max-width);
   margin: 0 auto;
-  padding: var(--ls-space-sm) var(--ls-space-sm) 0;
+  padding: var(--ls-space-sm) var(--ls-doc-pad-x) 0;
   font-size: 0.875rem;
 }
 
@@ -94,10 +94,32 @@
   padding-bottom: var(--ls-space-xl);
 }
 
-.fr-toolkit {
-  max-width: 1200px;
+.fr-toolkit,
+.fr-toolkit-head {
+  max-width: var(--ls-doc-max-width);
   margin: 0 auto var(--ls-space-md);
-  padding: 0 var(--ls-space-sm);
+  padding: 0 var(--ls-doc-pad-x);
+}
+
+.fr-toolkit-head .ls-lead {
+  max-width: 42rem;
+  margin: var(--ls-space-2xs) 0 0;
+}
+
+/* Cards are links: no prose underline on the whole card */
+a.ls-card,
+a.ls-card * {
+  text-decoration: none;
+}
+
+/* Pages without an "On this page" rail: tables use the full column,
+   running text keeps a readable measure */
+.ls-doc-layout--solo .fr-prose {
+  max-width: none;
+}
+
+.ls-doc-layout--solo .fr-prose > :where(p, ul, ol, blockquote, h1, h2, h3, h4, dl) {
+  max-width: 52rem;
 }
 
 .fr-toolkit .ls-card {

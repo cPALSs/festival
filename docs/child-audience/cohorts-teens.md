@@ -36,7 +36,7 @@ Developmental literature (identity formation, [UCLA Developing Adolescent](https
 
 ## Teen fit annotations
 
-Interest/social tags for website rows — **not** developmental slugs from [fit tags](fit-tags.html):
+Interest/social tags for website rows — **not** developmental slugs from [fit tags](fit-tags):
 
 | Slug | Display label | Declares |
 |------|---------------|----------|
@@ -133,4 +133,4 @@ Dedicated teen furniture **empty at 5 PM** amplifies isolation. Mitigate with **
 
 ---
 
-[← Cohorts C0–C3](cohorts-young.html) · [Site plan & programming](site-and-zoning.html)
+[← Cohorts C0–C3](cohorts-young) · [Site plan & programming](site-and-zoning)

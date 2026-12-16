@@ -9,11 +9,11 @@ redirect_from:
   - /volunteer-staff-recruitment-checklist/
 ---
 
-Use this when recruiting **capstone staff** — festival **directors** and other season-shaping roles with a named owner, a bounded scope, and a check-in rhythm. Any host can fork and adapt it; pair with your season’s [market research](research.html) and [principles](principles.html).
+Use this when recruiting **capstone staff** — festival **directors** and other season-shaping roles with a named owner, a bounded scope, and a check-in rhythm. Any host can fork and adapt it; pair with your season’s [market research](research) and [principles](principles).
 
 **Compensation:** Staff may be **pro bono** or **compensated** (stipend, contract, or payroll) — say which in the listing. The intake and placement steps below are the same either way.
 
-**Related:** [Principles (P3 — stakeholder sustainability)](principles.html) · [Using market research](research.html)
+**Related:** [Principles (P3 — stakeholder sustainability)](principles) · [Using market research](research)
 
 ---
 

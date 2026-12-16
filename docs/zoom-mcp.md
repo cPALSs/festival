@@ -124,7 +124,7 @@ Wired in the coalition monorepo `.cursor/mcp.json` via `~/tools/zoom-mcp/start.m
 
 Prefer **Zoom MCP** for "what was said in the meeting." Prefer **local repo markdown** for living checklists and prep agendas.
 
-Post-meeting workflow: [meeting-workflow.html](meeting-workflow.html). Smoke test: [zoom-mcp-smoke-test.html](zoom-mcp-smoke-test.html). Disable Zapier: [zapier-deprecation.html](zapier-deprecation.html).
+Post-meeting workflow: [meeting-workflow.html](meeting-workflow). Smoke test: [zoom-mcp-smoke-test.html](zoom-mcp-smoke-test). Disable Zapier: [zapier-deprecation.html](zapier-deprecation).
 
 Agent rules: `.cursor/rules/zoom-mcp.mdc` and `.cursor/rules/local-ops.mdc` in the coalition monorepo.
 

@@ -8,11 +8,11 @@ season: autumn
 
 *Bao Thien Ngo · cPALSs Festivals Chair · August 2026*
 
-This is a **worked example** of the [Mid-Autumn weekend booking decision engine](weekend-booking-decision-engine.html) for Greater Sacramento — Mid-Autumn Season **2027**. Other hosts can steal the structure even if their venue inventory looks different.
+This is a **worked example** of the [Mid-Autumn weekend booking decision engine](weekend-booking-decision-engine) for Greater Sacramento — Mid-Autumn Season **2027**. Other hosts can steal the structure even if their venue inventory looks different.
 
-**Venue still open** for this season — Derr-Okamoto Park is a **candidate**, not a lock; Laguna Town Hall (prior Mid-Autumn home) is back in the compare. See [venue factors](venue-factors.html).
+**Venue still open** for this season — Derr-Okamoto Park is a **candidate**, not a lock; Laguna Town Hall (prior Mid-Autumn home) is back in the compare. See [venue factors](venue-factors).
 
-**Live calendar:** [Autumn market landscape](https://docs.google.com/spreadsheets/d/1Va0oCv09nyW98-JnWL9DuYYTsXG35cxjf_WqBZsySrA/edit) · [Autumn market research](market-research.html) · [Season coordination](../season-coordination.html)
+**Live calendar:** [Autumn market landscape](https://docs.google.com/spreadsheets/d/1Va0oCv09nyW98-JnWL9DuYYTsXG35cxjf_WqBZsySrA/edit) · [Autumn market research](market-research) · [Season coordination](../season-coordination)
 
 ---
 
@@ -84,10 +84,10 @@ Civil dusk ~**7:58 PM** (Sep 4) → **7:13 PM** (Oct 2). Inside a fixed **2:30�
 | **Avoid** | **Sep 25** | GPF same-city weekend risk |
 | **Fallback** | **Oct 2** | Cooler / quieter · weak moon |
 
-**Next after date lean:** pick the **site** (Derr-Okamoto vs Laguna Town Hall vs other) using [venue factors](venue-factors.html), then confirm that facility’s inventory for the preferred Saturday.
+**Next after date lean:** pick the **site** (Derr-Okamoto vs Laguna Town Hall vs other) using [venue factors](venue-factors), then confirm that facility’s inventory for the preferred Saturday.
 
 ---
 
 ## Method
 
-Full reusable playbook: [Mid-Autumn weekend booking — decision engine](weekend-booking-decision-engine.html).
+Full reusable playbook: [Mid-Autumn weekend booking — decision engine](weekend-booking-decision-engine).

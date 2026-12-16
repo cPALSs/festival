@@ -21,11 +21,11 @@ python3 -m unittest tests/test_engine.py -v
 
 ## Naming & public menus
 
-- [Food menu item naming guidelines](lny/food-menu-item-naming-guidelines.html) — guest-facing dish names
-- Eventeny apply-time patterns (LNY 2027): [vendor platform migration notes](lny/lny-2027-vendor-platform-eventeny-migration.html)
+- [Food menu item naming guidelines](lny/food-menu-item-naming-guidelines) — guest-facing dish names
+- Eventeny apply-time patterns (LNY 2027): [vendor platform migration notes](lny/lny-2027-vendor-platform-eventeny-migration)
 
 ## Related
 
-- [Market Landscape](research.html) — season context for vendor demand
-- [Weekend Scorecard](weekend-scorecard.html) — weekend choice before vendor lock
-- [Weather Risk Monitor](weather-cancel-aid.html) — rain/wind posture on festival days
+- [Market Landscape](research) — season context for vendor demand
+- [Weekend Scorecard](weekend-scorecard) — weekend choice before vendor lock
+- [Weather Risk Monitor](weather-cancel-aid) — rain/wind posture on festival days

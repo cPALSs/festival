@@ -10,8 +10,8 @@ season: lny
 
 Picking a Lunar New Year weekend is easy to turn into a date fight. This page is a **reusable method** any host can fork: lock what the venue will allow, then rank the rest with evidence — not vibes.
 
-**Worked example:** [Elk Grove / Greater Sacramento 2027](weekend-booking-2027-example.html)  
-**Related:** [Season coordination](../season-coordination.html) · [LNY market research](market-research.html) · [LNY market landscape (Sheet)](https://docs.google.com/spreadsheets/d/1IB6beiKHC9R05r2o0imkh8MX_2u-qmhlVxTV3pxibs0/edit)
+**Worked example:** [Elk Grove / Greater Sacramento 2027](weekend-booking-2027-example)  
+**Related:** [Season coordination](../season-coordination) · [LNY market research](market-research) · [LNY market landscape (Sheet)](https://docs.google.com/spreadsheets/d/1IB6beiKHC9R05r2o0imkh8MX_2u-qmhlVxTV3pxibs0/edit)
 
 ---
 
@@ -147,10 +147,10 @@ Saturday can stay a fixed story day; Sunday is often the fork.
 
 See how this ran for **Elk Grove Regional Park, 2027** — two weekends left after venue inventory, Super Bowl on Valentine’s Day, and a provisional recommendation:
 
-**[LNY weekend booking — 2027 example](weekend-booking-2027-example.html)**
+**[LNY weekend booking — 2027 example](weekend-booking-2027-example)**
 
 ---
 
 ## Get involved
 
-Fork the method for your city. Compare lanes with sister hosts via [season coordination](../season-coordination.html). Questions: [contact@cpalss.com](mailto:contact@cpalss.com).
+Fork the method for your city. Compare lanes with sister hosts via [season coordination](../season-coordination). Questions: [contact@cpalss.com](mailto:contact@cpalss.com).

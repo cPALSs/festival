@@ -16,13 +16,13 @@ Column schema: [Autumn market landscape schema](https://github.com/cPALSs/festiv
 
 ## Season coordination (essay)
 
-**[Same calendar, different story](../season-coordination.html)** — cross-season lane assignment (autumn 2026 worked example). How crowded calendars look like competition without intention, and what changes when each host owns a role and market.
+**[Same calendar, different story](../season-coordination)** — cross-season lane assignment (autumn 2026 worked example). How crowded calendars look like competition without intention, and what changes when each host owns a role and market.
 
 ## Weekend booking
 
-**[Decision engine](weekend-booking-decision-engine.html)** — moon-relative Saturdays, draw-based collisions, heat vs rain, Saturday-only product.  
-**[2027 example](weekend-booking-2027-example.html)** — five candidates · provisional recommend Sep 18 · venue still open.  
-**[Venue factors](venue-factors.html)** — parking, buildings, shade, procession route; EG Regional Park GPF blackout.
+**[Decision engine](weekend-booking-decision-engine)** — moon-relative Saturdays, draw-based collisions, heat vs rain, Saturday-only product.  
+**[2027 example](weekend-booking-2027-example)** — five candidates · provisional recommend Sep 18 · venue still open.  
+**[Venue factors](venue-factors)** — parking, buildings, shade, procession route; EG Regional Park GPF blackout.
 
 ---
 
@@ -91,7 +91,7 @@ Full competitive landscape, three **moon lanes**, and honesty rules live in the 
 
 Coalition-facing mission + sustainability framing for autumn hosts: *MAF Season — Producer Brief* (coalition internal). Questions: [contact@cpalss.com](mailto:contact@cpalss.com).
 
-**Director recruitment:** [Staff recruitment checklist](../staff-recruitment-checklist.html)
+**Director recruitment:** [Staff recruitment checklist](../staff-recruitment-checklist)
 
 ---
 
@@ -99,4 +99,4 @@ Coalition-facing mission + sustainability framing for autumn hosts: *MAF Season 
 
 Agents: clone [festival](https://github.com/cPALSs/festival) and follow [AGENTS.md](https://github.com/cPALSs/festival/blob/main/AGENTS.md) for column schema, sheet IDs, and MCP load order.
 
-See [Using market research](../research.html) for methodology and contributing.
+See [Using market research](../research) for methodology and contributing.

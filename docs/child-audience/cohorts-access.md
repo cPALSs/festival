@@ -6,7 +6,7 @@ season: cross
 
 Special-needs rows **cross-cut** age bands — one family may need C1 + SN-A simultaneously. Design **parallel zones**, not one compromise tent.
 
-Sacramento4Kids maintains a **Special Needs** category (ABA · OT · PT · sensory resources) — tag activations accordingly on [fit tags](fit-tags.html).
+Sacramento4Kids maintains a **Special Needs** category (ABA · OT · PT · sensory resources) — tag activations accordingly on [fit tags](fit-tags).
 
 ---
 
@@ -50,8 +50,8 @@ Additional festival design:
 | **Anti-pattern** | “Stroller-friendly” copy substituted for ADA review |
 | **TODO** | Site audit checklist; temp matting spec |
 
-**Access lead** owns SN-* cross-cut on map — see [site plan & staffing](site-and-zoning.html).
+**Access lead** owns SN-* cross-cut on map — see [site plan & staffing](site-and-zoning).
 
 ---
 
-[← Cohorts C0–C3](cohorts-young.html) · [Overview](overview.html)
+[← Cohorts C0–C3](cohorts-young) · [Overview](overview)

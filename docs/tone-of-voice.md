@@ -28,7 +28,7 @@ We use **two registers** on purpose. Don't mix them on the same page without tra
 
 ### Public (GitHub Pages — humans)
 
-For people browsing [the site](index.html). Plain English only. AI agents should use the cloned repo, not this rendered HTML.
+For people browsing [the site](./). Plain English only. AI agents should use the cloned repo, not this rendered HTML.
 
 | Instead of… | Write… |
 |-------------|--------|
@@ -91,7 +91,7 @@ When listing both seasons (tables, navigation, links), always put **Lunar New Ye
 
 ## Related
 
-- [Principles](principles.html) — P1–P4 in public language
-- [AI asset conventions](ai-asset-conventions.html) — IDs, frontmatter, sheet registry
-- [Content patterns](content-patterns.html) — table readability, record blocks, scrollable matrices
+- [Principles](principles) — P1–P4 in public language
+- [AI asset conventions](ai-asset-conventions) — IDs, frontmatter, sheet registry
+- [Content patterns](content-patterns) — table readability, record blocks, scrollable matrices
 - [Contributing](https://github.com/cPALSs/festival/blob/main/CONTRIBUTING.md)

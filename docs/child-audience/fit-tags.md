@@ -22,7 +22,7 @@ season: cross
 
 ## C0–C3 + access slugs
 
-Slugs are stable IDs for listings, maps, and Sheets. Display labels can shorten for icons. Two-column summary — see [content patterns](../content-patterns.html#pattern-b--two-column-consolidated-reference-lists).
+Slugs are stable IDs for listings, maps, and Sheets. Display labels can shorten for icons. Two-column summary — see [content patterns](../content-patterns#pattern-b--two-column-consolidated-reference-lists).
 
 | Slug | Summary |
 |------|---------|
@@ -55,10 +55,10 @@ Slugs are stable IDs for listings, maps, and Sheets. Display labels can shorten 
 - Tags describe **design intent**, not attendance guarantees.
 - Same physical zone can carry **multiple tags** (bubble mat: `parallel-play` + `bounded-zone` + `nap-shade`).
 
-**Teen interest/social tags** (`evening-ok`, `peer-social`, `crew-call-HHMM`, etc.) live on [Cohort C4 — teens](cohorts-teens.html).
+**Teen interest/social tags** (`evening-ok`, `peer-social`, `crew-call-HHMM`, etc.) live on [Cohort C4 — teens](cohorts-teens).
 
 **TODO:** icon set · FB Event field template · festival site row schema · filter UI for parents
 
 ---
 
-[← Overview](overview.html) · [Cohorts C0–C3](cohorts-young.html)
+[← Overview](overview) · [Cohorts C0–C3](cohorts-young)

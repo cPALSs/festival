@@ -8,9 +8,9 @@ season: lny
 
 *Bao Thien Ngo · cPALSs Festivals Chair · August 2026*
 
-This is a **worked example** of the [LNY weekend booking decision engine](weekend-booking-decision-engine.html) for Greater Sacramento — Elk Grove Regional Park, Lunar New Year **2027**. Other hosts can steal the structure even if their venue inventory looks different.
+This is a **worked example** of the [LNY weekend booking decision engine](weekend-booking-decision-engine) for Greater Sacramento — Elk Grove Regional Park, Lunar New Year **2027**. Other hosts can steal the structure even if their venue inventory looks different.
 
-**Live calendar:** [LNY market landscape](https://docs.google.com/spreadsheets/d/1IB6beiKHC9R05r2o0imkh8MX_2u-qmhlVxTV3pxibs0/edit) · [LNY market research](market-research.html) · [Season coordination](../season-coordination.html)
+**Live calendar:** [LNY market landscape](https://docs.google.com/spreadsheets/d/1IB6beiKHC9R05r2o0imkh8MX_2u-qmhlVxTV3pxibs0/edit) · [LNY market research](market-research) · [Season coordination](../season-coordination)
 
 ---
 
@@ -123,7 +123,7 @@ Steering still locks the date. After lock: confirm with the park, update public 
 
 ## Method
 
-Full reusable playbook: [LNY weekend booking — decision engine](weekend-booking-decision-engine.html).
+Full reusable playbook: [LNY weekend booking — decision engine](weekend-booking-decision-engine).
 
 ---
 

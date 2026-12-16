@@ -75,4 +75,4 @@ Meet the child where interest lives; pull heritage through that door:
 
 ---
 
-[← Site plan & programming](site-and-zoning.html) · [Implementation](implementation.html)
+[← Site plan & programming](site-and-zoning) · [Implementation](implementation)

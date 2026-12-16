@@ -10,15 +10,15 @@ season: autumn
 
 Picking a Mid-Autumn (Tết Trung Thu) Saturday is easy to turn into a date fight. This page is a **reusable method** any host can fork: lock what the **venue** will allow, then rank moon-relative Saturdays with evidence — not vibes.
 
-**Worked example:** [Greater Sacramento 2027](weekend-booking-2027-example.html)  
-**Venue suitability:** [Autumn venue factors](venue-factors.html)  
-**Related:** [Season coordination](../season-coordination.html) · [Autumn market research](market-research.html) · [Autumn landscape (Sheet)](https://docs.google.com/spreadsheets/d/1Va0oCv09nyW98-JnWL9DuYYTsXG35cxjf_WqBZsySrA/edit)
+**Worked example:** [Greater Sacramento 2027](weekend-booking-2027-example)  
+**Venue suitability:** [Autumn venue factors](venue-factors)  
+**Related:** [Season coordination](../season-coordination) · [Autumn market research](market-research) · [Autumn landscape (Sheet)](https://docs.google.com/spreadsheets/d/1Va0oCv09nyW98-JnWL9DuYYTsXG35cxjf_WqBZsySrA/edit)
 
 ---
 
 ## The hard gate
 
-**Only score Saturdays the venue will permit.** Site choice and date choice are coupled (inventory differs by facility) but scored on different factors — see [venue factors](venue-factors.html).
+**Only score Saturdays the venue will permit.** Site choice and date choice are coupled (inventory differs by facility) but scored on different factors — see [venue factors](venue-factors).
 
 If the available set is empty, escalate the venue or waitlist — do **not** invent a date the facility cannot hold.
 
@@ -80,4 +80,4 @@ Many Mid-Autumn hosts run a **Saturday-only** evening (afternoon → lantern nig
 
 ## Worked example
 
-**[Mid-Autumn weekend booking — 2027 example](weekend-booking-2027-example.html)** — five moon-relative Saturdays, provisional recommend, venue still open.
+**[Mid-Autumn weekend booking — 2027 example](weekend-booking-2027-example)** — five moon-relative Saturdays, provisional recommend, venue still open.

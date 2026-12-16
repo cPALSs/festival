@@ -3,7 +3,7 @@ title: Google Sheets MCP Setup
 layout: default
 ---
 
-Live research data is stored in **Google Sheets** (source of truth). Cursor agents read and write via **`workspace-cpalss`** — full setup: [Google Workspace MCP](google-workspace-mcp.html).
+Live research data is stored in **Google Sheets** (source of truth). Cursor agents read and write via **`workspace-cpalss`** — full setup: [Google Workspace MCP](google-workspace-mcp).
 
 ## Sheet registry
 
@@ -33,11 +33,11 @@ Move the market landscape spreadsheet from **Marketing** to **Research** — tha
 
 ## Cursor / agent access
 
-Use **`workspace-cpalss`**. Setup and auth: [Google Workspace MCP](google-workspace-mcp.html). Discover exact tool names with Cursor’s MCP tool list (`GetMcpTools`) — official Google Workspace MCP names differ from the retired `@dguido/google-workspace-mcp` tools.
+Use **`workspace-cpalss`**. Setup and auth: [Google Workspace MCP](google-workspace-mcp). Discover exact tool names with Cursor’s MCP tool list (`GetMcpTools`) — official Google Workspace MCP names differ from the retired `@dguido/google-workspace-mcp` tools.
 
 Script OAuth for Node pipelines (not Cursor MCP) still uses `.google-workspace-oauth.json` via `npm run mcp:oauth -w festival`.
 
-Drive/Docs notes: [google-drive-mcp.html](google-drive-mcp.html).
+Drive/Docs notes: [google-drive-mcp.html](google-drive-mcp).
 
 ## Operating rules
 

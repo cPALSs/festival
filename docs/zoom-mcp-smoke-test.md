@@ -3,7 +3,7 @@ title: Zoom MCP smoke test
 layout: default
 ---
 
-Run after completing [zoom-mcp.html](zoom-mcp.html) setup. Launcher: `~/tools/zoom-mcp`.
+Run after completing [zoom-mcp.html](zoom-mcp) setup. Launcher: `~/tools/zoom-mcp`.
 
 **Verified 2026-06-25:** `search_meetings` + `get_meeting_assets` for Festival Projects Weekly (2026-06-23) returned Mid-Autumn Festival budget summary — replaces former Zapier → Notion export.
 
@@ -34,9 +34,9 @@ Expected: non-empty search results with an AI recap and next steps (replacing wh
 
 - Run `node ~/tools/zoom-mcp/authorize.mjs` if `.zoom-mcp-tokens.json` is missing
 - Confirm `ZOOM_MCP_REDIRECT_URI` matches Zoom redirect + allow list exactly
-- Confirm all scopes from [zoom-mcp.html](zoom-mcp.html) are added
+- Confirm all scopes from [zoom-mcp.html](zoom-mcp) are added
 - Try US endpoint: `export ZOOM_MCP_ENDPOINT=https://mcp-us.zoom.us/mcp/zoom/streamable`
 
 ## 4. After smoke test passes
 
-Disable the Zoom → Notion Zap per [zapier-deprecation.html](zapier-deprecation.html).
+Disable the Zoom → Notion Zap per [zapier-deprecation.html](zapier-deprecation).

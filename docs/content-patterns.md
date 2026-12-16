@@ -6,7 +6,7 @@ season: cross
 
 GitHub Pages uses a **narrow main column** (especially with the on-page TOC at ≥1100px). Wide markdown tables collapse into skinny columns and ugly wraps. Use this guide before adding or editing tables in `docs/`.
 
-**Related:** [Tone of voice](tone-of-voice.html) · [AI-readable conventions](ai-asset-conventions.html)
+**Related:** [Tone of voice](tone-of-voice) · [AI-readable conventions](ai-asset-conventions)
 
 ---
 
@@ -122,7 +122,7 @@ Keep as-is when the second column is a **list fragment** or short phrase:
 
 ## Pattern E — Narrative walkthroughs (future)
 
-Long “day in the life” content belongs in [walkthroughs](child-audience/walkthroughs/index.html) — **time-ordered prose** with occasional tables for schedule blocks, not wide comparison tables.
+Long “day in the life” content belongs in [walkthroughs](child-audience/walkthroughs/) — **time-ordered prose** with occasional tables for schedule blocks, not wide comparison tables.
 
 ---
 
@@ -133,7 +133,7 @@ Before committing a table in `docs/`:
 - [ ] Count columns — **>3 with prose?** → Pattern A or B
 - [ ] Read one row aloud — if it feels like a form with four fields, use **record blocks**
 - [ ] Matrix with 5+ columns? → add `{: .table-scroll}`
-- [ ] Preview at [local Jekyll](getting-started.html) with TOC visible (~1100px+ width)
+- [ ] Preview at [local Jekyll](getting-started) with TOC visible (~1100px+ width)
 - [ ] Run `npm run lint:md:strict -- "Operations/Festival Network/shared/docs/…"` from repo root
 
 ---

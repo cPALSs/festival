@@ -32,12 +32,12 @@ Festival Organizer Resource is a **coordination library**, not an event owner. T
 **Roll-up mistakes to avoid:**
 
 - Two **capstones** in the same lane and same metro window (e.g. two "main" Tết fairs the same weekend)
-- Scheduling a **direct competitor** on capstone Saturday without talking to the network first (see [LNY market landscape](lny/market-research.html))
+- Scheduling a **direct competitor** on capstone Saturday without talking to the network first (see [LNY market landscape](lny/market-research))
 - Treating warm-up events as substitutes for the capstone — they **feed** the capstone, not replace it
 
 **Assets:** market landscape sheets (who's in the season), [calendar rules](https://github.com/cPALSs/festival/blob/main/assets/autumn/calendars/rules/calendar-rules.json), [roll-up arcs](https://github.com/cPALSs/festival/blob/main/assets/autumn/calendars/rollup-arcs.md) (Autumn), season reports.
 
-**Greater Sacramento note:** The 2026 **Lunar New Year Season** one-pager listed 12 dated events Jan 24–Mar 7 with the Elk Grove capstone centered — a roll-up calendar in flyer form. Those rows now live in the [LNY market landscape Sheet](lny/market-research.html).
+**Greater Sacramento note:** The 2026 **Lunar New Year Season** one-pager listed 12 dated events Jan 24–Mar 7 with the Elk Grove capstone centered — a roll-up calendar in flyer form. Those rows now live in the [LNY market landscape Sheet](lny/market-research).
 
 ---
 
@@ -155,10 +155,10 @@ Agents: see [AGENTS.md](https://github.com/cPALSs/festival/blob/main/AGENTS.md) 
 
 ## Applying P1–P4 to your season
 
-1. **Inventory** — Add or verify rows in the [LNY](lny/market-research.html) or [Autumn](autumn/market-research.html) market landscape sheet.
+1. **Inventory** — Add or verify rows in the [LNY](lny/market-research) or [Autumn](autumn/market-research) market landscape sheet.
 2. **Place** — Assign each event an R-tier (warm-up / bridge / capstone / afterglow); flag collisions.
 3. **Mobilize** — Pick one group-attendance pilot (home base, squad CTA, or partner cross-promo).
 4. **Size** — Set planning attendance from field evidence; mark claims separately.
 5. **Debrief** — Run P4 checks with vendors and partners; file a case study if the lesson generalizes.
 
-Contributions that change a principle should update this page and [AGENTS.md](https://github.com/cPALSs/festival/blob/main/AGENTS.md) together so humans and AI agents stay aligned. For wording standards, see [tone of voice](tone-of-voice.html).
+Contributions that change a principle should update this page and [AGENTS.md](https://github.com/cPALSs/festival/blob/main/AGENTS.md) together so humans and AI agents stay aligned. For wording standards, see [tone of voice](tone-of-voice).

@@ -10,7 +10,7 @@ season: autumn
 
 Date pick and **site** pick are coupled — inventory differs by facility — but they use different evidence. This page is a **suitability checklist** any Mid-Autumn / lantern host can fork before locking a park or hall.
 
-**Related:** [Weekend booking — decision engine](weekend-booking-decision-engine.html) · [2027 example](weekend-booking-2027-example.html) · [Autumn market research](market-research.html)
+**Related:** [Weekend booking — decision engine](weekend-booking-decision-engine) · [2027 example](weekend-booking-2027-example) · [Autumn market research](market-research)
 
 ---
 
@@ -76,6 +76,6 @@ Add your own rows; do not invent fees or capacity until the facility confirms.
 2. Field-walk each (afternoon heat + dusk walk).  
 3. Pull official facility maps / special-event packets.  
 4. Score **TBD → partial → strong** per factor — prefer notes over memory.  
-5. Name the site, **then** ask inventory for your moon-relative Saturdays ([booking engine](weekend-booking-decision-engine.html)).
+5. Name the site, **then** ask inventory for your moon-relative Saturdays ([booking engine](weekend-booking-decision-engine)).
 
 Questions about forking this checklist? [contact@cpalss.com](mailto:contact@cpalss.com).

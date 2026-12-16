@@ -3,7 +3,7 @@ title: Google Gmail MCP (coalition monorepo)
 layout: default
 ---
 
-Gmail is **`workspace-cpalss`**. Setup and auth: [Google Workspace MCP](google-workspace-mcp.html).
+Gmail is **`workspace-cpalss`**. Setup and auth: [Google Workspace MCP](google-workspace-mcp).
 
 ## Prerequisites
 
@@ -20,7 +20,7 @@ After auth, agents can send the email leg of [Board Reminder Fan-out Process](..
 
 ## Related
 
-- Workspace MCP: [google-workspace-mcp.html](google-workspace-mcp.html)
-- Calendar: [google-calendar-mcp.html](google-calendar-mcp.html)
-- Drive/Docs: [google-drive-mcp.html](google-drive-mcp.html)
-- Sheets: [google-sheets-mcp.html](google-sheets-mcp.html)
+- Workspace MCP: [google-workspace-mcp.html](google-workspace-mcp)
+- Calendar: [google-calendar-mcp.html](google-calendar-mcp)
+- Drive/Docs: [google-drive-mcp.html](google-drive-mcp)
+- Sheets: [google-sheets-mcp.html](google-sheets-mcp)

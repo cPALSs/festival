@@ -39,3 +39,5 @@ defaults:
     values:
       layout: default
       image: /assets/images/og.png
+      # Clean URLs: /about serves about.html (Pages adds the extension)
+      permalink: /:path/:basename

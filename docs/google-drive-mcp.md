@@ -3,7 +3,7 @@ title: Google Drive + Docs MCP Setup
 layout: default
 ---
 
-Google Docs and Drive folders for **specific festivals** live in each **project folder** in the coalition cPALSs monorepo — not in the public [festival](https://github.com/cPALSs/festival) repo. Cursor agents read and write via **`workspace-cpalss`** / **`workspace-cpalss`** — see [Google Workspace MCP](google-workspace-mcp.html).
+Google Docs and Drive folders for **specific festivals** live in each **project folder** in the coalition cPALSs monorepo — not in the public [festival](https://github.com/cPALSs/festival) repo. Cursor agents read and write via **`workspace-cpalss`** / **`workspace-cpalss`** — see [Google Workspace MCP](google-workspace-mcp).
 
 ## Drive registries (per festival)
 
@@ -33,7 +33,7 @@ Festival-specific seeds (packet copy, debrief templates, staff directory) belong
 
 ## Auth
 
-MCP auth: [Google Workspace MCP](google-workspace-mcp.html) (Cursor servers `workspace-cpalss`, `workspace-cpalss`, …).
+MCP auth: [Google Workspace MCP](google-workspace-mcp) (Cursor servers `workspace-cpalss`, `workspace-cpalss`, …).
 
 Script OAuth (PDF export, publish pipelines) still uses `.google-workspace-oauth.json` at the cPALSs root:
 
@@ -65,7 +65,7 @@ When pushing `.md` to Google Docs via Drive (`media: text/markdown`):
 
 - **Google Doc = source of truth** for live sponsorship packet copy in each festival project
 - **Festival Network** = OAuth tooling, generic templates, market landscape sheets — not festival-specific copy or Drive IDs
-- **Sheets** for market landscape research — see [google-sheets-mcp.html](google-sheets-mcp.html) (same Workspace MCP)
+- **Sheets** for market landscape research — see [google-sheets-mcp.html](google-sheets-mcp) (same Workspace MCP)
 
 ## Example: MAF 2026 project scripts
 

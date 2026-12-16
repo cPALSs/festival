@@ -66,6 +66,6 @@ After syncing vault markdown into a Google Doc, apply the cPALSs Doc theme and r
 
 ## Related
 
-- Sheets registries: [google-sheets-mcp.html](google-sheets-mcp.html)
-- Drive/Docs festival notes: [google-drive-mcp.html](google-drive-mcp.html)
+- Sheets registries: [google-sheets-mcp.html](google-sheets-mcp)
+- Drive/Docs festival notes: [google-drive-mcp.html](google-drive-mcp)
 - Launcher README: `~/tools/workspace-mcp/README.md`

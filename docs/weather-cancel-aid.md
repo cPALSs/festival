@@ -73,6 +73,6 @@ After clone, start at [AGENTS.md](https://github.com/cPALSs/festival/blob/main/A
 ## Related on this site
 
 - [Homepage toolkit](/)
-- [Weekend Scorecard](weekend-scorecard.html)
-- [Food Menu Curator](food-menu-curator.html)
-- [Plan with AI](plan-with-ai.html)
+- [Weekend Scorecard](weekend-scorecard)
+- [Food Menu Curator](food-menu-curator)
+- [Plan with AI](plan-with-ai)

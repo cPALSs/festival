@@ -7,20 +7,20 @@ redirect_from:
 
 Organizers weigh festival weekends differently. One cares most about spending, another about family time, another about the weather. The **Weekend Scorecard** shows every factor's score on its own, so people can see where they disagree before anyone adds the scores up. Then each person sets their own weights and watches the totals move.
 
-**[Open the Greater Sacramento LNY example (2028–2030)](weekend-scorecard/greater-sacramento-lny.html)** · **[Mid-Autumn variant (2027–2029)](weekend-scorecard/greater-sacramento-mid-autumn.html)**
+**[Open the Greater Sacramento LNY example (2028–2030)](weekend-scorecard/greater-sacramento-lny)** · **[Mid-Autumn variant (2027–2029)](weekend-scorecard/greater-sacramento-mid-autumn)**
 
 *This page replaces the Auspicious Date Picker: the same method (venue first, then holiday-relative evidence, not vibes), now with every factor scored and weighted in the open.*
 
 ## Start with what the venue will allow
 
-**Only score weekends the venue will permit.** Preference and research sit downstream of inventory. If the available set is empty, escalate the venue; do not invent a date the park cannot hold. Autumn hosts also check [Venue factors](autumn/venue-factors.html) before asking the park for inventory.
+**Only score weekends the venue will permit.** Preference and research sit downstream of inventory. If the available set is empty, escalate the venue; do not invent a date the park cannot hold. Autumn hosts also check [Venue factors](autumn/venue-factors) before asking the park for inventory.
 
 ## Pick your season
 
 | Season | Candidates | Decision engine | Worked example |
 |--------|------------|-----------------|----------------|
-| **Lunar New Year** | Weekends from 2 before Tết to 3 after | [LNY weekend booking](lny/weekend-booking-decision-engine.html) | [Greater Sacramento 2027 (Elk Grove)](lny/weekend-booking-2027-example.html) |
-| **Autumn / Mid-Autumn** | Saturdays from 2 before Mid-Autumn Day to 2 after | [Mid-Autumn weekend booking](autumn/weekend-booking-decision-engine.html) | [Greater Sacramento 2027](autumn/weekend-booking-2027-example.html) |
+| **Lunar New Year** | Weekends from 2 before Tết to 3 after | [LNY weekend booking](lny/weekend-booking-decision-engine) | [Greater Sacramento 2027 (Elk Grove)](lny/weekend-booking-2027-example) |
+| **Autumn / Mid-Autumn** | Saturdays from 2 before Mid-Autumn Day to 2 after | [Mid-Autumn weekend booking](autumn/weekend-booking-decision-engine) | [Greater Sacramento 2027](autumn/weekend-booking-2027-example) |
 
 The decision engines hold the reasoning behind each scale; the scorecard below turns it into numbers anyone can re-weight.
 
@@ -35,8 +35,8 @@ Each candidate weekend, from two weeks before Tết to three weeks after, gets a
 | Super Bowl | Weekends without the Super Bowl |
 | Valentine's product | Only on Valentine's weekend: a date-night offer that draws couples. Weight 0 by default |
 | Super Bowl product | Only on Super Bowl weekend: a strong offer for the sports crowd (e.g. a Tết Tailgate) that offsets the Super Bowl factor. Weight 0 by default |
-| Roll-up | Room for smaller events before yours ([P1](principles.html)) |
-| Afterglow | Room for events after yours ([P1](principles.html)) |
+| Roll-up | Room for smaller events before yours ([P1](principles)) |
+| Afterglow | Room for events after yours ([P1](principles)) |
 | Close to Tết | Weekends near Tết, before it becomes a distant memory |
 | Precedent | Weekends where the region's LNY / Chinese New Year celebrations have historically landed |
 | LNY competition | Less competing draw from other Lunar New Year events that weekend (attendance, not event counts). Pulls against precedent |
@@ -78,9 +78,9 @@ Copy `examples/greater-sacramento-lny/` to make your own config: your season dat
 
 ## Related
 
-- [Mid-Autumn weekend booking decision engine](autumn/weekend-booking-decision-engine.html): the source of the moon, school and collision scales
-- [Season Coordinator](season-coordination.html): how your weekend sits in the regional roll-up
-- [Market Landscape](research.html): who else is already on those dates
-- [Weather Risk Monitor](weather-cancel-aid.html): after you book, watch storm products
-- [LNY weekend booking decision engine](lny/weekend-booking-decision-engine.html): the source of the Tết-proximity, weather and school scales
-- [Principles](principles.html): P1 roll-up calendar
+- [Mid-Autumn weekend booking decision engine](autumn/weekend-booking-decision-engine): the source of the moon, school and collision scales
+- [Season Coordinator](season-coordination): how your weekend sits in the regional roll-up
+- [Market Landscape](research): who else is already on those dates
+- [Weather Risk Monitor](weather-cancel-aid): after you book, watch storm products
+- [LNY weekend booking decision engine](lny/weekend-booking-decision-engine): the source of the Tết-proximity, weather and school scales
+- [Principles](principles): P1 roll-up calendar

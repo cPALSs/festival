@@ -10,10 +10,10 @@
     <li aria-current="page">{{ page.title }}</li>
         {%- else -%}
           {%- case part -%}
-            {%- when 'lny' -%}{%- assign section_label = 'Lunar New Year' -%}{%- assign section_href = crumb_path | append: '/market-research.html' -%}
-            {%- when 'autumn' -%}{%- assign section_label = 'Autumn Season' -%}{%- assign section_href = crumb_path | append: '/market-research.html' -%}
-            {%- when 'child-audience' -%}{%- assign section_label = 'Child audience' -%}{%- assign section_href = crumb_path | append: '/overview.html' -%}
-            {%- when 'walkthroughs' -%}{%- assign section_label = 'Walkthroughs' -%}{%- assign section_href = crumb_path | append: '/index.html' -%}
+            {%- when 'lny' -%}{%- assign section_label = 'Lunar New Year' -%}{%- assign section_href = crumb_path | append: '/market-research' -%}
+            {%- when 'autumn' -%}{%- assign section_label = 'Autumn Season' -%}{%- assign section_href = crumb_path | append: '/market-research' -%}
+            {%- when 'child-audience' -%}{%- assign section_label = 'Child audience' -%}{%- assign section_href = crumb_path | append: '/overview' -%}
+            {%- when 'walkthroughs' -%}{%- assign section_label = 'Walkthroughs' -%}{%- assign section_href = crumb_path | append: '/' -%}
             {%- else -%}{%- assign section_label = part | replace: '-', ' ' | capitalize -%}{%- assign section_href = crumb_path -%}
           {%- endcase %}
     <li><a href="{{ section_href | relative_url }}">{{ section_label }}</a></li>

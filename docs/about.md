@@ -23,9 +23,9 @@ The working design constraints behind those values:
 | **P3** Right-sizing | How big? |
 | **P4** Stakeholder sustainability | Who else wins? |
 
-Full write-up: [Principles (P1–P4)](principles.html).
+Full write-up: [Principles (P1–P4)](principles).
 
 ## Get oriented
 
-- [Getting started](getting-started.html) — site + repo for people and AI agents
-- [Plan with AI](plan-with-ai.html) — clone and load `AGENTS.md`
+- [Getting started](getting-started) — site + repo for people and AI agents
+- [Plan with AI](plan-with-ai) — clone and load `AGENTS.md`

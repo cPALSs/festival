@@ -6,9 +6,9 @@ season: cross
 
 Each row is a **product lane**, not a marketing segment. Owner TBD per festival.
 
-**Teens (C4):** [separate page](cohorts-teens.html) — different fit-tag menu and social grammar.
+**Teens (C4):** [separate page](cohorts-teens) — different fit-tag menu and social grammar.
 
-**Access (SN-*):** [cross-cut all ages](cohorts-access.html).
+**Access (SN-*):** [cross-cut all ages](cohorts-access).
 
 ---
 
@@ -84,4 +84,4 @@ Each row is a **product lane**, not a marketing segment. Owner TBD per festival.
 
 ---
 
-[← Overview](overview.html) · [Fit tags](fit-tags.html) · [Cohort C4 — teens](cohorts-teens.html)
+[← Overview](overview) · [Fit tags](fit-tags) · [Cohort C4 — teens](cohorts-teens)

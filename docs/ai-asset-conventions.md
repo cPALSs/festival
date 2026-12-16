@@ -14,13 +14,13 @@ season: cross
 | Graphs, calendars, kits (for now) | Repo JSON/Markdown | `assets/` |
 | Private organizer notes | Staging folder | `assets/autumn/staging/` (not all published) |
 
-Agents **read and write live sheets via MCP** (`workspace-cpalss`). See [google-workspace-mcp.html](google-workspace-mcp.html) and [sheet registries](google-sheets-mcp.html).
+Agents **read and write live sheets via MCP** (`workspace-cpalss`). See [google-workspace-mcp.html](google-workspace-mcp) and [sheet registries](google-sheets-mcp).
 
 ## Public site links
 
 GitHub Pages publishes `docs/` only. On human-facing pages:
 
-- Link to other site pages with **`.html`** (e.g. [research.html](research.html)).
+- Link to other site pages with **`.html`** (e.g. [research.html](research)).
 - Link to repo files with **GitHub blob/tree URLs** on [cPALSs/festival](https://github.com/cPALSs/festival) — not relative `../assets/` paths.
 - Do **not** link to coalition-internal monorepo paths (private cPALSs repo, `Operations/Board Desk/`, project folders) — name them in plain text instead.
 
@@ -76,8 +76,8 @@ YAML scenarios in `assets/autumn/simulations/scenarios/` reference `event_id` va
 
 ## Tone and wording
 
-Public pages use plain language. When both seasons appear together, say **Lunar New Year & Autumn Festivals** ([tone of voice](tone-of-voice.html)). Sheet columns may use short enum labels (`Direct comp - same city`). Every enum needs a gloss in the schema and in [tone of voice](tone-of-voice.html).
+Public pages use plain language. When both seasons appear together, say **Lunar New Year & Autumn Festivals** ([tone of voice](tone-of-voice)). Sheet columns may use short enum labels (`Direct comp - same city`). Every enum needs a gloss in the schema and in [tone of voice](tone-of-voice).
 
 ## Markdown layout
 
-Published `docs/` pages use a narrow column (especially with the on-page TOC). Before adding tables, follow [content patterns](content-patterns.html) — record blocks and two-column summaries instead of 4+ prose columns; `{: .table-scroll}` for true matrices.
+Published `docs/` pages use a narrow column (especially with the on-page TOC). Before adding tables, follow [content patterns](content-patterns) — record blocks and two-column summaries instead of 4+ prose columns; `{: .table-scroll}` for true matrices.

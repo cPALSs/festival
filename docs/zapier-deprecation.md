@@ -9,7 +9,7 @@ The **Zoom → Notion** Zap (and any related CSV export to `Operations/Board Des
 
 ## Prerequisites
 
-Complete [zoom-mcp.html](zoom-mcp.html) setup and run the smoke test in [zoom-mcp-smoke-test.html](zoom-mcp-smoke-test.html) before turning off Zapier.
+Complete [zoom-mcp.html](zoom-mcp) setup and run the smoke test in [zoom-mcp-smoke-test.html](zoom-mcp-smoke-test) before turning off Zapier.
 
 ## Disable in Zapier
 

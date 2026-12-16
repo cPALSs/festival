@@ -3,7 +3,7 @@ title: Google Calendar MCP (coalition monorepo)
 layout: default
 ---
 
-Calendar is **`workspace-cpalss`**. Setup and auth: [Google Workspace MCP](google-workspace-mcp.html).
+Calendar is **`workspace-cpalss`**. Setup and auth: [Google Workspace MCP](google-workspace-mcp).
 
 ## Prerequisites
 
@@ -22,6 +22,6 @@ Discover exact tool names with Cursor’s MCP tool list (`GetMcpTools`). Typical
 
 ## Related
 
-- Workspace MCP: [google-workspace-mcp.html](google-workspace-mcp.html)
-- Drive/Docs: [google-drive-mcp.html](google-drive-mcp.html)
-- Sheets: [google-sheets-mcp.html](google-sheets-mcp.html)
+- Workspace MCP: [google-workspace-mcp.html](google-workspace-mcp)
+- Drive/Docs: [google-drive-mcp.html](google-drive-mcp)
+- Sheets: [google-sheets-mcp.html](google-sheets-mcp)
