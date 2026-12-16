@@ -36,7 +36,7 @@ Site, stage, safety and sanitation providers.
 
 | Provider | Service | Used |
 |----------|---------|--------------|
-| [Capitol Tent City](http://capitoltentcity.com/) | Frame tents, stage tents, tables, chairs, 10×10 canopies, delivery | 2024–26 |
+| [Capitol Tent City](http://capitoltentcity.com/) | Frame tents, stage tents, tables, chairs, 10×10 canopies, delivery | 2024–2026 |
 | [Rental Guys](https://rentalguys.com/) | Generators, spider boxes, light towers | 2026 |
 | Chinh Kieu Production | Main stage sound, lights and trussing | 2026 |
 | [Canaan Sound & Light](https://canaansoundandlight.com/) | Trailer stage (with engineering stamp) | 2026 |
