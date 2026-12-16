@@ -79,6 +79,7 @@ Site, stage, safety and sanitation providers.
   <tbody>
     <tr class="fr-group-row"><th scope="rowgroup" colspan="3">Rides and attractions</th></tr>
     <tr><td><a href="https://www.funandgamerentals.com/">Fun &amp; Game Rentals</a></td><td>Carnival rides and electric train (revenue share)</td><td>2026</td></tr>
+    <tr><td><a href="https://www.avaloscarnivalgamerentals.com/">Avalos Carnival Game Rentals</a></td><td>Carnival games for all ages</td><td>—</td></tr>
   </tbody>
 </table>
 </div>
