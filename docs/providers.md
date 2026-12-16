@@ -14,20 +14,20 @@ The software we run festival operations on. Most have free or nonprofit tiers.
 
 | Tool | What we use it for | Notes |
 |------|--------------------|-------|
-| [Eventeny](https://www.eventeny.com/) | Vendor applications, booth offers and fees, vendor messaging | Food vendors also buy event insurance (COI) through it |
-| [evCover](https://www.evcover.com/) | Optional event insurance for vendors | Non-food vendors may buy it or self-attest |
-| [Ticket Tailor](https://www.tickettailor.com/) | Paid parking passes | Low flat fees |
-| [Eventbrite](https://www.eventbrite.com/) | Free attendee registration (RSVPs) | Exports feed our mailing list |
-| [Zeffy](https://www.zeffy.com/) | Donations and the mailing list for announcements | Free for nonprofits; adds unsubscribe and footer |
-| [Stripe](https://stripe.com/) | Card payments for festival money | |
 | [Bugle](https://www.bugleapp.com/) | Volunteer shift sign-ups | |
-| [Jotform](https://www.jotform.com/) | Waivers and intake forms | |
-| [Google Workspace](https://workspace.google.com/) | Shared Drive, Docs, Sheets, Calendar | Nonprofit pricing |
-| [Zoom](https://zoom.us/) | Weekly planning meetings, recordings and summaries | |
-| [WhatsApp](https://www.whatsapp.com/) | Team groups and day-of dispatch | |
-| [Meta](https://www.facebook.com/business) (Facebook and Instagram) | Social posts and paid promotion | |
 | [Canva](https://www.canva.com/) | Fliers and social graphics | Free Canva for Nonprofits plan |
+| [evCover](https://www.evcover.com/) | Optional event insurance for vendors | Non-food vendors may buy it or self-attest |
+| [Eventbrite](https://www.eventbrite.com/) | Free attendee registration (RSVPs) | Exports feed our mailing list |
+| [Eventeny](https://www.eventeny.com/) | Vendor applications, booth offers and fees, vendor messaging | Food vendors also buy event insurance (COI) through it |
 | [GitHub Pages](https://pages.github.com/) | Festival websites, including this one | Free hosting |
+| [Google Workspace](https://workspace.google.com/) | Shared Drive, Docs, Sheets, Calendar | Nonprofit pricing |
+| [Jotform](https://www.jotform.com/) | Waivers and intake forms | |
+| [Meta](https://www.facebook.com/business) (Facebook and Instagram) | Social posts and paid promotion | |
+| [Stripe](https://stripe.com/) | Card payments for festival money | |
+| [Ticket Tailor](https://www.tickettailor.com/) | Paid parking passes | Low flat fees |
+| [WhatsApp](https://www.whatsapp.com/) | Team groups and day-of dispatch | |
+| [Zeffy](https://www.zeffy.com/) | Donations and the mailing list for announcements | Free for nonprofits; adds unsubscribe and footer |
+| [Zoom](https://zoom.us/) | Weekly planning meetings, recordings and summaries | |
 {: .table-scroll}
 
 ## Production services
