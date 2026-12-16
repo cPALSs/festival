@@ -65,7 +65,7 @@ Site, stage, safety and sanitation providers.
     <tr class="fr-group-row"><th scope="rowgroup" colspan="3">Restrooms, waste and site</th></tr>
     <tr><td><a href="https://www.republicservices.com/">Republic Services</a></td><td>Trash, recycling and organics carts</td><td>2026</td></tr>
     <tr><td><a href="https://www.rocketrestrooms.com/">Rocket Restrooms &amp; Fencing</a></td><td>ADA and standard restrooms, handwash sinks, greywater tanks, service</td><td>2024–2026</td></tr>
-    <tr><td><a href="https://www.knightsservices.com/">Knight&#x27;s Site Services</a></td><td>Portable restrooms, restroom trailers, pedestrian barricades, fencing</td><td>—</td></tr>
+    <tr><td><a href="https://www.knightsservices.com/">Knight&#x27;s Site Services</a></td><td>Portable restrooms, restroom trailers, holding tanks, water tanks, 3-compartment sinks, pedestrian barricades, fencing</td><td>—</td></tr>
   </tbody>
   <tbody>
     <tr class="fr-group-row"><th scope="rowgroup" colspan="3">Security and parking</th></tr>
