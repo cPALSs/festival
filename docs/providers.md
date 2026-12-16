@@ -46,6 +46,7 @@ Site, stage, safety and sanitation providers.
   <tbody>
     <tr class="fr-group-row"><th scope="rowgroup" colspan="3">Power and lighting</th></tr>
     <tr><td><a href="https://rentalguys.com/">Rental Guys</a></td><td>Generators, spider boxes, light towers</td><td>2026</td></tr>
+    <tr><td><a href="http://www.nor-calequipmentrentals.com/">Nor-Cal Equipment Rentals</a></td><td>Generators and light towers</td><td>2024–2025</td></tr>
   </tbody>
   <tbody>
     <tr class="fr-group-row"><th scope="rowgroup" colspan="3">Stage, sound and lighting</th></tr>
@@ -130,6 +131,9 @@ Event liability (and liquor, if you pour) is usually required by the park and th
     <tr><td><a href="https://emmabaldwindesigns.myportfolio.com/work">Em Baldwin Designs</a></td><td>Photography</td><td>2026</td></tr>
     <tr><td><a href="https://kinoparkmedia.com/">Kino Park Media</a></td><td>Video</td><td>2026</td></tr>
     <tr><td><a href="https://www.madladvisuals.com/">Mad Lad Visuals</a></td><td>Photography</td><td>2026</td></tr>
+    <tr><td>You and I Media</td><td>Promo video</td><td>2026</td></tr>
+    <tr><td>Joshua Perry</td><td>Photography</td><td>2025</td></tr>
+    <tr><td><a href="https://www.shotarchives.com/">Shot Archives</a></td><td>Event video (highlight reel)</td><td>2024</td></tr>
     <tr><td><a href="https://avciphoto.com/">Avci Photography</a></td><td>Event photography</td><td>—</td></tr>
     <tr><td><a href="https://loveiam.com/">LOVE I AM</a></td><td>Event photography and video</td><td>—</td></tr>
   </tbody>
