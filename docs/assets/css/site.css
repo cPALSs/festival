@@ -194,7 +194,7 @@
   white-space: nowrap;
 }
 
-/* Tech stack subtables share column widths so they line up */
+/* Tech stack: one table, a header row per category */
 .fr-prose table.fr-stack {
   display: table;
   table-layout: fixed;
@@ -217,4 +217,15 @@
   .fr-prose table.fr-stack th:nth-child(2) {
     width: 36%;
   }
+}
+
+.fr-prose table.fr-stack tr.fr-group-row th {
+  padding-top: var(--ls-space-xs);
+  background: var(--ls-muted);
+  color: var(--ls-heading);
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-align: left;
+  text-transform: uppercase;
 }
