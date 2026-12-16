@@ -56,7 +56,7 @@ Event liability (and liquor, if you pour) is usually required by the park and th
 | Provider | Service | Used |
 |----------|---------|--------------|
 | [Farmers Insurance, Anna Torres agency](https://www.farmers.com/) | Event general liability and liquor liability (agent; placed our 2026 policy through Bass Underwriters) | 2026 |
-| [Inszone Insurance](https://www.inszoneinsurance.com/) | Event general liability and liquor liability (broker) | 2026 |
+| [Inszone Insurance](https://www.inszoneinsurance.com/) | Event general liability and liquor liability (broker) | — |
 {: .table-scroll .fr-years}
 
 ## Print and promotion
