@@ -193,3 +193,28 @@
 .fr-prose table.fr-years th:last-child {
   white-space: nowrap;
 }
+
+/* Tech stack subtables share column widths so they line up */
+.fr-prose table.fr-stack {
+  display: table;
+  table-layout: fixed;
+  width: 100%;
+}
+
+.fr-prose table.fr-stack th:first-child {
+  width: 22%;
+}
+
+.fr-prose table.fr-stack th:nth-child(2) {
+  width: 42%;
+}
+
+@media (max-width: 600px) {
+  .fr-prose table.fr-stack th:first-child {
+    width: 31%;
+  }
+
+  .fr-prose table.fr-stack th:nth-child(2) {
+    width: 36%;
+  }
+}
