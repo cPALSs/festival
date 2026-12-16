@@ -35,6 +35,7 @@ Site, stage, safety and sanitation providers.
   <tbody>
     <tr class="fr-group-row"><th scope="rowgroup" colspan="3">Tents and rentals</th></tr>
     <tr><td><a href="http://capitoltentcity.com/">Capitol Tent City</a></td><td>Frame tents, stage tents, tables, chairs, 10×10 canopies, delivery</td><td>2024–2026</td></tr>
+    <tr><td><a href="https://sacramentopartyjumps.com/">Sacramento Party Jumps</a></td><td>Pop-up 10×10 canopies, bounce houses, carnival games</td><td>—</td></tr>
   </tbody>
   <tbody>
     <tr class="fr-group-row"><th scope="rowgroup" colspan="3">Power and lighting</th></tr>
