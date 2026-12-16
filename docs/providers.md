@@ -8,6 +8,21 @@ Who to call when you produce a festival. This page lists the platforms we run on
 
 <p class="fr-provider-note"><strong>A listing is not an endorsement.</strong> The <em>Used</em> column gives the years our festivals hired or worked with each provider; a dash means they have offered their services but we have not used them yet. Ask for your own quotes and certificates of insurance. A provider who wants to be listed, or an organizer with a correction, can write to <a href="mailto:contact@cpalss.com">contact@cpalss.com</a>.</p>
 
+## Venues
+
+Parks and public agencies that host and permit the festival.
+
+<div class="fr-table-wrap" markdown="0">
+<table class="fr-stack fr-years">
+  <thead>
+    <tr><th scope="col">Provider</th><th scope="col">Service</th><th scope="col">Used</th></tr>
+  </thead>
+  <tbody>
+    <tr><td><a href="https://www.yourcsd.com/">Cosumnes Community Services District</a></td><td>Elk Grove Regional Park, the EGLNY festival site; park use and event permits</td><td>2026</td></tr>
+  </tbody>
+</table>
+</div>
+
 ## Production services
 
 Site, stage, safety and sanitation providers.
