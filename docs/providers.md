@@ -36,17 +36,17 @@ Site, stage, safety and sanitation providers.
 
 | Provider | Service | Used |
 |----------|---------|--------------|
-| [Capitol Tent City](http://capitoltentcity.com/) | Frame tents, stage tents, tables, chairs, 10×10 canopies, delivery | 2024–2026 |
-| [Rental Guys](https://rentalguys.com/) | Generators, spider boxes, light towers | 2026 |
-| Chinh Kieu Production | Main stage sound, lights and trussing | 2026 |
-| [Canaan Sound & Light](https://canaansoundandlight.com/) | Trailer stage (with engineering stamp) | 2026 |
 | A Caballero Productions | ADA ramp and stage setup | 2026 |
+| [Canaan Sound & Light](https://canaansoundandlight.com/) | Trailer stage (with engineering stamp) | 2026 |
+| [Capitol Tent City](http://capitoltentcity.com/) | Frame tents, stage tents, tables, chairs, 10×10 canopies, delivery | 2024–2026 |
+| Chinh Kieu Production | Main stage sound, lights and trussing | 2026 |
+| [Fun & Game Rentals](https://www.funandgamerentals.com/) | Carnival rides and electric train (revenue share) | 2026 |
+| Golden Protection | Private security: unarmed officers, shift supervisors, crowd managers | 2026 |
+| [Rental Guys](https://rentalguys.com/) | Generators, spider boxes, light towers | 2026 |
+| [Republic Services](https://www.republicservices.com/) | Trash, recycling and organics carts | 2026 |
 | [Rocket Restrooms & Fencing](https://www.rocketrestrooms.com/) | ADA and standard restrooms, handwash sinks, greywater tanks, service | 2026 |
 | [Knight's Site Services](https://www.knightsservices.com/) | Portable restrooms, restroom trailers, pedestrian barricades, fencing | — |
-| [Republic Services](https://www.republicservices.com/) | Trash, recycling and organics carts | 2026 |
-| Golden Protection | Private security: unarmed officers, shift supervisors, crowd managers | 2026 |
 | [Neumann Enterprises](https://neumannlimo.com/) | Event and valet parking, attended lots, traffic direction | — |
-| [Fun & Game Rentals](https://www.funandgamerentals.com/) | Carnival rides and electric train (revenue share) | 2026 |
 {: .table-scroll .fr-years}
 
 ## Insurance
@@ -63,8 +63,8 @@ Event liability (and liquor, if you pour) is usually required by the park and th
 
 | Provider | Service | Used |
 |----------|---------|--------------|
-| Mack Lab | Festival posters and fliers | 2026 |
 | Champion Printing | Banners | 2026 |
+| Mack Lab | Festival posters and fliers | 2026 |
 | [NDS Print & Promotions](https://nds-solutions.com/) | Volunteer apparel, signage, festival maps, branded merch, fulfillment | — |
 {: .table-scroll .fr-years}
 
@@ -72,11 +72,11 @@ Event liability (and liquor, if you pour) is usually required by the park and th
 
 | Provider | Service | Used |
 |----------|---------|--------------|
+| [Alessandra Chaves Photography](https://alessandrachaves.photography/) | Photography | 2026 |
 | [Elevative Media](https://elevative.media/) | Photography (director of photography) | 2026 |
 | [Em Baldwin Designs](https://emmabaldwindesigns.myportfolio.com/work) | Photography | 2026 |
 | [Kino Park Media](https://kinoparkmedia.com/) | Video | 2026 |
 | [Mad Lad Visuals](https://www.madladvisuals.com/) | Photography | 2026 |
-| [Alessandra Chaves Photography](https://alessandrachaves.photography/) | Photography | 2026 |
 | [Avci Photography](https://www.instagram.com/avci.photo/) | Event photography | — |
 {: .table-scroll .fr-years}
 
