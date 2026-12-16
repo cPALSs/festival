@@ -10,7 +10,7 @@ Who to call when you produce a festival. This page lists the platforms we run on
 
 ## Production services
 
-Businesses that make the festival run: site, stage, safety, sanitation, insurance, print and media.
+Site, stage, safety and sanitation providers.
 
 <div class="fr-table-wrap" markdown="0">
 <table class="fr-stack fr-years">
@@ -50,20 +50,49 @@ Businesses that make the festival run: site, stage, safety, sanitation, insuranc
     <tr class="fr-group-row"><th scope="rowgroup" colspan="3">Rides and attractions</th></tr>
     <tr><td><a href="https://www.funandgamerentals.com/">Fun &amp; Game Rentals</a></td><td>Carnival rides and electric train (revenue share)</td><td>2026</td></tr>
   </tbody>
+</table>
+</div>
+
+## Insurance
+
+Event liability (and liquor, if you pour) is usually required by the park and the city. Brokers can shop several carriers for one event.
+
+<div class="fr-table-wrap" markdown="0">
+<table class="fr-stack fr-years">
+  <thead>
+    <tr><th scope="col">Provider</th><th scope="col">Service</th><th scope="col">Used</th></tr>
+  </thead>
   <tbody>
-    <tr class="fr-group-row"><th scope="rowgroup" colspan="3">Insurance</th></tr>
     <tr><td><a href="https://www.farmers.com/">Farmers Insurance, Anna Torres agency</a></td><td>Event general liability and liquor liability (agent; placed our 2026 policy through Bass Underwriters)</td><td>2026</td></tr>
     <tr><td><a href="https://www.inszoneinsurance.com/">Inszone Insurance</a></td><td>Event general liability and liquor liability (broker)</td><td>—</td></tr>
   </tbody>
+</table>
+</div>
+
+## Print, merch and promotion
+
+<div class="fr-table-wrap" markdown="0">
+<table class="fr-stack fr-years">
+  <thead>
+    <tr><th scope="col">Provider</th><th scope="col">Service</th><th scope="col">Used</th></tr>
+  </thead>
   <tbody>
-    <tr class="fr-group-row"><th scope="rowgroup" colspan="3">Print, merch and promotion</th></tr>
     <tr><td>Champion Printing</td><td>Banners</td><td>2026</td></tr>
     <tr><td>Mack Lab</td><td>Festival posters and fliers</td><td>2026</td></tr>
     <tr><td><a href="https://nds-solutions.com/">NDS Print &amp; Promotions</a></td><td>Volunteer apparel, signage, festival maps, branded merch, fulfillment</td><td>—</td></tr>
     <tr><td><a href="https://mywownow.us/">WowNow</a></td><td>Custom keepsakes: logo keychains, magnets, NFC tags</td><td>—</td></tr>
   </tbody>
+</table>
+</div>
+
+## Photography and video
+
+<div class="fr-table-wrap" markdown="0">
+<table class="fr-stack fr-years">
+  <thead>
+    <tr><th scope="col">Provider</th><th scope="col">Service</th><th scope="col">Used</th></tr>
+  </thead>
   <tbody>
-    <tr class="fr-group-row"><th scope="rowgroup" colspan="3">Photography and video</th></tr>
     <tr><td><a href="https://alessandrachaves.photography/">Alessandra Chaves Photography</a></td><td>Photography</td><td>2026</td></tr>
     <tr><td><a href="https://elevative.media/">Elevative Media</a></td><td>Photography (director of photography)</td><td>2026</td></tr>
     <tr><td><a href="https://emmabaldwindesigns.myportfolio.com/work">Em Baldwin Designs</a></td><td>Photography</td><td>2026</td></tr>
