@@ -114,6 +114,7 @@ Event liability (and liquor, if you pour) is usually required by the park and th
     <tr><td><a href="https://logovisions.org/">Logo Visions</a></td><td>Thank-you plaques and awards</td><td>2026</td></tr>
     <tr><td><a href="https://www.facebook.com/MackLabMediaGroup/">Mack Lab Media Group</a></td><td>Festival posters and fliers</td><td>2026</td></tr>
     <tr><td><a href="https://topsignsllc.com/">Top Signs</a></td><td>Banners and signs</td><td>2025</td></tr>
+    <tr><td><a href="https://www.aclmstore.com/">ACLM Custom Prints</a></td><td>Custom stickers and labels, small batches</td><td>—</td></tr>
     <tr><td><a href="https://nds-solutions.com/">NDS Print &amp; Promotions</a></td><td>Commercial printing, custom apparel, promotional products, signage and event displays, awards and recognition, creative services, kitting and fulfillment</td><td>—</td></tr>
     <tr><td><a href="https://mywownow.us/">WowNow</a></td><td>Custom keepsakes: logo keychains, magnets, NFC tags</td><td>—</td></tr>
   </tbody>
