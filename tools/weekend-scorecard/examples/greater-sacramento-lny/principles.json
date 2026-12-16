@@ -28,16 +28,16 @@
     "rollup": {
       "label": "Roll-up",
       "principle": "Smaller events need room before ours to build toward it: more season weekends before ours scores higher (0 before = 0, 1 = 2, 2 = 4, 3+ = 5; season opens the first weekend clear of New Year)",
-      "voice": "Festival Season Network",
-      "source": "FSN Principles P1",
+      "voice": "Festival Organizer Resource",
+      "source": "Festival Organizer Resource Principles P1",
       "status": "proposed",
       "group": "Season shape"
     },
     "afterglow": {
       "label": "Afterglow",
       "principle": "Events after ours carry the glow forward: more season weekends after ours scores higher (0 after = 0, 1 = 2, 2 = 4, 3+ = 5; season closes the last weekend of February, or 3 weeks after the Tết weekend if later)",
-      "voice": "Festival Season Network",
-      "source": "FSN Principles P1",
+      "voice": "Festival Organizer Resource",
+      "source": "Festival Organizer Resource Principles P1",
       "status": "proposed",
       "group": "Season shape"
     },

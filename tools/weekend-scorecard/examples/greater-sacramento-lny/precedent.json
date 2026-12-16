@@ -30,19 +30,19 @@
           "name": "Creative Space · CNYCA · Arden Fair (+ ARI Fri)",
           "week": -2,
           "draw": "~5.0K",
-          "source": "FSN LNY decision engine, 2026 draw map"
+          "source": "Festival Organizer Resource LNY decision engine, 2026 draw map"
         },
         {
           "name": "District56 · Locke · Martyrs eve (FBO) · Fairytale Sun",
           "week": -1,
           "draw": "~3.5K (EGLNY's 5–6K left out)",
-          "source": "FSN LNY decision engine, 2026 draw map"
+          "source": "Festival Organizer Resource LNY decision engine, 2026 draw map"
         },
         {
           "name": "Rooftop · Rice Bowl Fri",
           "week": 0,
           "draw": "~0.4K",
-          "source": "FSN LNY decision engine, 2026 draw map"
+          "source": "Festival Organizer Resource LNY decision engine, 2026 draw map"
         },
         {
           "name": "SF Chinese New Year Parade",
@@ -54,7 +54,7 @@
           "name": "Cache Creek VN concert",
           "week": 2,
           "draw": "~1.2–1.4K",
-          "source": "FSN LNY decision engine, 2026 draw map"
+          "source": "Festival Organizer Resource LNY decision engine, 2026 draw map"
         }
       ]
     }

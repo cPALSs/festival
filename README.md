@@ -1,10 +1,12 @@
-# Festival Season Networks
+# Festival Organizer Resource
 
 Open toolkit for **festival organizers** — season coordination, booking, weather risk, food curation, and playbooks. Seeded in Greater Sacramento (Lunar New Year & Autumn) and forkable anywhere.
 
 **Site:** [festival.cpalss.com](https://festival.cpalss.com/) (human-friendly guides) · **Repo:** [github.com/cPALSs/festival](https://github.com/cPALSs/festival) (clone for AI agents and structured assets)
 
 **Pages deploy:** GitHub Actions workflow [`.github/workflows/deploy-pages.yml`](.github/workflows/deploy-pages.yml) — Jekyll build from `docs/` on every push to `main` (same pattern as EGLNY / GLF site repos). Repo **Settings → Pages → Build and deployment → Source: GitHub Actions**.
+
+**Look:** the site runs on the Little Saigon Sacramento Design System (LSDS, `cPALSs/design-system`), caphe theme, vendored in `docs/vendor/lsds/` with `lsds.lock.json`. Page glue lives in `docs/assets/css/site.css`; update the vendored copy with `node tools/lsds.mjs sync festival` from the design-system repo.
 
 > Live research data is in Google Sheets. Site pages publish substance only — empty stubs are not kept on GitHub Pages.
 

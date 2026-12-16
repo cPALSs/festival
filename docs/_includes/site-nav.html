@@ -1,6 +1,37 @@
-<nav class="site-nav" aria-label="Primary">
-  <a class="site-nav-link{% if page.url == '/' %} is-active{% endif %}" href="{{ '/' | relative_url }}">Home</a>
-  <a class="site-nav-link{% if page.url == '/about.html' %} is-active{% endif %}" href="{{ '/about.html' | relative_url }}">About</a>
-  <a class="site-nav-link{% if page.url == '/toolkit.html' %} is-active{% endif %}" href="{{ '/toolkit.html' | relative_url }}">Toolkit</a>
-  <a class="site-nav-link{% if page.url == '/reports.html' %} is-active{% endif %}" href="{{ '/reports.html' | relative_url }}">Reports</a>
-</nav>
+{%- assign u = page.url -%}
+<div class="ls-nav-wrap">
+  <nav class="ls-nav" data-ls-nav aria-label="Main">
+    <div class="ls-nav-bar">
+      <a class="ls-nav-brand" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+      <div class="ls-nav-end">
+        <button type="button" class="ls-nav-toggle" data-ls-nav-toggle aria-expanded="false" aria-controls="fr-drawer">
+          <span class="ls-nav-toggle-bars" aria-hidden="true"><span></span><span></span><span></span></span>
+          <span class="ls-sr-only">Open menu</span>
+        </button>
+      </div>
+    </div>
+    <div class="ls-nav-backdrop" data-ls-nav-backdrop hidden aria-hidden="true"></div>
+    <div id="fr-drawer" class="ls-nav-drawer" data-ls-nav-drawer aria-hidden="true">
+      <div class="ls-nav-links">
+        <div class="ls-nav-group{% if u == '/' %} ls-is-active{% endif %}">
+          <a class="ls-nav-parent" href="{{ '/' | relative_url }}"{% if u == '/' %} aria-current="page"{% endif %}>Home</a>
+        </div>
+        <div class="ls-nav-group{% if u == '/toolkit.html' %} ls-is-active{% endif %}">
+          <a class="ls-nav-parent" href="{{ '/toolkit.html' | relative_url }}"{% if u == '/toolkit.html' %} aria-current="page"{% endif %}>Toolkit</a>
+        </div>
+        <div class="ls-nav-group{% if u == '/providers.html' %} ls-is-active{% endif %}">
+          <a class="ls-nav-parent" href="{{ '/providers.html' | relative_url }}"{% if u == '/providers.html' %} aria-current="page"{% endif %}>Providers</a>
+        </div>
+        <div class="ls-nav-group{% if u == '/reports.html' %} ls-is-active{% endif %}">
+          <a class="ls-nav-parent" href="{{ '/reports.html' | relative_url }}"{% if u == '/reports.html' %} aria-current="page"{% endif %}>Reports</a>
+        </div>
+        <div class="ls-nav-group{% if u == '/about.html' %} ls-is-active{% endif %}">
+          <a class="ls-nav-parent" href="{{ '/about.html' | relative_url }}"{% if u == '/about.html' %} aria-current="page"{% endif %}>About</a>
+        </div>
+      </div>
+      <div class="ls-nav-drawer-footer">
+        <a class="ls-link" href="mailto:contact@cpalss.com">contact@cpalss.com</a>
+      </div>
+    </div>
+  </nav>
+</div>

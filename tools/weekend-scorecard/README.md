@@ -2,7 +2,7 @@
 
 Score candidate festival weekends factor by factor (0–5), then let each organizer set their own weights. Built for Lunar New Year (Tết-relative weekends); the config format works for any holiday-anchored season.
 
-MIT, part of [Festival Season Network](https://github.com/cPALSs/festival) · site guide: [festival.cpalss.com/weekend-scorecard.html](https://festival.cpalss.com/weekend-scorecard.html)
+MIT, part of [Festival Organizer Resource](https://github.com/cPALSs/festival) · site guide: [festival.cpalss.com/weekend-scorecard.html](https://festival.cpalss.com/weekend-scorecard.html)
 
 ## Quick start
 

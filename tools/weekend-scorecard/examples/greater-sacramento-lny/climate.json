@@ -1,5 +1,5 @@
 {
-  "about": "Share of wet weekends by ISO week, Sacramento, 1991-2026 (Festival Season Network LNY decision engine, weather section). Replace with your venue's climatology. Weeks 1-2 and 11-12 added 2026-12-13 from the same Open-Meteo source (1991-2026).",
+  "about": "Share of wet weekends by ISO week, Sacramento, 1991-2026 (Festival Organizer Resource LNY decision engine, weather section). Replace with your venue's climatology. Weeks 1-2 and 11-12 added 2026-12-13 from the same Open-Meteo source (1991-2026).",
   "wet_by_iso_week": {
     "1": 47,
     "2": 33,

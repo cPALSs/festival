@@ -1,4 +1,4 @@
-# AGENTS.md — Festival Season Networks
+# AGENTS.md — Festival Organizer Resource
 
 Instructions for AI agents working with this repository.
 

@@ -1,0 +1,190 @@
+/* Festival Organizer Resource (festival.cpalss.com) — site layer on LSDS.
+   Shared look comes from vendor/lsds (caphe theme). Keep this file small:
+   layout glue and page-specific bits only, tokens only (no color literals). */
+
+.fr-body {
+  margin: 0;
+  background: var(--ls-background);
+  color: var(--ls-foreground);
+  font-family: var(--ls-font-body);
+}
+
+.fr-skip {
+  position: absolute;
+  left: -9999px;
+}
+
+.fr-skip:focus {
+  left: var(--ls-space-sm);
+  top: var(--ls-space-sm);
+  z-index: 100;
+  padding: var(--ls-space-3xs) var(--ls-space-xs);
+  background: var(--ls-card);
+  border-radius: var(--ls-radius-sm);
+}
+
+/* Home hero */
+.fr-hero {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: var(--ls-space-xl) var(--ls-space-sm) var(--ls-space-md);
+  text-align: center;
+}
+
+.fr-eyebrow,
+.fr-kicker {
+  display: block;
+  margin: 0 0 var(--ls-space-3xs);
+  color: var(--ls-primary);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.fr-hero-title {
+  margin: 0;
+  color: var(--ls-heading);
+  font-size: clamp(2rem, 1.5rem + 2.4vw, 3.25rem);
+  line-height: 1.1;
+  text-wrap: balance;
+}
+
+.fr-hero-lead {
+  max-width: 40rem;
+  margin: var(--ls-space-xs) auto 0;
+  text-wrap: balance;
+}
+
+/* Breadcrumbs */
+.fr-breadcrumb {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: var(--ls-space-sm) var(--ls-space-sm) 0;
+  font-size: 0.875rem;
+}
+
+.fr-breadcrumb ol {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 0;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  color: var(--ls-muted-foreground);
+}
+
+.fr-breadcrumb li + li::before {
+  content: "/";
+  margin: 0 0.5rem;
+  opacity: 0.6;
+}
+
+.fr-breadcrumb a {
+  color: var(--ls-primary);
+  text-decoration: none;
+}
+
+.fr-breadcrumb a:hover {
+  text-decoration: underline;
+}
+
+/* Main column */
+.fr-main {
+  padding-bottom: var(--ls-space-xl);
+}
+
+.fr-toolkit {
+  max-width: 1200px;
+  margin: 0 auto var(--ls-space-md);
+  padding: 0 var(--ls-space-sm);
+}
+
+.fr-toolkit .ls-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--ls-space-3xs);
+}
+
+.fr-toolkit .ls-card-title,
+.fr-toolkit .ls-card-body {
+  display: block;
+  margin: 0;
+}
+
+.fr-page-title {
+  margin-top: var(--ls-space-md);
+}
+
+.fr-prose {
+  --ls-prose-measure: 52rem;
+  padding-top: var(--ls-space-sm);
+}
+
+/* Wide matrices — add {: .table-scroll} in kramdown (see content-patterns.md) */
+.fr-prose table.table-scroll {
+  display: block;
+  overflow-x: auto;
+  width: 100%;
+}
+
+.fr-prose .reports-more {
+  margin-top: var(--ls-space-sm);
+  font-weight: 600;
+}
+
+/* GFM task lists */
+.fr-prose .task-list {
+  padding-left: 0;
+  list-style: none;
+}
+
+.fr-prose .task-list-item-checkbox {
+  margin-right: 0.5rem;
+}
+
+/* Provider directory */
+.fr-prose .fr-provider-note {
+  padding: var(--ls-space-xs) var(--ls-space-sm);
+  background: var(--ls-surface-raised);
+  border: 1px solid var(--ls-border);
+  border-radius: var(--ls-radius);
+  font-size: 0.95rem;
+}
+
+/* Narrative walkthrough pages (child-audience/walkthroughs/) */
+.walkthrough .zone-meta {
+  display: block;
+  margin-top: 0.2rem;
+  color: var(--ls-muted-foreground);
+  font-size: 0.88rem;
+  font-weight: 400;
+}
+
+.walkthrough table.zone-map td:first-child {
+  width: 28%;
+  min-width: 9rem;
+}
+
+.walkthrough .wayfinding-note {
+  color: var(--ls-muted-foreground);
+  font-size: 0.95rem;
+}
+
+.walkthrough details.organizer-note {
+  padding: var(--ls-space-2xs) var(--ls-space-xs);
+  background: var(--ls-muted);
+  border: 1px solid var(--ls-border);
+  border-radius: var(--ls-radius-sm);
+}
+
+.walkthrough details.organizer-note summary {
+  cursor: pointer;
+  color: var(--ls-muted-foreground);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.walkthrough details.organizer-note[open] summary {
+  margin-bottom: 0.65rem;
+}

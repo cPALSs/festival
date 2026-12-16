@@ -4,7 +4,7 @@ Open-source **decision aid** for outdoor festival cancel / modify calls. Pulls l
 
 **Humans cancel.** Automation and AI agents should not publish public/vendor cancel notices without a named director / incident-command lock.
 
-MIT — part of [Festival Season Network](https://github.com/cPALSs/festival) · site guide: [festival.cpalss.com/weather-cancel-aid.html](https://festival.cpalss.com/weather-cancel-aid.html)
+MIT — part of [Festival Organizer Resource](https://github.com/cPALSs/festival) · site guide: [festival.cpalss.com/weather-cancel-aid.html](https://festival.cpalss.com/weather-cancel-aid.html)
 
 ## Quick start
 

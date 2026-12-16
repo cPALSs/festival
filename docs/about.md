@@ -3,7 +3,7 @@ title: About
 layout: default
 ---
 
-Festival Season Network is a **coordination library**, not an event owner. We publish shared tools, honest season data, and design constraints any organizer can fork — seeded in Greater Sacramento, usable anywhere.
+Festival Organizer Resource is a **coordination library**, not an event owner. We publish shared tools, honest season data, and design constraints any organizer can fork — seeded in Greater Sacramento, usable anywhere.
 
 ## Values
 

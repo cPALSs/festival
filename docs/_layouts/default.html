@@ -1,61 +1,52 @@
 <!DOCTYPE html>
-<html lang="{{ site.lang | default: "en-US" }}">
+<html lang="{{ site.lang | default: "en-US" }}" data-ls-theme="caphe" data-ls-scheme="light">
   <head>
     <meta charset="UTF-8">
-
-{% seo %}
-    <link rel="preconnect" href="https://fonts.gstatic.com">
-    <link rel="preload" href="https://fonts.googleapis.com/css?family=Open+Sans:400,700&display=swap" as="style" type="text/css" crossorigin>
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#157878">
-    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-    <link rel="stylesheet" href="{{ '/assets/css/style.css?v=' | append: site.github.build_revision | relative_url }}">
-    {% include head-custom.html %}
+{% seo %}
+    <meta name="theme-color" content="#8c2328">
+    <link rel="stylesheet" href="{{ '/vendor/lsds/fonts/metropolis.css' | relative_url }}">
+    <link rel="stylesheet" href="{{ '/vendor/lsds/lsds.css' | relative_url }}">
+    <link rel="stylesheet" href="{{ '/vendor/lsds/themes/caphe.css' | relative_url }}">
+    <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
   </head>
-  <body>
-    <a id="skip-to-content" href="#content">Skip to the content.</a>
+  <body class="fr-body">
+    <a class="fr-skip" href="#content">Skip to the content</a>
 
-    <header class="page-header" role="banner">
-      <h1 class="project-name"><a href="{{ '/' | relative_url }}">{{ site.title | default: site.github.repository_name }}</a></h1>
-      <h2 class="project-tagline">{{ site.tagline | default: site.description }}</h2>
-      {% if site.show_downloads %}
-        <a href="{{ site.github.zip_url }}" class="btn">Download .zip</a>
-        <a href="{{ site.github.tar_url }}" class="btn">Download .tar.gz</a>
-      {% endif %}
-      {% include site-nav.html %}
+    {% include site-nav.html %}
+
+    {% if page.url == '/' %}
+    <header class="fr-hero">
+      <p class="fr-eyebrow">For festival organizers</p>
+      <h1 class="fr-hero-title">{{ site.title }}</h1>
+      <p class="ls-lead fr-hero-lead">{{ site.tagline }}</p>
     </header>
-
+    {% else %}
     {% include breadcrumbs.html %}
+    {% endif %}
 
-    <main id="content" class="main-content main-content--doc" role="main">
+    <main id="content" class="fr-main" role="main">
       {% if page.url == '/' %}
       {% include home-toolkit.html %}
       {% endif %}
-      <div class="doc-layout{% if page.url == '/' %} doc-layout--after-toolkit{% endif %}">
-        {% unless page.url == '/' %}
-        <nav class="doc-toc" id="doc-toc" aria-label="On this page" hidden>
-          <p class="doc-toc-label">On this page</p>
+      <div class="ls-doc-layout" data-fr-doc-layout>
+        <nav class="ls-doc-toc" data-ls-toc data-fr-toc aria-label="On this page" hidden>
+          <p class="ls-doc-toc-label">On this page</p>
         </nav>
-        {% endunless %}
-        <div class="doc-main">
-          {% if page.title and page.url != '/' and page.hide_title != true %}
-          <h1 class="doc-page-title">{{ page.title }}</h1>
-          {% endif %}
-          {{ content }}
+        <div class="ls-doc-main">
+          <article class="ls-prose fr-prose">
+            {% if page.title and page.url != '/' and page.hide_title != true %}
+            <h1 class="fr-page-title">{{ page.title }}</h1>
+            {% endif %}
+            {{ content }}
+          </article>
         </div>
       </div>
-
-      <footer class="site-footer">
-        <nav class="site-footer-links" aria-label="Footer">
-          <a href="{{ site.github.repository_url }}">View on GitHub</a>
-          <span class="site-footer-sep" aria-hidden="true">·</span>
-          <a href="https://github.com/cPALSs/festival/blob/main/CONTRIBUTING.md">Contribute</a>
-          <span class="site-footer-sep" aria-hidden="true">·</span>
-          <a href="mailto:contact@cpalss.com">Contact</a>
-        </nav>
-      </footer>
     </main>
 
+    {% include site-footer.html %}
+
     {% include doc-toc-init.html %}
+    <script src="{{ '/vendor/lsds/lsds.iife.js' | relative_url }}" defer></script>
   </body>
 </html>

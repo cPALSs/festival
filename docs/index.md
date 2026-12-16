@@ -1,5 +1,5 @@
 ---
-title: Festival Season Network
+title: Festival Organizer Resource
 layout: default
 ---
 
