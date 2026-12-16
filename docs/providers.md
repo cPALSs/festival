@@ -34,8 +34,8 @@ Site, stage, safety and sanitation providers.
   </thead>
   <tbody>
     <tr class="fr-group-row"><th scope="rowgroup" colspan="3">Event and entertainment production</th></tr>
-    <tr><td>Bao Productions</td><td>Event production</td><td>—</td></tr>
-    <tr><td>Lucky Wav</td><td>Entertainment production</td><td>—</td></tr>
+    <tr><td>Bao Productions</td><td>Event production</td><td>2027</td></tr>
+    <tr><td>Lucky Wav</td><td>Entertainment production</td><td>2026</td></tr>
   </tbody>
   <tbody>
     <tr class="fr-group-row"><th scope="rowgroup" colspan="3">Tents and rentals</th></tr>
