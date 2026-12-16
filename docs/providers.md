@@ -8,50 +8,6 @@ Who to call when you produce a festival. This page lists the platforms we run on
 
 <p class="fr-provider-note"><strong>A listing is not an endorsement.</strong> The <em>Used</em> column gives the years our festivals hired or worked with each provider; a dash means they have offered their services but we have not used them yet. Ask for your own quotes and certificates of insurance. A provider who wants to be listed, or an organizer with a correction, can write to <a href="mailto:contact@cpalss.com">contact@cpalss.com</a>.</p>
 
-## Tech stack
-
-The software we run festival operations on. Most have free or nonprofit tiers.
-
-<div class="fr-table-wrap" markdown="0">
-<table class="fr-stack">
-  <thead>
-    <tr><th scope="col">Tool</th><th scope="col">What we use it for</th><th scope="col">Notes</th></tr>
-  </thead>
-  <tbody>
-    <tr class="fr-group-row"><th scope="rowgroup" colspan="3">Vendors</th></tr>
-    <tr><td><a href="https://www.evcover.com/">evCover</a></td><td>Optional event insurance for vendors</td><td>Non-food vendors may buy it or self-attest</td></tr>
-    <tr><td><a href="https://www.eventeny.com/">Eventeny</a></td><td>Vendor applications, booth offers and fees, vendor messaging</td><td>Food vendors also buy event insurance (COI) through it</td></tr>
-  </tbody>
-  <tbody>
-    <tr class="fr-group-row"><th scope="rowgroup" colspan="3">Ticketing and registration</th></tr>
-    <tr><td><a href="https://www.eventbrite.com/">Eventbrite</a></td><td>Free attendee registration (RSVPs)</td><td>Exports feed our mailing list</td></tr>
-    <tr><td><a href="https://www.tickettailor.com/">Ticket Tailor</a></td><td>Paid parking passes</td><td>Low flat fees</td></tr>
-  </tbody>
-  <tbody>
-    <tr class="fr-group-row"><th scope="rowgroup" colspan="3">Payments, donations and email</th></tr>
-    <tr><td><a href="https://stripe.com/">Stripe</a></td><td>Card payments for festival money</td><td></td></tr>
-    <tr><td><a href="https://www.zeffy.com/">Zeffy</a></td><td>Donations and the mailing list for announcements</td><td>Free for nonprofits; adds unsubscribe and footer</td></tr>
-  </tbody>
-  <tbody>
-    <tr class="fr-group-row"><th scope="rowgroup" colspan="3">Volunteers and forms</th></tr>
-    <tr><td><a href="https://www.bugleapp.com/">Bugle</a></td><td>Volunteer shift sign-ups</td><td></td></tr>
-    <tr><td><a href="https://www.jotform.com/">Jotform</a></td><td>Waivers and intake forms</td><td></td></tr>
-  </tbody>
-  <tbody>
-    <tr class="fr-group-row"><th scope="rowgroup" colspan="3">Team and meetings</th></tr>
-    <tr><td><a href="https://workspace.google.com/">Google Workspace</a></td><td>Shared Drive, Docs, Sheets, Calendar</td><td>Nonprofit pricing</td></tr>
-    <tr><td><a href="https://www.whatsapp.com/">WhatsApp</a></td><td>Team groups and day-of dispatch</td><td></td></tr>
-    <tr><td><a href="https://zoom.us/">Zoom</a></td><td>Weekly planning meetings, recordings and summaries</td><td></td></tr>
-  </tbody>
-  <tbody>
-    <tr class="fr-group-row"><th scope="rowgroup" colspan="3">Marketing and web</th></tr>
-    <tr><td><a href="https://www.canva.com/">Canva</a></td><td>Fliers and social graphics</td><td>Free Canva for Nonprofits plan</td></tr>
-    <tr><td><a href="https://pages.github.com/">GitHub Pages</a></td><td>Festival websites, including this one</td><td>Free hosting</td></tr>
-    <tr><td><a href="https://www.facebook.com/business">Meta</a> (Facebook and Instagram)</td><td>Social posts and paid promotion</td><td></td></tr>
-  </tbody>
-</table>
-</div>
-
 ## Production services
 
 Businesses that make the festival run: site, stage, safety, sanitation, insurance, print and media.
@@ -115,6 +71,50 @@ Businesses that make the festival run: site, stage, safety, sanitation, insuranc
     <tr><td><a href="https://www.madladvisuals.com/">Mad Lad Visuals</a></td><td>Photography</td><td>2026</td></tr>
     <tr><td><a href="https://avciphoto.com/">Avci Photography</a></td><td>Event photography</td><td>—</td></tr>
     <tr><td><a href="https://loveiam.com/">LOVE I AM</a></td><td>Event photography and video</td><td>—</td></tr>
+  </tbody>
+</table>
+</div>
+
+## Tech stack
+
+The software we run festival operations on. Most have free or nonprofit tiers.
+
+<div class="fr-table-wrap" markdown="0">
+<table class="fr-stack">
+  <thead>
+    <tr><th scope="col">Tool</th><th scope="col">What we use it for</th><th scope="col">Notes</th></tr>
+  </thead>
+  <tbody>
+    <tr class="fr-group-row"><th scope="rowgroup" colspan="3">Vendors</th></tr>
+    <tr><td><a href="https://www.evcover.com/">evCover</a></td><td>Optional event insurance for vendors</td><td>Non-food vendors may buy it or self-attest</td></tr>
+    <tr><td><a href="https://www.eventeny.com/">Eventeny</a></td><td>Vendor applications, booth offers and fees, vendor messaging</td><td>Food vendors also buy event insurance (COI) through it</td></tr>
+  </tbody>
+  <tbody>
+    <tr class="fr-group-row"><th scope="rowgroup" colspan="3">Ticketing and registration</th></tr>
+    <tr><td><a href="https://www.eventbrite.com/">Eventbrite</a></td><td>Free attendee registration (RSVPs)</td><td>Exports feed our mailing list</td></tr>
+    <tr><td><a href="https://www.tickettailor.com/">Ticket Tailor</a></td><td>Paid parking passes</td><td>Low flat fees</td></tr>
+  </tbody>
+  <tbody>
+    <tr class="fr-group-row"><th scope="rowgroup" colspan="3">Payments, donations and email</th></tr>
+    <tr><td><a href="https://stripe.com/">Stripe</a></td><td>Card payments for festival money</td><td></td></tr>
+    <tr><td><a href="https://www.zeffy.com/">Zeffy</a></td><td>Donations and the mailing list for announcements</td><td>Free for nonprofits; adds unsubscribe and footer</td></tr>
+  </tbody>
+  <tbody>
+    <tr class="fr-group-row"><th scope="rowgroup" colspan="3">Volunteers and forms</th></tr>
+    <tr><td><a href="https://www.bugleapp.com/">Bugle</a></td><td>Volunteer shift sign-ups</td><td></td></tr>
+    <tr><td><a href="https://www.jotform.com/">Jotform</a></td><td>Waivers and intake forms</td><td></td></tr>
+  </tbody>
+  <tbody>
+    <tr class="fr-group-row"><th scope="rowgroup" colspan="3">Team and meetings</th></tr>
+    <tr><td><a href="https://workspace.google.com/">Google Workspace</a></td><td>Shared Drive, Docs, Sheets, Calendar</td><td>Nonprofit pricing</td></tr>
+    <tr><td><a href="https://www.whatsapp.com/">WhatsApp</a></td><td>Team groups and day-of dispatch</td><td></td></tr>
+    <tr><td><a href="https://zoom.us/">Zoom</a></td><td>Weekly planning meetings, recordings and summaries</td><td></td></tr>
+  </tbody>
+  <tbody>
+    <tr class="fr-group-row"><th scope="rowgroup" colspan="3">Marketing and web</th></tr>
+    <tr><td><a href="https://www.canva.com/">Canva</a></td><td>Fliers and social graphics</td><td>Free Canva for Nonprofits plan</td></tr>
+    <tr><td><a href="https://pages.github.com/">GitHub Pages</a></td><td>Festival websites, including this one</td><td>Free hosting</td></tr>
+    <tr><td><a href="https://www.facebook.com/business">Meta</a> (Facebook and Instagram)</td><td>Social posts and paid promotion</td><td></td></tr>
   </tbody>
 </table>
 </div>
