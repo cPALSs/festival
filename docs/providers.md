@@ -26,6 +26,7 @@ The software we run festival operations on. Most have free or nonprofit tiers.
 | [Zoom](https://zoom.us/) | Weekly planning meetings, recordings and summaries | |
 | [WhatsApp](https://www.whatsapp.com/) | Team groups and day-of dispatch | |
 | [Meta](https://www.facebook.com/business) (Facebook and Instagram) | Social posts and paid promotion | |
+| [Canva](https://www.canva.com/) | Fliers and social graphics | Free Canva for Nonprofits plan |
 | [GitHub Pages](https://pages.github.com/) | Festival websites, including this one | Free hosting |
 {: .table-scroll}
 
@@ -48,6 +49,16 @@ Site, stage, safety and sanitation providers. Years are the EGLNY seasons we wor
 | Fun & Game Rentals | Carnival rides and electric train (revenue share) | Hired, EGLNY 2026 |
 {: .table-scroll}
 
+## Insurance
+
+Event liability (and liquor, if you pour) is usually required by the park and the city. Brokers can shop several carriers for one event.
+
+| Provider | Service | Relationship |
+|----------|---------|--------------|
+| [Bass Underwriters](https://www.bassuw.com/) | Event general liability and liquor liability (broker) | Worked on our 2026 coverage; quoting for EGLNY 2027 |
+| [Inszone Insurance](https://www.inszoneinsurance.com/) | Event general liability and liquor liability (broker) | Worked on our 2026 coverage; quoting for EGLNY 2027 |
+{: .table-scroll}
+
 ## Print and promotion
 
 | Provider | Service | Relationship |
@@ -62,10 +73,9 @@ Site, stage, safety and sanitation providers. Years are the EGLNY seasons we wor
 | Provider | Service | Relationship |
 |----------|---------|--------------|
 | [Elevative Media](https://elevative.media/) | Photography (director of photography) | Volunteer media crew, EGLNY 2026 |
-| [Em Baldwin Designs](https://www.instagram.com/emmabaldwindesigns/) | Photography | Volunteer media crew, EGLNY 2026 |
+| [Em Baldwin Designs](https://emmabaldwindesigns.myportfolio.com/work) | Photography | Volunteer media crew, EGLNY 2026 |
 | [Kino Park Media](https://kinoparkmedia.com/) | Video | Volunteer media crew, EGLNY 2026 |
 | [Mad Lad Visuals](https://www.madladvisuals.com/) | Photography | Volunteer media crew, EGLNY 2026 |
-| [LE Studio](https://www.instagram.com/davidduongle/) | Video | Volunteer media crew, EGLNY 2026 |
 | [Alessandra Chaves Photography](https://alessandrachaves.photography/) | Photography | Volunteer media crew, EGLNY 2026 |
 | [Avci Photography](https://www.instagram.com/avci.photo/) | Event photography | Reached out to us, EGLNY 2027 |
 {: .table-scroll}
