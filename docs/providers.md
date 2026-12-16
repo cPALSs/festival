@@ -45,6 +45,7 @@ Site, stage, safety and sanitation providers.
 | [Republic Services](https://www.republicservices.com/) | Trash, recycling and organics carts | 2026 |
 | [Rocket Restrooms & Fencing](https://www.rocketrestrooms.com/) | ADA and standard restrooms, handwash sinks, greywater tanks, service | 2026 |
 | [Stage, Lights & Sound (A Caballero Productions)](https://stagelightsandsound.com/) | ADA stage ramp; also sound, lighting, staging, video walls, tents | 2026 |
+| [Blessed Four Services](https://www.blessed4service.com/) | Event staffing: welcome desk and guest help | — |
 | [Knight's Site Services](https://www.knightsservices.com/) | Portable restrooms, restroom trailers, pedestrian barricades, fencing | — |
 | [Neumann Enterprises](https://neumannlimo.com/) | Event and valet parking, attended lots, traffic direction | — |
 {: .table-scroll .fr-years}
@@ -59,13 +60,14 @@ Event liability (and liquor, if you pour) is usually required by the park and th
 | [Inszone Insurance](https://www.inszoneinsurance.com/) | Event general liability and liquor liability (broker) | — |
 {: .table-scroll .fr-years}
 
-## Print and promotion
+## Print, merch and promotion
 
 | Provider | Service | Used |
 |----------|---------|--------------|
 | Champion Printing | Banners | 2026 |
 | Mack Lab | Festival posters and fliers | 2026 |
 | [NDS Print & Promotions](https://nds-solutions.com/) | Volunteer apparel, signage, festival maps, branded merch, fulfillment | — |
+| [WowNow](https://mywownow.us/) | Custom keepsakes: logo keychains, magnets, NFC tags | — |
 {: .table-scroll .fr-years}
 
 ## Photography and video
@@ -77,7 +79,8 @@ Event liability (and liquor, if you pour) is usually required by the park and th
 | [Em Baldwin Designs](https://emmabaldwindesigns.myportfolio.com/work) | Photography | 2026 |
 | [Kino Park Media](https://kinoparkmedia.com/) | Video | 2026 |
 | [Mad Lad Visuals](https://www.madladvisuals.com/) | Photography | 2026 |
-| [Avci Photography](https://www.instagram.com/avci.photo/) | Event photography | — |
+| [Avci Photography](https://avciphoto.com/) | Event photography | — |
+| [LOVE I AM](https://loveiam.com/) | Event photography and video | — |
 {: .table-scroll .fr-years}
 
 ## Get listed
