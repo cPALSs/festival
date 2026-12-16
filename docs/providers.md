@@ -53,6 +53,7 @@ Site, stage, safety and sanitation providers.
     <tr><td><a href="https://canaansoundandlight.com/">Canaan Sound &amp; Light</a></td><td>Trailer stage (with engineering stamp)</td><td>2024–2026</td></tr>
     <tr><td>Chinh Kieu Production</td><td>Main stage sound, lights and trussing</td><td>2026</td></tr>
     <tr><td><a href="https://stagelightsandsound.com/">Stage, Lights &amp; Sound (A Caballero Productions)</a></td><td>ADA stage ramp; also sound, lighting, staging, video walls, tents</td><td>2026</td></tr>
+    <tr><td><a href="https://www.facebook.com/vmproaudiolights/">Via Manila Pro Audio &amp; Lighting</a></td><td>LED video wall, sound and lighting</td><td>2026</td></tr>
     <tr><td><a href="https://www.101mobility.com/sacramento/">101 Mobility</a></td><td>ADA ramp rentals</td><td>—</td></tr>
   </tbody>
   <tbody>
