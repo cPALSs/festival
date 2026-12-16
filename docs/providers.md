@@ -6,7 +6,7 @@ description: Businesses and tools that are useful in festival production — the
 
 Who to call when you produce a festival. This page lists the platforms we run on and the businesses we have worked with or heard from while producing **Elk Grove Lunar New Year Tết (EGLNY)** and the **Great Lantern Festival (GLF)** in Greater Sacramento.
 
-<p class="fr-provider-note"><strong>A listing is not an endorsement.</strong> The <em>Relationship</em> column says how we know each one: hired, a volunteer or partner, or a provider who reached out to us. Ask for your own quotes and certificates of insurance. A provider who wants to be listed, or an organizer with a correction, can write to <a href="mailto:contact@cpalss.com">contact@cpalss.com</a>.</p>
+<p class="fr-provider-note"><strong>A listing is not an endorsement.</strong> The <em>Used</em> column gives the years our festivals hired or worked with each provider; a dash means they have offered their services but we have not used them yet. Ask for your own quotes and certificates of insurance. A provider who wants to be listed, or an organizer with a correction, can write to <a href="mailto:contact@cpalss.com">contact@cpalss.com</a>.</p>
 
 ## Tech stack
 
@@ -32,52 +32,52 @@ The software we run festival operations on. Most have free or nonprofit tiers.
 
 ## Production services
 
-Site, stage, safety and sanitation providers. Years are the EGLNY seasons we worked together unless noted.
+Site, stage, safety and sanitation providers.
 
-| Provider | Service | Relationship |
+| Provider | Service | Used |
 |----------|---------|--------------|
-| Capitol Tent City | Frame tents, stage tents, tables, chairs, 10×10 canopies, delivery | Hired, EGLNY 2024–2026 |
-| Rental Guys | Generators, spider boxes, light towers | Hired, EGLNY 2026 |
-| Chinh Kieu Production | Main stage sound, lights and trussing | Hired, EGLNY 2026 |
-| Canaan Sound & Light | Trailer stage (with engineering stamp) | Hired, EGLNY 2026 |
-| A Caballero Productions | ADA ramp and stage setup | Hired, EGLNY 2026 |
-| Rocket Restrooms & Fencing | ADA and standard restrooms, handwash sinks, greywater tanks, service | Hired, EGLNY 2026 |
-| Knight's Site Services | Portable restrooms, restroom trailers, pedestrian barricades, fencing | Quoting for EGLNY 2027 |
-| [Republic Services](https://www.republicservices.com/) | Trash, recycling and organics carts | Through the City of Elk Grove, EGLNY 2026; also a sponsor |
-| Golden Protection | Private security: unarmed officers, shift supervisors, crowd managers | Hired, EGLNY 2026 and GLF |
-| Neumann | Attended parking lots, traffic direction, collections | Worked with GLF |
-| Fun & Game Rentals | Carnival rides and electric train (revenue share) | Hired, EGLNY 2026 |
+| [Capitol Tent City](http://capitoltentcity.com/) | Frame tents, stage tents, tables, chairs, 10×10 canopies, delivery | 2024–2026 |
+| [Rental Guys](https://rentalguys.com/) | Generators, spider boxes, light towers | 2026 |
+| Chinh Kieu Production | Main stage sound, lights and trussing | 2026 |
+| [Canaan Sound & Light](https://canaansoundandlight.com/) | Trailer stage (with engineering stamp) | 2026 |
+| A Caballero Productions | ADA ramp and stage setup | 2026 |
+| [Rocket Restrooms & Fencing](https://www.rocketrestrooms.com/) | ADA and standard restrooms, handwash sinks, greywater tanks, service | 2026 |
+| [Knight's Site Services](https://www.knightsservices.com/) | Portable restrooms, restroom trailers, pedestrian barricades, fencing | — |
+| [Republic Services](https://www.republicservices.com/) | Trash, recycling and organics carts | 2026 |
+| Golden Protection | Private security: unarmed officers, shift supervisors, crowd managers | 2026 |
+| [Neumann Enterprises](https://neumannlimo.com/) | Event and valet parking, attended lots, traffic direction | — |
+| [Fun & Game Rentals](https://www.funandgamerentals.com/) | Carnival rides and electric train (revenue share) | 2026 |
 {: .table-scroll}
 
 ## Insurance
 
 Event liability (and liquor, if you pour) is usually required by the park and the city. Brokers can shop several carriers for one event.
 
-| Provider | Service | Relationship |
+| Provider | Service | Used |
 |----------|---------|--------------|
-| [Bass Underwriters](https://www.bassuw.com/) | Event general liability and liquor liability (broker) | Worked on our 2026 coverage; quoting for EGLNY 2027 |
-| [Inszone Insurance](https://www.inszoneinsurance.com/) | Event general liability and liquor liability (broker) | Worked on our 2026 coverage; quoting for EGLNY 2027 |
+| [Bass Underwriters](https://www.bassuw.com/) | Event general liability and liquor liability (broker) | 2026 |
+| [Inszone Insurance](https://www.inszoneinsurance.com/) | Event general liability and liquor liability (broker) | 2026 |
 {: .table-scroll}
 
 ## Print and promotion
 
-| Provider | Service | Relationship |
+| Provider | Service | Used |
 |----------|---------|--------------|
-| Mack Lab | Festival posters and fliers | Hired, EGLNY 2026 |
-| Champion Printing | Banners | Hired, EGLNY 2026 |
-| [NDS Print & Promotions](https://nds-solutions.com/) | Volunteer apparel, signage, festival maps, branded merch, fulfillment | Reached out to us, 2026 |
+| Mack Lab | Festival posters and fliers | 2026 |
+| Champion Printing | Banners | 2026 |
+| [NDS Print & Promotions](https://nds-solutions.com/) | Volunteer apparel, signage, festival maps, branded merch, fulfillment | — |
 {: .table-scroll}
 
 ## Photography and video
 
-| Provider | Service | Relationship |
+| Provider | Service | Used |
 |----------|---------|--------------|
-| [Elevative Media](https://elevative.media/) | Photography (director of photography) | Volunteer media crew, EGLNY 2026 |
-| [Em Baldwin Designs](https://emmabaldwindesigns.myportfolio.com/work) | Photography | Volunteer media crew, EGLNY 2026 |
-| [Kino Park Media](https://kinoparkmedia.com/) | Video | Volunteer media crew, EGLNY 2026 |
-| [Mad Lad Visuals](https://www.madladvisuals.com/) | Photography | Volunteer media crew, EGLNY 2026 |
-| [Alessandra Chaves Photography](https://alessandrachaves.photography/) | Photography | Volunteer media crew, EGLNY 2026 |
-| [Avci Photography](https://www.instagram.com/avci.photo/) | Event photography | Reached out to us, EGLNY 2027 |
+| [Elevative Media](https://elevative.media/) | Photography (director of photography) | 2026 |
+| [Em Baldwin Designs](https://emmabaldwindesigns.myportfolio.com/work) | Photography | 2026 |
+| [Kino Park Media](https://kinoparkmedia.com/) | Video | 2026 |
+| [Mad Lad Visuals](https://www.madladvisuals.com/) | Photography | 2026 |
+| [Alessandra Chaves Photography](https://alessandrachaves.photography/) | Photography | 2026 |
+| [Avci Photography](https://www.instagram.com/avci.photo/) | Event photography | — |
 {: .table-scroll}
 
 ## Get listed
