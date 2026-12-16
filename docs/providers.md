@@ -40,7 +40,8 @@ Site, stage, safety and sanitation providers.
   <tbody>
     <tr class="fr-group-row"><th scope="rowgroup" colspan="3">Tents and rentals</th></tr>
     <tr><td><a href="http://capitoltentcity.com/">Capitol Tent City</a></td><td>Frame tents, stage tents, tables, chairs, 10×10 canopies, delivery</td><td>2024–2026</td></tr>
-    <tr><td><a href="https://sacramentopartyjumps.com/">Sacramento Party Jumps</a></td><td>Pop-up 10×10 canopies, bounce houses, carnival games</td><td>—</td></tr>
+    <tr><td><a href="https://gipsongolfcarts.com/">Gipson Golf Carts</a></td><td>Golf carts for staff, delivered</td><td>2026</td></tr>
+    <tr><td><a href="https://sacramentopartyjumps.com/">Sacramento Party Jumps</a></td><td>Bounce houses, pop-up 10×10 canopies, carnival games</td><td>2024</td></tr>
   </tbody>
   <tbody>
     <tr class="fr-group-row"><th scope="rowgroup" colspan="3">Power and lighting</th></tr>
@@ -48,14 +49,14 @@ Site, stage, safety and sanitation providers.
   </tbody>
   <tbody>
     <tr class="fr-group-row"><th scope="rowgroup" colspan="3">Stage, sound and lighting</th></tr>
-    <tr><td><a href="https://canaansoundandlight.com/">Canaan Sound &amp; Light</a></td><td>Trailer stage (with engineering stamp)</td><td>2026</td></tr>
+    <tr><td><a href="https://canaansoundandlight.com/">Canaan Sound &amp; Light</a></td><td>Trailer stage (with engineering stamp)</td><td>2024–2026</td></tr>
     <tr><td>Chinh Kieu Production</td><td>Main stage sound, lights and trussing</td><td>2026</td></tr>
     <tr><td><a href="https://stagelightsandsound.com/">Stage, Lights &amp; Sound (A Caballero Productions)</a></td><td>ADA stage ramp; also sound, lighting, staging, video walls, tents</td><td>2026</td></tr>
   </tbody>
   <tbody>
     <tr class="fr-group-row"><th scope="rowgroup" colspan="3">Restrooms, waste and site</th></tr>
     <tr><td><a href="https://www.republicservices.com/">Republic Services</a></td><td>Trash, recycling and organics carts</td><td>2026</td></tr>
-    <tr><td><a href="https://www.rocketrestrooms.com/">Rocket Restrooms &amp; Fencing</a></td><td>ADA and standard restrooms, handwash sinks, greywater tanks, service</td><td>2026</td></tr>
+    <tr><td><a href="https://www.rocketrestrooms.com/">Rocket Restrooms &amp; Fencing</a></td><td>ADA and standard restrooms, handwash sinks, greywater tanks, service</td><td>2024–2026</td></tr>
     <tr><td><a href="https://www.knightsservices.com/">Knight&#x27;s Site Services</a></td><td>Portable restrooms, restroom trailers, pedestrian barricades, fencing</td><td>—</td></tr>
   </tbody>
   <tbody>
@@ -99,7 +100,9 @@ Event liability (and liquor, if you pour) is usually required by the park and th
   </thead>
   <tbody>
     <tr><td><a href="https://www.championprints.com/">Champion Printing</a></td><td>Banners</td><td>2026</td></tr>
+    <tr><td><a href="https://logovisions.org/">Logo Visions</a></td><td>Thank-you plaques and awards</td><td>2026</td></tr>
     <tr><td><a href="https://www.facebook.com/MackLabMediaGroup/">Mack Lab Media Group</a></td><td>Festival posters and fliers</td><td>2026</td></tr>
+    <tr><td><a href="https://topsignsllc.com/">Top Signs</a></td><td>Banners and signs</td><td>2025</td></tr>
     <tr><td><a href="https://nds-solutions.com/">NDS Print &amp; Promotions</a></td><td>Volunteer apparel, signage, festival maps, branded merch, fulfillment</td><td>—</td></tr>
     <tr><td><a href="https://mywownow.us/">WowNow</a></td><td>Custom keepsakes: logo keychains, magnets, NFC tags</td><td>—</td></tr>
   </tbody>
