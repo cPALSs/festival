@@ -52,6 +52,7 @@ Site, stage, safety and sanitation providers.
     <tr><td><a href="https://canaansoundandlight.com/">Canaan Sound &amp; Light</a></td><td>Trailer stage (with engineering stamp)</td><td>2024–2026</td></tr>
     <tr><td>Chinh Kieu Production</td><td>Main stage sound, lights and trussing</td><td>2026</td></tr>
     <tr><td><a href="https://stagelightsandsound.com/">Stage, Lights &amp; Sound (A Caballero Productions)</a></td><td>ADA stage ramp; also sound, lighting, staging, video walls, tents</td><td>2026</td></tr>
+    <tr><td><a href="https://www.101mobility.com/sacramento/">101 Mobility</a></td><td>ADA ramp rentals</td><td>—</td></tr>
   </tbody>
   <tbody>
     <tr class="fr-group-row"><th scope="rowgroup" colspan="3">Restrooms, waste and site</th></tr>
@@ -72,6 +73,11 @@ Site, stage, safety and sanitation providers.
     <tr class="fr-group-row"><th scope="rowgroup" colspan="3">Rides and attractions</th></tr>
     <tr><td><a href="https://www.funandgamerentals.com/">Fun &amp; Game Rentals</a></td><td>Carnival rides and electric train (revenue share)</td><td>2026</td></tr>
   </tbody>
+  <tbody>
+    <tr class="fr-group-row"><th scope="rowgroup" colspan="3">Kids activities</th></tr>
+    <tr><td>Fairy Good Face Paint</td><td>Face painting team, as a vendor or for hire</td><td>—</td></tr>
+    <tr><td><a href="https://getsasna.com/">SASNA Kids Club</a></td><td>Parent-present creative-play zone with games and crafts, ages 4–10</td><td>—</td></tr>
+  </tbody>
 </table>
 </div>
 
@@ -86,6 +92,8 @@ Event liability (and liquor, if you pour) is usually required by the park and th
   </thead>
   <tbody>
     <tr><td><a href="https://www.farmers.com/">Farmers Insurance, Anna Torres agency</a></td><td>Event general liability and liquor liability (agent; placed our 2026 policy through Bass Underwriters)</td><td>2026</td></tr>
+    <tr><td><a href="https://www.theeventhelper.com/">TheEventHelper.com</a></td><td>Online one-day event liability insurance</td><td>2026</td></tr>
+    <tr><td><a href="https://www.fliprogram.com/">Food Liability Insurance Program (FLIP)</a></td><td>Liability insurance for food vendors</td><td>—</td></tr>
     <tr><td><a href="https://www.inszoneinsurance.com/">Inszone Insurance</a></td><td>Event general liability and liquor liability (broker)</td><td>—</td></tr>
   </tbody>
 </table>
