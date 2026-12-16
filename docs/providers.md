@@ -19,10 +19,10 @@ Parks and public agencies that host, permit and protect the festival.
   </thead>
   <tbody>
     <tr><td><a href="https://www.yourcsd.com/">Cosumnes Community Services District</a></td><td>Elk Grove Regional Park, the EGLNY festival site; park use and event permits</td><td>2024–2026</td></tr>
+    <tr><td><a href="https://emd.saccounty.gov/">Sacramento County Environmental Management</a></td><td>Temporary food facility permits and event coordinator fee</td><td>2024–2026</td></tr>
     <tr><td><a href="https://www.elkgrovecity.org/">City of Elk Grove</a></td><td>Police (extra duty), public works, trash and recycling, street event signs</td><td>2026</td></tr>
     <tr><td><a href="https://www.yourcsd.com/fire">Cosumnes Fire Department</a></td><td>Fire plan review and site inspection (part of Cosumnes CSD)</td><td>2026</td></tr>
-    <tr><td><a href="https://emd.saccounty.gov/">Sacramento County Environmental Management</a></td><td>Temporary food facility permits and event coordinator fee</td><td>2026</td></tr>
-    <tr><td>Elk Grove/Galt CERT</td><td>Volunteer first-aid standby (EMR level), run by Cosumnes Fire; no transport</td><td>—</td></tr>
+    <tr><td>Elk Grove/Galt CERT</td><td>Volunteer first-aid booth (EMR level), run by Cosumnes Fire; no transport</td><td>2026</td></tr>
   </tbody>
 </table>
 </div>
