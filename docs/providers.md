@@ -8,9 +8,9 @@ Who to call when you produce a festival. This page lists the platforms we run on
 
 <p class="fr-provider-note"><strong>A listing is not an endorsement.</strong> The <em>Used</em> column gives the years our festivals hired or worked with each provider; a dash means they have offered their services but we have not used them yet. Ask for your own quotes and certificates of insurance. A provider who wants to be listed, or an organizer with a correction, can write to <a href="mailto:contact@cpalss.com">contact@cpalss.com</a>.</p>
 
-## Venues
+## Venues and agencies {#venues}
 
-Parks and public agencies that host and permit the festival.
+Parks and public agencies that host, permit and protect the festival.
 
 <div class="fr-table-wrap" markdown="0">
 <table class="fr-stack fr-years">
@@ -19,6 +19,10 @@ Parks and public agencies that host and permit the festival.
   </thead>
   <tbody>
     <tr><td><a href="https://www.yourcsd.com/">Cosumnes Community Services District</a></td><td>Elk Grove Regional Park, the EGLNY festival site; park use and event permits</td><td>2024–2026</td></tr>
+    <tr><td><a href="https://www.elkgrovecity.org/">City of Elk Grove</a></td><td>Police (extra duty), public works, trash and recycling, street event signs</td><td>2026</td></tr>
+    <tr><td><a href="https://www.yourcsd.com/fire">Cosumnes Fire Department</a></td><td>Fire plan review and site inspection (part of Cosumnes CSD)</td><td>2026</td></tr>
+    <tr><td><a href="https://emd.saccounty.gov/">Sacramento County Environmental Management</a></td><td>Temporary food facility permits and event coordinator fee</td><td>2026</td></tr>
+    <tr><td>Elk Grove/Galt CERT</td><td>Volunteer first-aid standby (EMR level), run by Cosumnes Fire; no transport</td><td>—</td></tr>
   </tbody>
 </table>
 </div>
