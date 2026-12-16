@@ -54,56 +54,70 @@ The software we run festival operations on. Most have free or nonprofit tiers.
 
 ## Production services
 
-Site, stage, safety and sanitation providers.
+Businesses that make the festival run: site, stage, safety, sanitation, insurance, print and media.
 
-| Provider | Service | Used |
-|----------|---------|--------------|
-| [Canaan Sound & Light](https://canaansoundandlight.com/) | Trailer stage (with engineering stamp) | 2026 |
-| [Capitol Tent City](http://capitoltentcity.com/) | Frame tents, stage tents, tables, chairs, 10×10 canopies, delivery | 2024–2026 |
-| Chinh Kieu Production | Main stage sound, lights and trussing | 2026 |
-| [Fun & Game Rentals](https://www.funandgamerentals.com/) | Carnival rides and electric train (revenue share) | 2026 |
-| Golden Protection | Private security: unarmed officers, shift supervisors, crowd managers | 2026 |
-| [Rental Guys](https://rentalguys.com/) | Generators, spider boxes, light towers | 2026 |
-| [Republic Services](https://www.republicservices.com/) | Trash, recycling and organics carts | 2026 |
-| [Rocket Restrooms & Fencing](https://www.rocketrestrooms.com/) | ADA and standard restrooms, handwash sinks, greywater tanks, service | 2026 |
-| [Stage, Lights & Sound (A Caballero Productions)](https://stagelightsandsound.com/) | ADA stage ramp; also sound, lighting, staging, video walls, tents | 2026 |
-| [Blessed Four Services](https://www.blessed4service.com/) | Event staffing: welcome desk and guest help | — |
-| [Knight's Site Services](https://www.knightsservices.com/) | Portable restrooms, restroom trailers, pedestrian barricades, fencing | — |
-| [Neumann Enterprises](https://neumannlimo.com/) | Event and valet parking, attended lots, traffic direction | — |
-{: .table-scroll .fr-years}
-
-## Insurance
-
-Event liability (and liquor, if you pour) is usually required by the park and the city. Brokers can shop several carriers for one event.
-
-| Provider | Service | Used |
-|----------|---------|--------------|
-| [Farmers Insurance, Anna Torres agency](https://www.farmers.com/) | Event general liability and liquor liability (agent; placed our 2026 policy through Bass Underwriters) | 2026 |
-| [Inszone Insurance](https://www.inszoneinsurance.com/) | Event general liability and liquor liability (broker) | — |
-{: .table-scroll .fr-years}
-
-## Print, merch and promotion
-
-| Provider | Service | Used |
-|----------|---------|--------------|
-| Champion Printing | Banners | 2026 |
-| Mack Lab | Festival posters and fliers | 2026 |
-| [NDS Print & Promotions](https://nds-solutions.com/) | Volunteer apparel, signage, festival maps, branded merch, fulfillment | — |
-| [WowNow](https://mywownow.us/) | Custom keepsakes: logo keychains, magnets, NFC tags | — |
-{: .table-scroll .fr-years}
-
-## Photography and video
-
-| Provider | Service | Used |
-|----------|---------|--------------|
-| [Alessandra Chaves Photography](https://alessandrachaves.photography/) | Photography | 2026 |
-| [Elevative Media](https://elevative.media/) | Photography (director of photography) | 2026 |
-| [Em Baldwin Designs](https://emmabaldwindesigns.myportfolio.com/work) | Photography | 2026 |
-| [Kino Park Media](https://kinoparkmedia.com/) | Video | 2026 |
-| [Mad Lad Visuals](https://www.madladvisuals.com/) | Photography | 2026 |
-| [Avci Photography](https://avciphoto.com/) | Event photography | — |
-| [LOVE I AM](https://loveiam.com/) | Event photography and video | — |
-{: .table-scroll .fr-years}
+<div class="fr-table-wrap" markdown="0">
+<table class="fr-stack fr-years">
+  <thead>
+    <tr><th scope="col">Provider</th><th scope="col">Service</th><th scope="col">Used</th></tr>
+  </thead>
+  <tbody>
+    <tr class="fr-group-row"><th scope="rowgroup" colspan="3">Tents and rentals</th></tr>
+    <tr><td><a href="http://capitoltentcity.com/">Capitol Tent City</a></td><td>Frame tents, stage tents, tables, chairs, 10×10 canopies, delivery</td><td>2024–2026</td></tr>
+  </tbody>
+  <tbody>
+    <tr class="fr-group-row"><th scope="rowgroup" colspan="3">Power and lighting</th></tr>
+    <tr><td><a href="https://rentalguys.com/">Rental Guys</a></td><td>Generators, spider boxes, light towers</td><td>2026</td></tr>
+  </tbody>
+  <tbody>
+    <tr class="fr-group-row"><th scope="rowgroup" colspan="3">Stage, sound and lighting</th></tr>
+    <tr><td><a href="https://canaansoundandlight.com/">Canaan Sound &amp; Light</a></td><td>Trailer stage (with engineering stamp)</td><td>2026</td></tr>
+    <tr><td>Chinh Kieu Production</td><td>Main stage sound, lights and trussing</td><td>2026</td></tr>
+    <tr><td><a href="https://stagelightsandsound.com/">Stage, Lights &amp; Sound (A Caballero Productions)</a></td><td>ADA stage ramp; also sound, lighting, staging, video walls, tents</td><td>2026</td></tr>
+  </tbody>
+  <tbody>
+    <tr class="fr-group-row"><th scope="rowgroup" colspan="3">Restrooms, waste and site</th></tr>
+    <tr><td><a href="https://www.republicservices.com/">Republic Services</a></td><td>Trash, recycling and organics carts</td><td>2026</td></tr>
+    <tr><td><a href="https://www.rocketrestrooms.com/">Rocket Restrooms &amp; Fencing</a></td><td>ADA and standard restrooms, handwash sinks, greywater tanks, service</td><td>2026</td></tr>
+    <tr><td><a href="https://www.knightsservices.com/">Knight&#x27;s Site Services</a></td><td>Portable restrooms, restroom trailers, pedestrian barricades, fencing</td><td>—</td></tr>
+  </tbody>
+  <tbody>
+    <tr class="fr-group-row"><th scope="rowgroup" colspan="3">Security and parking</th></tr>
+    <tr><td>Golden Protection</td><td>Private security: unarmed officers, shift supervisors, crowd managers</td><td>2026</td></tr>
+    <tr><td><a href="https://neumannlimo.com/">Neumann Enterprises</a></td><td>Event and valet parking, attended lots, traffic direction</td><td>—</td></tr>
+  </tbody>
+  <tbody>
+    <tr class="fr-group-row"><th scope="rowgroup" colspan="3">Event staffing</th></tr>
+    <tr><td><a href="https://www.blessed4service.com/">Blessed Four Services</a></td><td>Event staffing: welcome desk and guest help</td><td>—</td></tr>
+  </tbody>
+  <tbody>
+    <tr class="fr-group-row"><th scope="rowgroup" colspan="3">Rides and attractions</th></tr>
+    <tr><td><a href="https://www.funandgamerentals.com/">Fun &amp; Game Rentals</a></td><td>Carnival rides and electric train (revenue share)</td><td>2026</td></tr>
+  </tbody>
+  <tbody>
+    <tr class="fr-group-row"><th scope="rowgroup" colspan="3">Insurance</th></tr>
+    <tr><td><a href="https://www.farmers.com/">Farmers Insurance, Anna Torres agency</a></td><td>Event general liability and liquor liability (agent; placed our 2026 policy through Bass Underwriters)</td><td>2026</td></tr>
+    <tr><td><a href="https://www.inszoneinsurance.com/">Inszone Insurance</a></td><td>Event general liability and liquor liability (broker)</td><td>—</td></tr>
+  </tbody>
+  <tbody>
+    <tr class="fr-group-row"><th scope="rowgroup" colspan="3">Print, merch and promotion</th></tr>
+    <tr><td>Champion Printing</td><td>Banners</td><td>2026</td></tr>
+    <tr><td>Mack Lab</td><td>Festival posters and fliers</td><td>2026</td></tr>
+    <tr><td><a href="https://nds-solutions.com/">NDS Print &amp; Promotions</a></td><td>Volunteer apparel, signage, festival maps, branded merch, fulfillment</td><td>—</td></tr>
+    <tr><td><a href="https://mywownow.us/">WowNow</a></td><td>Custom keepsakes: logo keychains, magnets, NFC tags</td><td>—</td></tr>
+  </tbody>
+  <tbody>
+    <tr class="fr-group-row"><th scope="rowgroup" colspan="3">Photography and video</th></tr>
+    <tr><td><a href="https://alessandrachaves.photography/">Alessandra Chaves Photography</a></td><td>Photography</td><td>2026</td></tr>
+    <tr><td><a href="https://elevative.media/">Elevative Media</a></td><td>Photography (director of photography)</td><td>2026</td></tr>
+    <tr><td><a href="https://emmabaldwindesigns.myportfolio.com/work">Em Baldwin Designs</a></td><td>Photography</td><td>2026</td></tr>
+    <tr><td><a href="https://kinoparkmedia.com/">Kino Park Media</a></td><td>Video</td><td>2026</td></tr>
+    <tr><td><a href="https://www.madladvisuals.com/">Mad Lad Visuals</a></td><td>Photography</td><td>2026</td></tr>
+    <tr><td><a href="https://avciphoto.com/">Avci Photography</a></td><td>Event photography</td><td>—</td></tr>
+    <tr><td><a href="https://loveiam.com/">LOVE I AM</a></td><td>Event photography and video</td><td>—</td></tr>
+  </tbody>
+</table>
+</div>
 
 ## Get listed
 

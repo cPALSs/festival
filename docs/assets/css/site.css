@@ -229,3 +229,26 @@
   text-align: left;
   text-transform: uppercase;
 }
+
+/* Production services: Used column stays narrow */
+.fr-prose table.fr-stack.fr-years th:first-child {
+  width: 34%;
+}
+
+.fr-prose table.fr-stack.fr-years th:nth-child(2) {
+  width: auto;
+}
+
+.fr-prose table.fr-stack.fr-years th:nth-child(3) {
+  width: 7rem;
+}
+
+@media (max-width: 600px) {
+  .fr-prose table.fr-stack.fr-years th:first-child {
+    width: 33%;
+  }
+
+  .fr-prose table.fr-stack.fr-years th:nth-child(3) {
+    width: 6.75rem;
+  }
+}
