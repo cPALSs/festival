@@ -36,7 +36,6 @@ Site, stage, safety and sanitation providers.
 
 | Provider | Service | Used |
 |----------|---------|--------------|
-| A Caballero Productions | ADA ramp and stage setup | 2026 |
 | [Canaan Sound & Light](https://canaansoundandlight.com/) | Trailer stage (with engineering stamp) | 2026 |
 | [Capitol Tent City](http://capitoltentcity.com/) | Frame tents, stage tents, tables, chairs, 10×10 canopies, delivery | 2024–2026 |
 | Chinh Kieu Production | Main stage sound, lights and trussing | 2026 |
@@ -45,6 +44,7 @@ Site, stage, safety and sanitation providers.
 | [Rental Guys](https://rentalguys.com/) | Generators, spider boxes, light towers | 2026 |
 | [Republic Services](https://www.republicservices.com/) | Trash, recycling and organics carts | 2026 |
 | [Rocket Restrooms & Fencing](https://www.rocketrestrooms.com/) | ADA and standard restrooms, handwash sinks, greywater tanks, service | 2026 |
+| [Stage, Lights & Sound (A Caballero Productions)](https://stagelightsandsound.com/) | ADA stage ramp; also sound, lighting, staging, video walls, tents | 2026 |
 | [Knight's Site Services](https://www.knightsservices.com/) | Portable restrooms, restroom trailers, pedestrian barricades, fencing | — |
 | [Neumann Enterprises](https://neumannlimo.com/) | Event and valet parking, attended lots, traffic direction | — |
 {: .table-scroll .fr-years}
