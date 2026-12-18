@@ -34,13 +34,13 @@
   var P = {}, chairs = [], perfs = [], rows = 1, perRow = 2, RXs = [];
 
   function label(txt) {
-    var c = document.createElement('canvas'); c.width = 320; c.height = 72;
+    var c = document.createElement('canvas'); c.width = 160; c.height = 72;
     var x = c.getContext('2d'); x.fillStyle = 'rgba(255,255,255,0.92)'; x.strokeStyle = '#1a1a1a'; x.lineWidth = 3;
-    x.beginPath(); x.rect(2, 2, 316, 68); x.fill(); x.stroke();
-    x.fillStyle = '#111'; x.font = 'bold 34px system-ui,sans-serif'; x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillText(txt, 160, 38);
+    x.beginPath(); x.rect(2, 2, 156, 68); x.fill(); x.stroke();
+    x.fillStyle = '#111'; x.font = 'bold 40px system-ui,sans-serif'; x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillText(txt, 80, 38);
     var t = new THREE.CanvasTexture(c);
     var s = new THREE.Sprite(new THREE.SpriteMaterial({ map: t, depthTest: false, transparent: true }));
-    s.scale.set(17, 3.8, 1); s.renderOrder = 10; return s;
+    s.scale.set(8.5, 3.8, 1); s.renderOrder = 10; return s;
   }
   function dim(a, b, txt, lift) {
     var g = new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(a[0], a[1], a[2]), new THREE.Vector3(b[0], b[1], b[2])]);
@@ -150,14 +150,14 @@
   function buildDims() {
     clear(dimG);
     var z0 = P.g, z1 = P.g + P.tl, hw = P.tw / 2, sx = P.sw / 2;
-    dim([-sx, 0.3, 1.5], [sx, 0.3, 1.5], 'Stage ' + P.sw + ' ft wide', 1.8);
-    dim([-sx - 2, 0.3, 0], [-sx - 2, 0.3, -P.sd], 'Stage ' + P.sd + ' ft deep', 1.8);
-    if (P.sh > 0) dim([sx + 1.5, 0, 0], [sx + 1.5, P.sh, 0], 'Deck ' + P.sh + ' ft', 0);
-    if (P.g > 0) dim([-hw - 3, 0.3, 0], [-hw - 3, 0.3, z0], 'Gap ' + P.g + ' ft', 1.8);
-    dim([-hw - 1, 0.3, z0], [-hw - 1, 0.3, z1], 'Tent ' + P.tl + ' ft long', 1.8);
-    dim([-hw, 0.3, z1 + 3], [hw, 0.3, z1 + 3], 'Tent ' + P.tw + ' ft wide', 1.8);
-    dim([-hw, 0, z0], [-hw, P.ev, z0], 'Eave ' + P.ev + ' ft', 0);
-    dim([0, 0, z0], [0, P.pk, z0], 'Peak ' + P.pk + ' ft', 0);
+    dim([-sx, 0.3, 1.5], [sx, 0.3, 1.5], P.sw + "'", 1.8);
+    dim([-sx - 2, 0.3, 0], [-sx - 2, 0.3, -P.sd], P.sd + "'", 1.8);
+    if (P.sh > 0) dim([sx + 1.5, 0, 0], [sx + 1.5, P.sh, 0], P.sh + "'", 0);
+    if (P.g > 0) dim([-hw - 3, 0.3, 0], [-hw - 3, 0.3, z0], P.g + "'", 1.8);
+    dim([-hw - 1, 0.3, z0], [-hw - 1, 0.3, z1], P.tl + "'", 1.8);
+    dim([-hw, 0.3, z1 + 3], [hw, 0.3, z1 + 3], P.tw + "'", 1.8);
+    dim([-hw, 0, z0], [-hw, P.ev, z0], P.ev + "'", 0);
+    dim([0, 0, z0], [0, P.pk, z0], P.pk + "'", 0);
   }
   function buildPerfs() {
     clear(perfG);
