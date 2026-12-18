@@ -380,3 +380,6 @@ a.ls-card * {
 .fr-sl-pad label.fr-sl-padd b{line-height:1.1}
 .fr-sl-pad label.fr-sl-padd input{margin-top:.4rem}
 .fr-sl-c-map .fr-sl-out{margin:0 0 .5rem;font-size:.9rem}
+
+.fr-sl #sl-wrap .fr-sl-opts{position:absolute;right:.6rem;bottom:.6rem;display:flex;gap:.6rem;z-index:2}
+.fr-sl-opts .fr-sl-field{background:rgba(255,255,255,.92);padding:.35rem .5rem;border-radius:8px;font-size:.75rem;align-items:center;gap:.2rem}
