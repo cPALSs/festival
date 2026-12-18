@@ -8,7 +8,7 @@ layout: default
 <div class="fr-sl" markdown="0">
 <div id="sl-wrap"><canvas id="sl-cv"></canvas></div>
 <div class="fr-sl-views" id="sl-views">
-  <button type="button" data-v="orbit" class="on">Orbit</button><button type="button" data-v="top">Top</button><button type="button" data-v="side">Side</button><button type="button" data-v="seat">Seat view (eye level)</button><span class="fr-sl-sep"></span><button type="button" data-v="orbit" data-az="-0.7">Rear left</button><button type="button" data-v="orbit" data-az="0.7">Rear right</button><button type="button" data-v="orbit" data-az="-2.44">Front left</button><button type="button" data-v="orbit" data-az="2.44">Front right</button>
+  <button type="button" data-v="orbit" class="on">Orbit</button><button type="button" data-v="top">Top</button><button type="button" data-v="seat">Seat view (eye level)</button>
 </div>
 <div class="fr-sl-pads">
   <div class="fr-sl-pad"><div class="fr-sl-padtitle">Stage</div>
