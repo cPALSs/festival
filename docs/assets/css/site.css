@@ -136,6 +136,13 @@ a.ls-card * {
 
 .fr-page-title {
   margin-top: var(--ls-space-md);
+  /* One title size everywhere: same as the prose h1, so pages outside .fr-prose (Toolkit) match. */
+  font-family: var(--ls-font-display);
+  font-size: calc(var(--ls-text-3xl) * var(--ls-font-display-scale));
+  font-weight: 700;
+  line-height: var(--ls-line-height-heading);
+  color: var(--ls-prose-heading, inherit);
+  text-wrap: balance;
 }
 
 .fr-prose {
