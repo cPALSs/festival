@@ -82,7 +82,7 @@
     var tp = $('gt-pk'), te = $('gt-ev'), td = $('gt-sh');
     tp.textContent = 'Peak ' + P.pk + ' ft';
     te.textContent = 'Eave ' + P.ev + ' ft';
-    td.setAttribute('x', cx + hw + 8); td.setAttribute('y', base - 3); td.textContent = 'Deck ' + P.sh + ' ft';
+    td.textContent = 'Deck ' + P.sh + ' ft';
     var dh = P.sh * k, dw = P.sw * k; $('deck-rect').setAttribute('x', cx - dw / 2); $('deck-rect').setAttribute('width', dw); $('deck-rect').setAttribute('y', base - dh); $('deck-rect').setAttribute('height', dh);
     $('gable-poly').setAttribute('points', [[cx - hw, base], [cx - hw, ev], [cx, pk], [cx + hw, ev], [cx + hw, base]].map(function (q) { return q.join(','); }).join(' '));
   }

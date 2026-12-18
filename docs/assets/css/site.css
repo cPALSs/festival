@@ -426,3 +426,5 @@ a.ls-card * {
 .fr-sl-mv{top:calc(50% + 12px)}
 
 .fr-sl-gl{position:absolute;left:0;top:0;padding:.3rem .45rem;display:flex;flex-direction:column;font-size:.72rem;font-weight:600;color:#a8332a;line-height:1.3;pointer-events:none}
+
+.fr-sl-gd{left:auto;top:auto;right:0;bottom:0}
