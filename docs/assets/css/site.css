@@ -459,3 +459,6 @@ a.ls-card * {
 .fr-prose .fr-breadcrumb ol{margin:0;padding:0}
 .fr-prose .fr-breadcrumb li,.fr-prose .fr-breadcrumb li + li{margin:0;padding:0;line-height:1.5}
 .fr-prose .fr-breadcrumb a{text-decoration:none}
+.fr-prose .fr-breadcrumb{margin-bottom:0}
+.fr-prose .fr-breadcrumb + .fr-page-title{margin-top:.15rem}
+.ls-doc-layout .ls-doc-toc{padding-top:calc(.875rem * 1.5 + .75rem)}
