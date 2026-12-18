@@ -225,8 +225,8 @@
     var g = new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(vx, vy, vz), new THREE.Vector3(fc.x, fc.base + P.h, fc.z)]);
     ray = new THREE.Line(g, new THREE.LineBasicMaterial({ color: ok ? 0x3a9d5d : 0xc8493e })); S.add(ray);
     tgt.set(0, 4, P.g + P.tl / 2 - 6);
-    $('sl-out').innerHTML = '<b>All ' + st.n + ' chairs:</b> ' + st.all + ' see every performer spot, ' + st.some + ' see some, ' + st.none + ' see none. ' +
-      '<b>Your chair:</b> sees ' + seen + ' of ' + perfs.length + ' performer spots (the line to the center performer’s head is green when clear, red when blocked).';
+    $('k-n').textContent = st.n; $('k-all').textContent = st.all; $('k-some').textContent = st.some; $('k-none').textContent = st.none;
+    $('sl-out').innerHTML = '<b>Your chair:</b> sees ' + seen + ' of ' + perfs.length + ' performer spots (the line to the center performer’s head is green when clear, red when blocked).';
     view(curView);
   }
   function view(v) {

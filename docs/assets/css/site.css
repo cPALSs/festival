@@ -365,3 +365,8 @@ a.ls-card * {
 .fr-sl-key{display:flex;flex-direction:column;gap:.2rem;margin-top:.6rem !important}
 .fr-sl-key .fr-sl-k{display:inline-flex;align-items:center;margin:0;width:auto;height:auto;white-space:nowrap}
 .fr-sl-key .fr-sl-k i{display:inline-block;width:.7rem;height:.7rem;border-radius:2px;margin-right:.45rem}
+.fr-sl-keyhead{font-size:.85rem;margin-bottom:.1rem}
+.fr-sl-key .fr-sl-k{justify-content:space-between;gap:1rem;max-width:300px}
+.fr-sl-key .fr-sl-k b{margin-left:auto;padding-left:1rem;font-weight:600}
+.fr-sl-key .fr-sl-keyhead{display:block;width:auto;height:auto;margin:0 0 .1rem;border-radius:0;font-weight:600;white-space:nowrap}
+.fr-sl-key .fr-sl-keyhead b{margin:0;padding:0}
