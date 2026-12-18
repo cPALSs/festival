@@ -164,7 +164,9 @@
     dim([-hw, 0.3, twz], [hw, 0.3, twz], P.tw + "'", 1.8, 0, out);
     /* Height lines stand just outside the tent end that the width label is on, so no number sits over seats. */
     var ez = twz;
-    dim([(dimBack ? m : -m) * hw, 0, twz], [(dimBack ? m : -m) * hw, P.ev, twz], P.ev + "'", 0, 0, out);
+    /* eave pole: always at the tent's rear end; Rear left G, Rear right H, Front left H, Front right G */
+    var exx = (dimBack ? m : -m) * hw, ezz = z1 + 1.5;
+    dim([exx, 0, ezz], [exx, P.ev, ezz], P.ev + "'", 0, 0, 4);
     dim([0, 0, ez], [0, P.pk, ez], P.pk + "'", 0);
     var top = Math.max(P.sh, 0) + 2.5;
     [['A', -sx, -0], ['B', sx, 0], ['C', sx, -P.sd], ['D', -sx, -P.sd]].forEach(function (c) { var l = label(c[0], '#c0392b'); l.scale.set(12, 5.3, 1); l.position.set(c[1], top, c[2]); dimG.add(l); });
