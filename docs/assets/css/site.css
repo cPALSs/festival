@@ -297,3 +297,8 @@ a.ls-card * {
 .fr-sl-toggle{display:inline-flex;border:1px solid var(--line,#d9d3c7);border-radius:999px;overflow:hidden;align-self:flex-start}
 .fr-sl-toggle button{font:inherit;padding:.35rem .9rem;border:0;background:transparent;color:inherit;cursor:pointer}
 .fr-sl-toggle button.on{background:var(--ink,#2b2118);color:#fff}
+
+.fr-sl-mapwrap{margin:.75rem 0}
+.fr-sl-maphead{font-size:.9rem;margin-bottom:.35rem}
+.fr-sl-map{display:block;max-width:100%;cursor:pointer;border:1px solid var(--line,#d9d3c7);border-radius:8px;background:#fff}
+.fr-sl-mapnote{font-size:.8rem;opacity:.7;margin-top:.25rem}

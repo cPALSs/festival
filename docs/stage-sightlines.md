@@ -24,9 +24,9 @@ Before you pay for a tent, a stage, and 300 chairs, check who can see the show. 
   <label>Peak height: <b id="v-pk"></b><input id="peak" type="range" min="10" max="24" step="0.5" value="15"></label>
   <label>Performers on: <select id="pon"><option value="stage">The stage deck</option><option value="ground">Ground in front of the stage</option></select></label>
   <div class="fr-sl-field">Eye height <input type="hidden" id="eye" value="3.75"><span class="fr-sl-toggle" id="eye-tg" role="group" aria-label="Eye height"><button type="button" class="on" data-v="3.75" aria-pressed="true">Sitting</button><button type="button" data-v="5.5" aria-pressed="false">Standing</button></span></div>
-  <label>Your row: <b id="v-row"></b><input id="row" type="range" min="0" max="19" step="1" value="9"></label>
-  <label>Your chair, left to right: <b id="v-chair"></b><input id="chair" type="range" min="0" max="17" step="1" value="13"></label>
 </div>
+<input type="hidden" id="row" value="9"><input type="hidden" id="chair" value="13">
+<div class="fr-sl-mapwrap"><div class="fr-sl-maphead">Pick your seat: <b id="v-row"></b>, <b id="v-chair"></b></div><canvas id="sl-map" class="fr-sl-map" aria-label="Seat map: click a chair to select it"></canvas><div class="fr-sl-mapnote">Top-down, stage at the top. Click any chair, then press Seat view.</div></div>
 <p class="fr-sl-out" id="sl-out"></p>
 <p class="fr-sl-key"><span style="background:#3a9d5d"></span>sees every performer spot <span style="background:#d9a43a"></span>sees some <span style="background:#c8493e"></span>sees none</p>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>

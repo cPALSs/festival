@@ -141,12 +141,39 @@
       if (vis === perfs.length) all++; else if (vis === 0) none++; else some++;
       mtx.makeTranslation(c.x, 0.8, sz); inst.setMatrixAt(i, mtx);
       mtx.makeTranslation(c.x, HY, sz); heads.setMatrixAt(i, mtx);
+      c.vis = vis;
       col.set(vis === perfs.length ? 0x3a9d5d : (vis === 0 ? 0xc8493e : 0xd9a43a)); inst.setColorAt(i, col);
     });
     inst.count = chairs.length; heads.count = chairs.length;
     inst.instanceMatrix.needsUpdate = true; inst.instanceColor.needsUpdate = true; heads.instanceMatrix.needsUpdate = true;
+    drawMap();
     return { all: all, some: some, none: none, n: chairs.length };
   }
+
+  /* Top-down seat map: stage at the top, same left/right as the audience looking at the stage. Click a chair to pick it. */
+  var mapCv = $('sl-map'), mapCtx = mapCv.getContext('2d'), mapG = null;
+  function drawMap() {
+    var w = Math.min(mapCv.parentNode.clientWidth || 340, 420), rowH = 13, top = 20, h = top + rows * rowH + 6, dpr = window.devicePixelRatio || 1;
+    mapCv.style.width = w + 'px'; mapCv.style.height = h + 'px'; mapCv.width = w * dpr; mapCv.height = h * dpr;
+    var k = w / P.tw, cw = Math.max(3, CHAIR_PITCH * k - 1.5), sel = [+$('row').value, +$('chair').value];
+    mapG = { k: k, w: w, rowH: rowH, top: top, cw: cw };
+    mapCtx.setTransform(dpr, 0, 0, dpr, 0, 0); mapCtx.clearRect(0, 0, w, h);
+    mapCtx.fillStyle = '#7a63c9'; mapCtx.fillRect(w / 2 - Math.min(P.sw, P.tw) * k / 2, 2, Math.min(P.sw, P.tw) * k, 12);
+    mapCtx.fillStyle = '#fff'; mapCtx.font = '600 9px sans-serif'; mapCtx.textAlign = 'center'; mapCtx.fillText('STAGE', w / 2, 11);
+    chairs.forEach(function (c, i) {
+      var x = w / 2 + c.x * k - cw / 2, y = top + c.r * rowH, picked = c.r === sel[0] && (i % perRow) === sel[1];
+      mapCtx.fillStyle = c.vis === perfs.length ? '#3a9d5d' : (c.vis === 0 ? '#c8493e' : '#d9a43a');
+      mapCtx.fillRect(x, y, cw, rowH - 3);
+      if (picked) { mapCtx.strokeStyle = '#111'; mapCtx.lineWidth = 2; mapCtx.strokeRect(x - 1, y - 1, cw + 2, rowH - 1); }
+    });
+  }
+  mapCv.addEventListener('click', function (e) {
+    if (!mapG) return;
+    var r = mapCv.getBoundingClientRect(), x = (e.clientX - r.left - mapG.w / 2) / mapG.k, row = Math.floor((e.clientY - r.top - mapG.top) / mapG.rowH);
+    row = Math.max(0, Math.min(rows - 1, row));
+    var best = 0, bd = 1e9; RXs.forEach(function (v, i) { var d = Math.abs(v - x); if (d < bd) { bd = d; best = i; } });
+    $('row').value = row; $('chair').value = best; update();
+  });
   var dimBack = false; /* camera is behind the stage */
   var dimSide = -1; /* which side (x sign) the camera is on; dimension numbers sit on that outer side */
   function buildDims() {
@@ -220,7 +247,7 @@
     [].forEach.call(tg.children, function (x) { var on = x === b; x.classList.toggle('on', on); x.setAttribute('aria-pressed', on); });
     update();
   });
-  ['gap', 'sw', 'sd', 'sh', 'tw', 'tl', 'eave', 'peak', 'pon', 'eye', 'row', 'chair'].forEach(function (i) { $(i).addEventListener('input', update); });
+  ['gap', 'sw', 'sd', 'sh', 'tw', 'tl', 'eave', 'peak', 'pon', 'eye'].forEach(function (i) { $(i).addEventListener('input', update); });
   var drag = null;
   cv.addEventListener('pointerdown', function (e) { drag = [e.clientX, e.clientY]; cv.setPointerCapture(e.pointerId); });
   cv.addEventListener('pointerup', function () { drag = null; });
