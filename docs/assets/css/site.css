@@ -362,3 +362,6 @@ a.ls-card * {
 .fr-sl-vcol .fr-sl-padd input{flex:1;min-height:0;writing-mode:vertical-lr;direction:ltr;width:20px}
 .fr-sl-plan .fr-sl-padbody{margin:.25rem 0}
 .fr-sl-plan .fr-sl-padw-stage{margin-right:calc(64px + .6rem)}
+.fr-sl-key{display:flex;flex-direction:column;gap:.2rem;margin-top:.6rem !important}
+.fr-sl-key .fr-sl-k{display:inline-flex;align-items:center;margin:0;width:auto;height:auto;white-space:nowrap}
+.fr-sl-key .fr-sl-k i{display:inline-block;width:.7rem;height:.7rem;border-radius:2px;margin-right:.45rem}

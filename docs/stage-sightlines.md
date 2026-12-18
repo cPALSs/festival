@@ -38,6 +38,7 @@ crumb_parent_url: /toolkit
 <div class="fr-sl-c fr-sl-c-map">
 <input type="hidden" id="row" value="9"><input type="hidden" id="chair" value="13">
 <div class="fr-sl-mapwrap"><div class="fr-sl-maphead">Pick your seat: <b id="v-row"></b>, <b id="v-chair"></b></div><canvas id="sl-map" class="fr-sl-map" aria-label="Seat map: click a chair to select it"></canvas><div class="fr-sl-mapnote">Top-down, stage at the top. Click any chair, then press Seat view.</div></div>
+<p class="fr-sl-key"><span class="fr-sl-k"><i style="background:#3a9d5d"></i>Sees every performer spot</span><span class="fr-sl-k"><i style="background:#d9a43a"></i>Sees some</span><span class="fr-sl-k"><i style="background:#c8493e"></i>Sees none</span></p>
 </div>
 <div class="fr-sl-c fr-sl-c-gable">
   <div class="fr-sl-pad"><div class="fr-sl-padtitle">Tent gable end</div>
@@ -49,7 +50,6 @@ crumb_parent_url: /toolkit
 </div>
 </div>
 <p class="fr-sl-out" id="sl-out"></p>
-<p class="fr-sl-key"><span style="background:#3a9d5d"></span>sees every performer spot <span style="background:#d9a43a"></span>sees some <span style="background:#c8493e"></span>sees none</p>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <script src="{{ '/assets/js/stage-sightlines.js' | relative_url }}" defer></script>
 </div>
