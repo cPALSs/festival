@@ -100,6 +100,8 @@
     drawGable(); sizeRect($('rect-tent'), P.tw, P.tl, P.sd + P.g);
     sizeRect($('rect-stage'), P.sw, P.sd, 0);
     $('v-gap').textContent = P.g + ' ft'; $('v-sw').textContent = P.sw + ' ft'; $('v-sd').textContent = P.sd + ' ft';
+    $('rl-stage').textContent = P.sw + ' × ' + P.sd + ' ft'; $('rl-tent').textContent = P.tw + ' × ' + P.tl + ' ft';
+    var gl = $('rl-gap'); gl.style.top = (P.sd * 2.2) + 'px'; gl.style.height = (P.g * 2.2) + 'px'; gl.textContent = P.g >= 6 ? 'Gap ' + P.g + ' ft' : '';
     $('v-sh').textContent = P.sh + ' ft'; $('v-tw').textContent = P.tw + ' ft'; $('v-tl').textContent = P.tl + ' ft';
     $('v-ev').textContent = P.ev + ' ft'; $('v-pk').textContent = P.pk + ' ft';
     $('v-row').textContent = 'Row ' + (P.r + 1); $('v-chair').textContent = 'Chair ' + (P.ci + 1);
@@ -263,6 +265,35 @@
     });
   }
   wireToggle('eye-tg', 'eye'); wireToggle('pon-tg', 'pon');
+
+  /* Drag the round corner handles on the overhead diagram to resize the stage and tent (replaces the sliders; the hidden range inputs still hold the values). */
+  (function () {
+    var box = $('planbox'), K = 2.2;
+    function set(id, v) { var el = $(id); el.value = v; }
+    document.querySelectorAll('.fr-sl-h').forEach(function (h) {
+      h.addEventListener('pointerdown', function (e) {
+        e.preventDefault(); h.setPointerCapture(e.pointerId);
+        var kind = h.getAttribute('data-h');
+        function move(ev) {
+          var r = box.getBoundingClientRect(), x = (ev.clientX - (r.left + r.width / 2)) / K, y = (ev.clientY - r.top) / K;
+          var wv = Math.max(0, x) * 2, sd = +$('sd').value, g = +$('gap').value, maxFt = (r.height - 2) / K;
+          if (kind === 'stage-br') {
+            set('sw', Math.round(wv / 2) * 2); sd = Math.round(y / 2) * 2; set('sd', sd);
+            var sdv = +$('sd').value; var room = maxFt - sdv - (+$('gap').value) - (+$('tl').value);
+            if (room < 0) set('gap', Math.max(0, +$('gap').value + room));
+          } else if (kind === 'tent-tr') {
+            set('tw', Math.round(wv / 2) * 2); set('gap', Math.round(y - sd));
+            var room2 = maxFt - sd - (+$('gap').value) - (+$('tl').value); if (room2 < 0) set('tl', +$('tl').value + room2);
+          } else {
+            set('tw', Math.round(wv / 2) * 2); set('tl', Math.min(Math.round((y - sd - g) / 2) * 2, Math.floor((maxFt - sd - g) / 2) * 2));
+          }
+          update();
+        }
+        function up() { h.removeEventListener('pointermove', move); h.removeEventListener('pointerup', up); h.removeEventListener('pointercancel', up); }
+        h.addEventListener('pointermove', move); h.addEventListener('pointerup', up); h.addEventListener('pointercancel', up);
+      });
+    });
+  })();
   ['gap', 'sw', 'sd', 'sh', 'tw', 'tl', 'eave', 'peak'].forEach(function (i) { $(i).addEventListener('input', update); });
   var drag = null;
   cv.addEventListener('pointerdown', function (e) { drag = [e.clientX, e.clientY]; cv.setPointerCapture(e.pointerId); });

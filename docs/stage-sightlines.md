@@ -22,14 +22,17 @@ crumb_parent_url: /toolkit
 <div class="fr-sl-pads">
 <div class="fr-sl-c fr-sl-c-plan">
   <div class="fr-sl-pad fr-sl-plan">
-    <label class="fr-sl-padw fr-sl-padw-stage">Stage width <b id="v-sw"></b><input id="sw" type="range" min="16" max="60" step="2" value="32"></label>
-    <div class="fr-sl-padbody">
-      <div class="fr-sl-padbox fr-sl-planbox"><div class="fr-sl-rect fr-sl-rect-stage" id="rect-stage"></div><div class="fr-sl-rect fr-sl-rect-tent" id="rect-tent"></div></div>
-      <div class="fr-sl-vcol">
-        <label class="fr-sl-padd">Depth <b id="v-sd"></b><input id="sd" type="range" min="12" max="40" step="2" value="24"></label>
-        <label class="fr-sl-padd">Gap <b id="v-gap"></b><input id="gap" type="range" min="0" max="40" step="1" value="20"></label>
-        <label class="fr-sl-padd">Length <b id="v-tl"></b><input id="tl" type="range" min="20" max="100" step="2" value="60"></label>
-      </div>
+    <div class="fr-sl-padbox fr-sl-planbox" id="planbox" aria-label="Stage and tent from above. Drag the round handles on the corners to resize.">
+      <div class="fr-sl-rect fr-sl-rect-stage" id="rect-stage"><b class="fr-sl-rl" id="rl-stage"></b><i class="fr-sl-h" data-h="stage-br" title="Drag to resize the stage"></i></div>
+      <div class="fr-sl-gaplab" id="rl-gap"></div>
+      <div class="fr-sl-rect fr-sl-rect-tent" id="rect-tent"><b class="fr-sl-rl" id="rl-tent"></b><i class="fr-sl-h fr-sl-h-tr" data-h="tent-tr" title="Drag to set the gap and tent width"></i><i class="fr-sl-h fr-sl-h-br" data-h="tent-br" title="Drag to set the tent length and width"></i></div>
+    </div>
+    <div hidden>
+      <input id="sw" type="range" min="16" max="60" step="2" value="32"><b id="v-sw"></b>
+      <input id="sd" type="range" min="12" max="40" step="2" value="24"><b id="v-sd"></b>
+      <input id="gap" type="range" min="0" max="40" step="1" value="20"><b id="v-gap"></b>
+      <input id="tl" type="range" min="20" max="100" step="2" value="60"><b id="v-tl"></b>
+      <input id="tw" type="range" min="20" max="60" step="2" value="40"><b id="v-tw"></b>
     </div>
   </div>
 </div>
@@ -47,7 +50,6 @@ crumb_parent_url: /toolkit
       </div>
       <div class="fr-sl-gcol">
         <div class="fr-sl-padbox"><svg id="gable-svg" viewBox="0 0 220 130" preserveAspectRatio="xMidYMax meet" aria-label="Tent gable end to scale"><line x1="0" y1="124" x2="220" y2="124" stroke="#b9b2a4"/><polygon id="gable-poly" fill="rgba(192,57,43,.15)" stroke="#c0392b" stroke-width="2" points=""/><rect id="deck-rect" x="55" y="124" width="110" height="0" fill="#7a63c7" fill-opacity=".9" stroke="#5b46a8" stroke-width="1.5"/></svg></div>
-        <label class="fr-sl-padw">Tent width <b id="v-tw"></b><input id="tw" type="range" min="20" max="60" step="2" value="40"></label>
       </div>
       <label class="fr-sl-padd">Deck <b id="v-sh"></b><input id="sh" type="range" min="0" max="4" step="0.5" value="4"></label>
     </div></div>
