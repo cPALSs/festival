@@ -39,16 +39,3 @@ crumb_parent_url: /toolkit
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <script src="{{ '/assets/js/stage-sightlines.js' | relative_url }}" defer></script>
 </div>
-
-## How the model works
-
-- **Seats.** Rows are 3 feet apart, starting 2 feet inside the tent's front edge. Chairs are 1.75 feet apart in a straight grid, with a 5 foot aisle down the middle. The room is a full house.
-- **Performers.** Fifteen spots in a 5 by 3 grid across the stage, or in the gap in front of it when you pick ground level.
-- **What counts as seeing.** A chair sees a performer when a straight line from the person's eyes to the top of the performer's head clears the tent's front opening and misses the heads of everyone seated in earlier rows. Seated heads are 0.8 feet wide and reach about 4.4 feet.
-- **Tent.** A simple frame tent. The gable end faces the stage, so the opening rises from the eave height at the sides to the peak in the middle.
-
-## What it does not do
-
-This is a planning aid, not an engineering or fire-code check. It counts a performer as seen only when you can see their head, which is strict, so read it as a worst case. Real audiences stagger their seats and lean. It ignores sound, lighting, video screens, shade, and sun angle. Take the eave and peak heights from your tent supplier's quote, not from a guess, and ask your fire authority before you change a permitted tent layout.
-
-**What it usually shows.** Flat-floor seating stays good for the first few rows. Past that, heads in front matter more than the tent does. If the back half matters, plan standing room, a raised stage, riser seating, or screens.
