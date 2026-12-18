@@ -416,3 +416,6 @@ a.ls-card * {
 .fr-sl-gstack .fr-sl-padbox{flex:none;height:130px;width:100%;box-sizing:border-box}
 .fr-sl-gstack .fr-sl-padbox svg{width:100%;height:100%;display:block}
 .fr-sl-gstack .fr-sl-padw{margin:0}
+
+.fr-sl-node{fill:#fff;stroke:#c0392b;stroke-width:2;cursor:ns-resize}
+.fr-sl-node:hover{fill:#f7d9d5}

@@ -78,6 +78,7 @@
   /* Gable end to scale (3.6 px per foot): width, eave and peak. */
   function drawGable() {
     var k = 3.6, base = 124, cx = 110, hw = P.tw / 2 * k, ev = base - P.ev * k, pk = base - P.pk * k;
+    [['node-el', cx - hw, ev], ['node-er', cx + hw, ev], ['node-pk', cx, pk]].forEach(function (n) { $(n[0]).setAttribute('cx', n[1]); $(n[0]).setAttribute('cy', n[2]); });
     var dh = P.sh * k, dw = P.sw * k; $('deck-rect').setAttribute('x', cx - dw / 2); $('deck-rect').setAttribute('width', dw); $('deck-rect').setAttribute('y', base - dh); $('deck-rect').setAttribute('height', dh);
     $('gable-poly').setAttribute('points', [[cx - hw, base], [cx - hw, ev], [cx, pk], [cx + hw, ev], [cx + hw, base]].map(function (q) { return q.join(','); }).join(' '));
   }
@@ -290,6 +291,24 @@
         }
         function up() { h.removeEventListener('pointermove', move); h.removeEventListener('pointerup', up); h.removeEventListener('pointercancel', up); }
         h.addEventListener('pointermove', move); h.addEventListener('pointerup', up); h.addEventListener('pointercancel', up);
+      });
+    });
+  })();
+
+  /* Drag the round nodes on the gable drawing to set eave and peak height. */
+  (function () {
+    var svg = $('gable-svg'); svg.style.touchAction = 'none';
+    svg.querySelectorAll('.fr-sl-node').forEach(function (n) {
+      n.addEventListener('pointerdown', function (e) {
+        e.preventDefault(); n.setPointerCapture(e.pointerId);
+        var which = n.getAttribute('data-n');
+        function move(ev) {
+          var pt = svg.createSVGPoint(); pt.x = ev.clientX; pt.y = ev.clientY;
+          var q = pt.matrixTransform(svg.getScreenCTM().inverse()), ft = (124 - q.y) / 3.6;
+          $(which === 'eave' ? 'eave' : 'peak').value = Math.round(ft * 2) / 2; update();
+        }
+        function up() { n.removeEventListener('pointermove', move); n.removeEventListener('pointerup', up); n.removeEventListener('pointercancel', up); }
+        n.addEventListener('pointermove', move); n.addEventListener('pointerup', up); n.addEventListener('pointercancel', up);
       });
     });
   })();
