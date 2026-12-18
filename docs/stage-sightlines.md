@@ -32,7 +32,8 @@ crumb_parent_url: /toolkit
 <div class="fr-sl-c fr-sl-c-deck">
   <div class="fr-sl-pad"><div class="fr-sl-padtitle">&nbsp;</div>
     <label class="fr-sl-padw"><span>Stage deck height</span> <b id="v-sh"></b><input id="sh" type="range" min="0" max="4" step="0.5" value="4"></label>
-    <div class="fr-sl-field">Performers on <input type="hidden" id="pon" value="stage"><span class="fr-sl-toggle" id="pon-tg" role="group" aria-label="Performers on"><button type="button" class="on" data-v="stage" aria-pressed="true">Stage</button><button type="button" data-v="ground" aria-pressed="false">Ground</button></span></div></div>
+    <div class="fr-sl-field">Performers on <input type="hidden" id="pon" value="stage"><span class="fr-sl-toggle" id="pon-tg" role="group" aria-label="Performers on"><button type="button" class="on" data-v="stage" aria-pressed="true">Stage</button><button type="button" data-v="ground" aria-pressed="false">Ground</button></span></div>
+  <div class="fr-sl-field">Eye height <input type="hidden" id="eye" value="3.75"><span class="fr-sl-toggle" id="eye-tg" role="group" aria-label="Eye height"><button type="button" class="on" data-v="3.75" aria-pressed="true">Sitting</button><button type="button" data-v="5.5" aria-pressed="false">Standing</button></span></div></div>
 </div>
 <div class="fr-sl-c fr-sl-c-map">
 <input type="hidden" id="row" value="9"><input type="hidden" id="chair" value="13">
@@ -45,7 +46,6 @@ crumb_parent_url: /toolkit
       <div class="fr-sl-padbox"><svg id="gable-svg" viewBox="0 0 220 130" preserveAspectRatio="xMidYMax meet" aria-label="Tent gable end to scale"><line x1="0" y1="124" x2="220" y2="124" stroke="#b9b2a4"/><polygon id="gable-poly" fill="rgba(192,57,43,.15)" stroke="#c0392b" stroke-width="2" points=""/></svg></div>
       <label class="fr-sl-padd">Peak <b id="v-pk"></b><input id="peak" type="range" min="10" max="24" step="0.5" value="13"></label>
     </div></div>
-  <div class="fr-sl-field">Eye height <input type="hidden" id="eye" value="3.75"><span class="fr-sl-toggle" id="eye-tg" role="group" aria-label="Eye height"><button type="button" class="on" data-v="3.75" aria-pressed="true">Sitting</button><button type="button" data-v="5.5" aria-pressed="false">Standing</button></span></div>
 </div>
 </div>
 <p class="fr-sl-out" id="sl-out"></p>
