@@ -161,7 +161,8 @@
     dim([m * (wide + 6), 0.3, z0], [m * (wide + 6), 0.3, z1], P.tl + "'", 1.8);
     var twz = dimBack ? z0 - 2.5 : z1 + 2.5; /* rear views: beyond G and H; front views: between E and F */
     dim([-hw, 0.3, twz], [hw, 0.3, twz], P.tw + "'", 1.8);
-    dim([m * hw, 0, z0], [m * hw, P.ev, z0], P.ev + "'", 0);
+    if (dimBack) dim([m * hw, 0, z0], [m * hw, P.ev, z0], P.ev + "'", 0); /* front views: on the E/F pole on the camera side */
+    else dim([-m * hw, 0, z1], [-m * hw, P.ev, z1], P.ev + "'", 0); /* rear views: on the far rear pole (G from Rear left) */
     dim([0, 0, z1], [0, P.pk, z1], P.pk + "'", 0);
     var top = Math.max(P.sh, 0) + 2.5;
     [['A', -sx, -0], ['B', sx, 0], ['C', sx, -P.sd], ['D', -sx, -P.sd]].forEach(function (c) { var l = label(c[0], '#c0392b'); l.scale.set(12, 5.3, 1); l.position.set(c[1], top, c[2]); dimG.add(l); });
