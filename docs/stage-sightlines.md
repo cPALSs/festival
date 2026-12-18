@@ -1,0 +1,49 @@
+---
+title: Stage and tent sightlines
+layout: default
+description: A 3D planning tool for how far back an audience can see a stage, with the tent, the gap, the seating rows, and the heads of the people in front all in the picture.
+---
+
+Before you pay for a tent, a stage, and 300 chairs, check who can see the show. **Stage and tent sightlines** is a small 3D model: set the stage, the tent, the gap between them, and the heights, and it colors every chair by whether the person in it can see each performer. Seated heads in the rows ahead block the view, the way they do on the day.
+
+**How to use it.** Drag to rotate the view. Pick a row and a chair, then press **Seat view** to stand in that chair at eye level and look at the stage. Switch *Performers on* to **ground in front of the stage** to test lion dance and anything else that happens at floor level.
+
+<div class="fr-sl" markdown="0">
+<div id="sl-wrap"><canvas id="sl-cv"></canvas></div>
+<div class="fr-sl-views" id="sl-views">
+  <button type="button" data-v="orbit" class="on">Orbit</button><button type="button" data-v="top">Top</button><button type="button" data-v="side">Side</button><button type="button" data-v="seat">Seat view (eye level)</button>
+</div>
+<div class="fr-sl-grid">
+  <label>Gap, stage to tent: <b id="v-gap"></b><input id="gap" type="range" min="0" max="40" step="1" value="20"></label>
+  <label>Stage width: <b id="v-sw"></b><input id="sw" type="range" min="16" max="60" step="2" value="32"></label>
+  <label>Stage depth: <b id="v-sd"></b><input id="sd" type="range" min="12" max="40" step="2" value="24"></label>
+  <label>Stage deck height: <b id="v-sh"></b><input id="sh" type="range" min="0" max="8" step="0.5" value="4"></label>
+  <label>Tent width: <b id="v-tw"></b><input id="tw" type="range" min="20" max="60" step="2" value="40"></label>
+  <label>Tent length: <b id="v-tl"></b><input id="tl" type="range" min="20" max="100" step="2" value="60"></label>
+  <label>Eave height: <b id="v-ev"></b><input id="eave" type="range" min="6" max="14" step="0.5" value="8"></label>
+  <label>Peak height: <b id="v-pk"></b><input id="peak" type="range" min="10" max="24" step="0.5" value="15"></label>
+  <label>Tent end facing the stage: <select id="ori"><option value="gable">Gable end (peak in the middle)</option><option value="side">Long side (eave edge)</option></select></label>
+  <label>Performers on: <select id="pon"><option value="stage">The stage deck</option><option value="ground">Ground in front of the stage</option></select></label>
+  <label>Performer height: <b id="v-ph"></b><input id="ph" type="range" min="4" max="14" step="0.5" value="6"></label>
+  <label>Eye height: <select id="eye"><option value="3.75">Seated (3.75 ft)</option><option value="5.5">Standing (5.5 ft)</option></select></label>
+  <label>Your row: <b id="v-row"></b><input id="row" type="range" min="0" max="19" step="1" value="9"></label>
+  <label>Your chair, left to right: <b id="v-chair"></b><input id="chair" type="range" min="0" max="17" step="1" value="13"></label>
+</div>
+<p class="fr-sl-out" id="sl-out"></p>
+<p class="fr-sl-key"><span style="background:#3a9d5d"></span>sees every performer spot <span style="background:#d9a43a"></span>sees some <span style="background:#c8493e"></span>sees none</p>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="{{ '/assets/js/stage-sightlines.js' | relative_url }}" defer></script>
+</div>
+
+## How the model works
+
+- **Seats.** Rows are 3 feet apart, starting 2 feet inside the tent's front edge. Chairs are 1.75 feet apart in a straight grid, with a 5 foot aisle down the middle. The room is a full house.
+- **Performers.** Fifteen spots in a 5 by 3 grid across the stage, or in the gap in front of it when you pick ground level.
+- **What counts as seeing.** A chair sees a performer when a straight line from the person's eyes to the top of the performer's head clears the tent's front opening and misses the heads of everyone seated in earlier rows. Seated heads are 0.8 feet wide and reach about 4.4 feet.
+- **Tent.** A simple frame tent. With the gable end toward the stage the opening rises from the eave height at the sides to the peak in the middle. With the long side toward the stage the opening is only as tall as the eave.
+
+## What it does not do
+
+This is a planning aid, not an engineering or fire-code check. It counts a performer as seen only when you can see their head, which is strict, so read it as a worst case. Real audiences stagger their seats and lean. It ignores sound, lighting, video screens, shade, and sun angle. Take the eave and peak heights from your tent supplier's quote, not from a guess, and ask your fire authority before you change a permitted tent layout.
+
+**What it usually shows.** Flat-floor seating stays good for the first few rows. Past that, heads in front matter more than the tent does. If the back half matters, plan standing room, a raised stage, riser seating, or screens.

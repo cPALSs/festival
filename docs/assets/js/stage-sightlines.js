@@ -1,0 +1,216 @@
+/* Stage and tent sightlines: 3D planning model (three.js r128, loaded by the page). Units: feet.
+   Axes: x = left/right, y = up, z = away from the stage front toward the audience (stage sits at negative z). */
+(function () {
+  if (!window.THREE) { var o = document.getElementById('sl-out'); if (o) o.textContent = 'The 3D library did not load. Check your connection and reload.'; return; }
+  var $ = function (i) { return document.getElementById(i); };
+  var cv = $('sl-cv'), wrap = $('sl-wrap');
+  var R = new THREE.WebGLRenderer({ canvas: cv, antialias: true, alpha: true });
+  R.setPixelRatio(Math.min(2, window.devicePixelRatio || 1));
+  var S = new THREE.Scene();
+  var cam = new THREE.PerspectiveCamera(50, 1, 0.5, 800);
+  S.add(new THREE.AmbientLight(0xffffff, 0.9));
+  var dl = new THREE.DirectionalLight(0xffffff, 0.4); dl.position.set(40, 80, 60); S.add(dl);
+
+  var ROW_PITCH = 3, FIRST_ROW = 2, CHAIR_PITCH = 1.75, AISLE = 5, HR = 0.4, HY = 4.0, MAX_CHAIRS = 1400;
+  var ground = new THREE.Mesh(new THREE.PlaneGeometry(400, 400), new THREE.MeshBasicMaterial({ color: 0x8a8f98, transparent: true, opacity: 0.12, side: THREE.DoubleSide }));
+  ground.rotation.x = -Math.PI / 2; S.add(ground);
+  var grid = new THREE.GridHelper(320, 64, 0x888888, 0xaaaaaa); grid.material.transparent = true; grid.material.opacity = 0.25; S.add(grid);
+
+  var stageM = new THREE.Mesh(new THREE.BoxGeometry(1, 1, 1), new THREE.MeshLambertMaterial({ color: 0x6b5ca5 })); S.add(stageM);
+  var tentG = new THREE.Group(); S.add(tentG);
+  var dimG = new THREE.Group(); S.add(dimG);
+  var perfG = new THREE.Group(); S.add(perfG);
+  var perfMat = new THREE.MeshLambertMaterial({ color: 0xe9c46a });
+  var perfGeo = new THREE.CylinderGeometry(0.7, 0.7, 1, 10);
+
+  var inst = new THREE.InstancedMesh(new THREE.BoxGeometry(1.2, 1.6, 1.2), new THREE.MeshLambertMaterial({ color: 0xffffff }), MAX_CHAIRS);
+  inst.instanceColor = new THREE.InstancedBufferAttribute(new Float32Array(MAX_CHAIRS * 3), 3); S.add(inst);
+  var heads = new THREE.InstancedMesh(new THREE.SphereGeometry(HR, 12, 10), new THREE.MeshLambertMaterial({ color: 0x444444 }), MAX_CHAIRS); S.add(heads);
+  var mtx = new THREE.Matrix4(), col = new THREE.Color();
+  var eyeM = new THREE.Mesh(new THREE.SphereGeometry(0.7, 16, 12), new THREE.MeshBasicMaterial({ color: 0x2b6cb0 })); S.add(eyeM);
+  var ray = null;
+  var dimMat = new THREE.LineBasicMaterial({ color: 0x1a1a1a });
+
+  var P = {}, chairs = [], perfs = [], rows = 1, perRow = 2, RXs = [];
+
+  function label(txt) {
+    var c = document.createElement('canvas'); c.width = 320; c.height = 72;
+    var x = c.getContext('2d'); x.fillStyle = 'rgba(255,255,255,0.92)'; x.strokeStyle = '#1a1a1a'; x.lineWidth = 3;
+    x.beginPath(); x.rect(2, 2, 316, 68); x.fill(); x.stroke();
+    x.fillStyle = '#111'; x.font = 'bold 34px system-ui,sans-serif'; x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillText(txt, 160, 38);
+    var t = new THREE.CanvasTexture(c);
+    var s = new THREE.Sprite(new THREE.SpriteMaterial({ map: t, depthTest: false, transparent: true }));
+    s.scale.set(17, 3.8, 1); s.renderOrder = 10; return s;
+  }
+  function dim(a, b, txt, lift) {
+    var g = new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(a[0], a[1], a[2]), new THREE.Vector3(b[0], b[1], b[2])]);
+    var l = new THREE.Line(g, dimMat); l.renderOrder = 9; dimG.add(l);
+    [a, b].forEach(function (p) {
+      var tk = new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(p[0] - 0.5, p[1] - 0.5, p[2]), new THREE.Vector3(p[0] + 0.5, p[1] + 0.5, p[2])]);
+      dimG.add(new THREE.Line(tk, dimMat));
+    });
+    var s = label(txt); s.position.set((a[0] + b[0]) / 2, (a[1] + b[1]) / 2 + (lift || 0), (a[2] + b[2]) / 2); dimG.add(s);
+  }
+  function clear(g) { while (g.children.length) g.remove(g.children[0]); }
+
+  function layout() {
+    rows = Math.max(1, Math.floor((P.tl - FIRST_ROW - 2) / ROW_PITCH) + 1);
+    var half = P.tw / 2, xs = [], x;
+    for (x = AISLE / 2; x <= half - 1.5 + 1e-6; x += CHAIR_PITCH) { xs.push(x); }
+    RXs = [];
+    xs.forEach(function (v) { RXs.push(v); RXs.push(-v); });
+    RXs.sort(function (a, b) { return a - b; });
+    perRow = RXs.length;
+    chairs = [];
+    for (var r = 0; r < rows; r++) RXs.forEach(function (cx) { chairs.push({ x: cx, r: r }); });
+    if (chairs.length > MAX_CHAIRS) { chairs.length = MAX_CHAIRS; }
+    perfs = [];
+    var cols = 5, deep = 3, i, j;
+    for (i = 0; i < cols; i++) for (j = 0; j < deep; j++) {
+      var px = -P.sw / 2 + 2 + i * (P.sw - 4) / (cols - 1), pz, base;
+      if (P.pon === 'ground') { base = 0; pz = Math.max(2, P.g * (0.2 + 0.3 * j)); }
+      else { base = P.sh; pz = -2 - j * ((P.sd - 4) / (deep - 1)); }
+      perfs.push({ x: px, z: pz, base: base });
+    }
+  }
+  function read() {
+    P = {
+      g: +$('gap').value, sw: +$('sw').value, sd: +$('sd').value, sh: +$('sh').value,
+      tw: +$('tw').value, tl: +$('tl').value, ev: +$('eave').value, ori: $('ori').value, pon: $('pon').value,
+      h: +$('ph').value, e: +$('eye').value
+    };
+    P.pk = Math.max(+$('peak').value, P.ev + 1);
+    layout();
+    var rs = $('row'), cs = $('chair');
+    rs.max = rows - 1; cs.max = perRow - 1;
+    if (+rs.value > rows - 1) rs.value = rows - 1;
+    if (+cs.value > perRow - 1) cs.value = perRow - 1;
+    P.r = +rs.value; P.ci = +cs.value;
+    P.x = RXs[P.ci]; P.d = FIRST_ROW + P.r * ROW_PITCH;
+    $('v-gap').textContent = P.g + ' ft'; $('v-sw').textContent = P.sw + ' ft'; $('v-sd').textContent = P.sd + ' ft';
+    $('v-sh').textContent = P.sh + ' ft'; $('v-tw').textContent = P.tw + ' ft'; $('v-tl').textContent = P.tl + ' ft';
+    $('v-ev').textContent = P.ev + ' ft'; $('v-pk').textContent = P.pk + ' ft'; $('v-ph').textContent = P.h + ' ft';
+    $('v-row').textContent = 'row ' + (P.r + 1) + ' of ' + rows; $('v-chair').textContent = 'chair ' + (P.ci + 1) + ' of ' + perRow;
+  }
+  function openH(x) {
+    var a = Math.abs(x); if (a > P.tw / 2) return -1;
+    if (P.ori === 'side') return P.ev;
+    return P.ev + (P.pk - P.ev) * (1 - a / (P.tw / 2));
+  }
+  function tentOK(vx, vy, vz, p) {
+    var hy = p.base + P.h;
+    if (vz <= P.g) return true;
+    var t = (vz - P.g) / (vz - p.z), ix = vx + t * (p.x - vx), iy = vy + t * (hy - vy);
+    return iy <= openH(ix);
+  }
+  function headHit(vx, vy, vz, p, rowLimit) {
+    var hy = p.base + P.h, dx = p.x - vx, dy = hy - vy, dz = p.z - vz, L2 = dx * dx + dy * dy + dz * dz;
+    for (var i = 0; i < chairs.length; i++) {
+      var c = chairs[i]; if (c.r >= rowLimit) continue;
+      var hz = P.g + FIRST_ROW + c.r * ROW_PITCH; if (hz > vz || hz < p.z) continue;
+      var px = c.x - vx, py = HY - vy, pz = hz - vz, t = (px * dx + py * dy + pz * dz) / L2; if (t < 0 || t > 1) continue;
+      var qx = px - t * dx, qy = py - t * dy, qz = pz - t * dz;
+      if (qx * qx + qy * qy + qz * qz < HR * HR) return true;
+    }
+    return false;
+  }
+  function sees(vx, vy, vz, p, rowLimit) { return tentOK(vx, vy, vz, p) && !(rowLimit > 0 && headHit(vx, vy, vz, p, rowLimit)); }
+
+  function build() {
+    clear(tentG);
+    var z0 = P.g, z1 = P.g + P.tl, hw = P.tw / 2;
+    var edge = new THREE.LineBasicMaterial({ color: 0xd1493f });
+    function line(pts) { var g = new THREE.BufferGeometry().setFromPoints(pts.map(function (a) { return new THREE.Vector3(a[0], a[1], a[2]); })); tentG.add(new THREE.Line(g, edge)); }
+    var rm = new THREE.MeshBasicMaterial({ color: 0xd1493f, transparent: true, opacity: 0.1, side: THREE.DoubleSide });
+    function tri(v) { var g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(v, 3)); tentG.add(new THREE.Mesh(g, rm)); }
+    if (P.ori === 'side') {
+      var zm = z0 + P.tl / 2;
+      line([[-hw, 0, z0], [-hw, P.ev, z0], [hw, P.ev, z0], [hw, 0, z0]]); line([[-hw, 0, z1], [-hw, P.ev, z1], [hw, P.ev, z1], [hw, 0, z1]]);
+      line([[-hw, P.ev, z0], [-hw, P.pk, zm], [-hw, P.ev, z1]]); line([[hw, P.ev, z0], [hw, P.pk, zm], [hw, P.ev, z1]]); line([[-hw, P.pk, zm], [hw, P.pk, zm]]);
+      [z0, z1].forEach(function (z) { tri([-hw, P.ev, z, hw, P.ev, z, hw, P.pk, zm, -hw, P.ev, z, hw, P.pk, zm, -hw, P.pk, zm]); });
+    } else {
+      [z0, z1].forEach(function (z) { line([[-hw, 0, z], [-hw, P.ev, z], [0, P.pk, z], [hw, P.ev, z], [hw, 0, z]]); });
+      line([[-hw, P.ev, z0], [-hw, P.ev, z1]]); line([[hw, P.ev, z0], [hw, P.ev, z1]]); line([[0, P.pk, z0], [0, P.pk, z1]]);
+      line([[-hw, 0, z0], [-hw, 0, z1]]); line([[hw, 0, z0], [hw, 0, z1]]);
+      [-1, 1].forEach(function (s) { tri([s * hw, P.ev, z0, 0, P.pk, z0, 0, P.pk, z1, s * hw, P.ev, z0, 0, P.pk, z1, s * hw, P.ev, z1]); });
+    }
+    var all = 0, some = 0, none = 0;
+    chairs.forEach(function (c, i) {
+      var sz = z0 + FIRST_ROW + c.r * ROW_PITCH, vis = 0;
+      perfs.forEach(function (p) { if (sees(c.x, P.e, sz, p, c.r)) vis++; });
+      if (vis === perfs.length) all++; else if (vis === 0) none++; else some++;
+      mtx.makeTranslation(c.x, 0.8, sz); inst.setMatrixAt(i, mtx);
+      mtx.makeTranslation(c.x, HY, sz); heads.setMatrixAt(i, mtx);
+      col.set(vis === perfs.length ? 0x3a9d5d : (vis === 0 ? 0xc8493e : 0xd9a43a)); inst.setColorAt(i, col);
+    });
+    inst.count = chairs.length; heads.count = chairs.length;
+    inst.instanceMatrix.needsUpdate = true; inst.instanceColor.needsUpdate = true; heads.instanceMatrix.needsUpdate = true;
+    return { all: all, some: some, none: none, n: chairs.length };
+  }
+  function buildDims() {
+    clear(dimG);
+    var z0 = P.g, z1 = P.g + P.tl, hw = P.tw / 2, sx = P.sw / 2;
+    dim([-sx, 0.3, 1.5], [sx, 0.3, 1.5], 'Stage ' + P.sw + ' ft wide', 1.8);
+    dim([-sx - 2, 0.3, 0], [-sx - 2, 0.3, -P.sd], 'Stage ' + P.sd + ' ft deep', 1.8);
+    if (P.sh > 0) dim([sx + 1.5, 0, 0], [sx + 1.5, P.sh, 0], 'Deck ' + P.sh + ' ft', 0);
+    if (P.g > 0) dim([-hw - 3, 0.3, 0], [-hw - 3, 0.3, z0], 'Gap ' + P.g + ' ft', 1.8);
+    dim([-hw - 1, 0.3, z0], [-hw - 1, 0.3, z1], 'Tent ' + P.tl + ' ft long', 1.8);
+    dim([-hw, 0.3, z1 + 3], [hw, 0.3, z1 + 3], 'Tent ' + P.tw + ' ft wide', 1.8);
+    dim([-hw, 0, z0], [-hw, P.ev, z0], 'Eave ' + P.ev + ' ft', 0);
+    dim([0, 0, z0], [0, P.pk, z0], 'Peak ' + P.pk + ' ft', 0);
+  }
+  function buildPerfs() {
+    clear(perfG);
+    stageM.scale.set(P.sw, Math.max(P.sh, 0.05), P.sd); stageM.position.set(0, Math.max(P.sh, 0.05) / 2, -P.sd / 2);
+    perfs.forEach(function (p) {
+      var m = new THREE.Mesh(perfGeo, perfMat); m.scale.y = P.h; m.position.set(p.x, p.base + P.h / 2, p.z); perfG.add(m);
+    });
+  }
+
+  var curView = 'orbit', az = -0.65, el = 0.42, dist = 105, tgt = new THREE.Vector3(0, 4, 28), lyaw = 0, lpitch = 0.12;
+  function update() {
+    read(); var st = build(); buildDims(); buildPerfs();
+    
+    var vx = P.x, vy = P.e, vz = P.g + P.d; eyeM.position.set(vx, vy, vz);
+    if (ray) S.remove(ray);
+    var seen = 0; perfs.forEach(function (p) { if (sees(vx, vy, vz, p, P.r)) seen++; });
+    var fc = perfs[Math.floor(perfs.length / 2)];
+    var ok = sees(vx, vy, vz, fc, P.r);
+    var g = new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(vx, vy, vz), new THREE.Vector3(fc.x, fc.base + P.h, fc.z)]);
+    ray = new THREE.Line(g, new THREE.LineBasicMaterial({ color: ok ? 0x3a9d5d : 0xc8493e })); S.add(ray);
+    tgt.set(0, 4, P.g + P.tl / 2 - 6);
+    $('sl-out').innerHTML = '<b>All ' + st.n + ' chairs:</b> ' + st.all + ' see every performer spot, ' + st.some + ' see some, ' + st.none + ' see none. ' +
+      '<b>Your chair:</b> sees ' + seen + ' of ' + perfs.length + ' performer spots (the line to the center performer’s head is green when clear, red when blocked).';
+    view(curView);
+  }
+  function view(v) {
+    curView = v;
+    [].forEach.call(document.querySelectorAll('#sl-views button'), function (b) { b.classList.toggle('on', b.dataset.v === v); });
+    var seat = v === 'seat'; eyeM.visible = !seat; dimG.visible = !seat; if (ray) ray.visible = !seat;
+    cam.fov = seat ? 70 : 50; cam.near = seat ? 0.1 : 0.5; cam.updateProjectionMatrix();
+    var mid = P.g / 2 + P.tl / 2 - P.sd / 2;
+    if (v === 'top') { cam.position.set(0, 90 + P.tl * 1.4, mid); cam.up.set(0, 0, -1); cam.lookAt(0, 0, mid); }
+    else if (v === 'side') { cam.up.set(0, 1, 0); cam.position.set(80 + P.tl * 1.2, 14, mid); cam.lookAt(0, 8, mid); }
+    else if (seat) { cam.up.set(0, 1, 0); cam.position.set(P.x, P.e, P.g + P.d); var tx = P.x + Math.sin(lyaw) * 50, tz = P.g + P.d - Math.cos(lyaw) * 50; cam.lookAt(tx, P.e + Math.tan(lpitch) * 50, tz); }
+    else { cam.up.set(0, 1, 0); cam.position.set(tgt.x + dist * Math.cos(el) * Math.sin(az), tgt.y + dist * Math.sin(el), tgt.z + dist * Math.cos(el) * Math.cos(az)); cam.lookAt(tgt); }
+  }
+  [].forEach.call(document.querySelectorAll('#sl-views button'), function (b) {
+    b.addEventListener('click', function () {
+      if (b.dataset.v === 'seat') { lyaw = -Math.atan2(0 - P.x, P.g + P.d + 12); lpitch = 0.12; }
+      view(b.dataset.v);
+    });
+  });
+  ['gap', 'sw', 'sd', 'sh', 'tw', 'tl', 'eave', 'peak', 'ori', 'pon', 'ph', 'eye', 'row', 'chair'].forEach(function (i) { $(i).addEventListener('input', update); });
+  var drag = null;
+  cv.addEventListener('pointerdown', function (e) { drag = [e.clientX, e.clientY]; cv.setPointerCapture(e.pointerId); });
+  cv.addEventListener('pointerup', function () { drag = null; });
+  cv.addEventListener('pointermove', function (e) {
+    if (!drag) return; var dx = e.clientX - drag[0], dy = e.clientY - drag[1]; drag = [e.clientX, e.clientY];
+    if (curView === 'seat') { lyaw = Math.max(-1.3, Math.min(1.3, lyaw + dx * 0.004)); lpitch = Math.max(-0.3, Math.min(0.6, lpitch - dy * 0.004)); view('seat'); }
+    else { az -= dx * 0.006; el = Math.max(0.05, Math.min(1.5, el + dy * 0.006)); view('orbit'); }
+  });
+  cv.addEventListener('wheel', function (e) { e.preventDefault(); if (curView === 'seat') return; dist = Math.max(30, Math.min(400, dist * (1 + e.deltaY * 0.001))); view('orbit'); }, { passive: false });
+  function size() { var w = wrap.clientWidth, h = wrap.clientHeight; R.setSize(w, h, false); cam.aspect = w / h; cam.updateProjectionMatrix(); }
+  window.addEventListener('resize', size); size(); update();
+  (function loop() { R.render(S, cam); requestAnimationFrame(loop); })();
+})();

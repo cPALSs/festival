@@ -274,3 +274,20 @@ a.ls-card * {
     width: 6.75rem;
   }
 }
+
+/* Stage and tent sightlines tool */
+.fr-sl { margin: 1.25rem 0 2rem; }
+.fr-sl #sl-wrap { position: relative; border: 1px solid var(--ls-border, #ddd); border-radius: 8px; overflow: hidden; height: 460px; touch-action: none; background: var(--ls-card, #fff); }
+.fr-sl canvas { display: block; width: 100%; height: 100%; }
+.fr-sl-views { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 0.75rem 0; }
+.fr-sl-views button { font: inherit; padding: 0.35rem 0.8rem; border: 1px solid var(--ls-border, #ccc); background: var(--ls-card, #fff); color: inherit; border-radius: 6px; cursor: pointer; }
+.fr-sl-views button.on { border-color: var(--ls-primary, #8c2328); color: var(--ls-primary, #8c2328); font-weight: 600; }
+.fr-sl-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 0.75rem 1.25rem; }
+.fr-sl-grid label { display: flex; flex-direction: column; gap: 0.15rem; font-size: 0.85rem; }
+.fr-sl-grid label b { font-weight: 600; }
+.fr-sl-grid input[type=range] { width: 100%; }
+.fr-sl-grid select { font: inherit; padding: 0.3rem 0.4rem; }
+.fr-sl-out { margin: 0.9rem 0 0.4rem; }
+.fr-sl-key { font-size: 0.85rem; margin: 0; }
+.fr-sl-key span { display: inline-block; width: 0.7rem; height: 0.7rem; border-radius: 2px; margin: 0 0.3rem 0 0.9rem; }
+.fr-sl-key span:first-child { margin-left: 0; }
