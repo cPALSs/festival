@@ -467,10 +467,10 @@ a.ls-card * {
 .fr-prose .fr-breadcrumb li,.fr-prose .fr-breadcrumb li + li{margin:0;padding:0;line-height:1.5}
 .fr-prose .fr-breadcrumb a{text-decoration:none}
 .fr-prose .fr-breadcrumb{margin-bottom:0}
-.fr-prose .fr-breadcrumb + .fr-page-title{margin-top:.15rem}
+.fr-prose .fr-breadcrumb + .fr-page-title{margin-top:var(--ls-space-3xs)}
 .ls-doc-layout .ls-doc-toc{padding-top:calc(.875rem * 1.5 + .75rem)}
 
 /* Same spacing on every page: crumb -> title -> lead line */
-.fr-toolkit-head .fr-page-title{margin-top:.15rem;margin-bottom:0}
-.fr-toolkit-head .ls-lead{margin-top:.5rem}
-.fr-prose > .fr-page-title + :not(h2):not(h3){margin-block-start:.5rem}
+.fr-toolkit-head .fr-page-title{margin-top:var(--ls-space-3xs);margin-bottom:0}
+.fr-toolkit-head .ls-lead{margin-top:var(--ls-space-2xs)}
+.fr-prose > .fr-page-title + :not(h2):not(h3){margin-block-start:var(--ls-space-2xs)}
