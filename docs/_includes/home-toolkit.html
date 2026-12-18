@@ -38,6 +38,8 @@
       <span class="ls-card-body">Capstone director intake, triage, and placement checklist you can reuse.</span>
     </a>
 
+    {%- unless page.url == '/' %}
+
     <a class="ls-card ls-card--interactive" role="listitem" href="{{ '/child-audience/overview' | relative_url }}">
       <span class="fr-kicker">Family</span>
       <span class="ls-card-title">Child Audience Design</span>
@@ -56,6 +58,11 @@
       <span class="ls-card-body">Clone, open AGENTS.md, wire Google Workspace MCP — agents work from files, not scraped HTML.</span>
     </a>
 
+    {%- endunless %}
+
   </div>
   </div>
+  {%- if page.url == '/' %}
+  <p class="fr-toolkit-all"><a class="ls-link" href="{{ '/toolkit' | relative_url }}">All tools</a></p>
+  {%- endif %}
 </section>
