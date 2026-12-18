@@ -73,6 +73,11 @@
       perfs.push({ x: px, z: pz, base: base });
     }
   }
+  /* Gable end to scale (3.6 px per foot): width, eave and peak. */
+  function drawGable() {
+    var k = 3.6, base = 124, cx = 110, hw = P.tw / 2 * k, ev = base - P.ev * k, pk = base - P.pk * k;
+    $('gable-poly').setAttribute('points', [[cx - hw, base], [cx - hw, ev], [cx, pk], [cx + hw, ev], [cx + hw, base]].map(function (q) { return q.join(','); }).join(' '));
+  }
   function sizeRect(el, fw, fd) { el.style.width = (fw * 100) + '%'; el.style.height = (fd * 100) + '%'; }
   function read() {
     P = {
@@ -88,6 +93,7 @@
     if (+cs.value > perRow - 1) cs.value = perRow - 1;
     P.r = +rs.value; P.ci = +cs.value;
     P.x = RXs[P.ci]; P.d = FIRST_ROW + P.r * ROW_PITCH;
+    drawGable();
     sizeRect($('rect-stage'), P.sw / 60, P.sd / 40);
     $('v-gap').textContent = P.g + ' ft'; $('v-sw').textContent = P.sw + ' ft'; $('v-sd').textContent = P.sd + ' ft';
     $('v-sh').textContent = P.sh + ' ft'; $('v-tw').textContent = P.tw + ' ft'; $('v-tl').textContent = P.tl + ' ft';

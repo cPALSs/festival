@@ -316,3 +316,9 @@ a.ls-card * {
 .fr-sl-rect-tent{background:rgba(192,57,43,.15);border:2px solid #c0392b}
 .fr-sl-padd{align-items:center;width:44px}
 .fr-sl-padd input{writing-mode:vertical-lr;direction:ltr;width:20px;flex:1;min-height:0}
+
+.fr-sl-gablebody .fr-sl-padbox{height:130px}
+.fr-sl-gablebody{align-items:stretch}
+.fr-sl-gablebody .fr-sl-padbox svg{width:100%;height:100%;display:block}
+.fr-sl-gablebody .fr-sl-padd input{writing-mode:vertical-lr;direction:rtl}
+.fr-sl-pad{width:320px}

@@ -18,14 +18,18 @@ Before you pay for a tent, a stage, and 300 chairs, check who can see the show. 
     <label class="fr-sl-padw">Width <b id="v-sw"></b><input id="sw" type="range" min="16" max="60" step="2" value="32"></label>
     <div class="fr-sl-padbody"><div class="fr-sl-padbox"><div class="fr-sl-rect fr-sl-rect-stage" id="rect-stage"></div></div>
     <label class="fr-sl-padd">Depth <b id="v-sd"></b><input id="sd" type="range" min="12" max="40" step="2" value="24" orient="vertical"></label></div></div>
+  <div class="fr-sl-pad"><div class="fr-sl-padtitle">Tent gable end</div>
+    <label class="fr-sl-padw">Width <b id="v-tw"></b><input id="tw" type="range" min="20" max="60" step="2" value="40"></label>
+    <div class="fr-sl-padbody fr-sl-gablebody">
+      <label class="fr-sl-padd">Eave <b id="v-ev"></b><input id="eave" type="range" min="7" max="12" step="0.5" value="8"></label>
+      <div class="fr-sl-padbox"><svg id="gable-svg" viewBox="0 0 220 130" preserveAspectRatio="xMidYMax meet" aria-label="Tent gable end to scale"><line x1="0" y1="124" x2="220" y2="124" stroke="#b9b2a4"/><polygon id="gable-poly" fill="rgba(192,57,43,.15)" stroke="#c0392b" stroke-width="2" points=""/></svg></div>
+      <label class="fr-sl-padd">Peak <b id="v-pk"></b><input id="peak" type="range" min="10" max="24" step="0.5" value="13"></label>
+    </div></div>
 </div>
 <div class="fr-sl-grid">
-  <label>Tent width: <b id="v-tw"></b><input id="tw" type="range" min="20" max="60" step="2" value="40"></label>
   <label>Tent length: <b id="v-tl"></b><input id="tl" type="range" min="20" max="100" step="2" value="60"></label>
   <label>Gap, stage to tent: <b id="v-gap"></b><input id="gap" type="range" min="0" max="40" step="1" value="20"></label>
   <label>Stage deck height: <b id="v-sh"></b><input id="sh" type="range" min="0" max="8" step="0.5" value="4"></label>
-  <label>Eave height: <b id="v-ev"></b><input id="eave" type="range" min="7" max="12" step="0.5" value="8"></label>
-  <label>Peak height: <b id="v-pk"></b><input id="peak" type="range" min="10" max="24" step="0.5" value="13"></label>
   <label>Performers on: <select id="pon"><option value="stage">The stage deck</option><option value="ground">Ground in front of the stage</option></select></label>
   <div class="fr-sl-field">Eye height <input type="hidden" id="eye" value="3.75"><span class="fr-sl-toggle" id="eye-tg" role="group" aria-label="Eye height"><button type="button" class="on" data-v="3.75" aria-pressed="true">Sitting</button><button type="button" data-v="5.5" aria-pressed="false">Standing</button></span></div>
 </div>
