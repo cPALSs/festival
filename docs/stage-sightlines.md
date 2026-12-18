@@ -1,6 +1,8 @@
 ---
 title: Stage and tent sightlines
 layout: default
+crumb_parent: Toolkit
+crumb_parent_url: /toolkit
 ---
 
 **How to use it.** Drag to rotate the view. Click a chair on the seat map, then press **Seat view** to stand in that chair at eye level and look at the stage. Switch *Performers on* to **ground in front of the stage** to test lion dance and anything else that happens at floor level.
