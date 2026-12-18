@@ -391,3 +391,4 @@ a.ls-card * {
 .fr-sl-gcol .fr-sl-padw{margin:0}
 .fr-sl-c-gable{grid-row:1}
 .fr-sl-gablebody .fr-sl-padd{align-self:flex-start;height:130px}
+.fr-sl-opts .fr-sl-field{background:none;padding:0}
