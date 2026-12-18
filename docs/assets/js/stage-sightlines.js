@@ -147,16 +147,17 @@
     inst.instanceMatrix.needsUpdate = true; inst.instanceColor.needsUpdate = true; heads.instanceMatrix.needsUpdate = true;
     return { all: all, some: some, none: none, n: chairs.length };
   }
+  var dimSide = -1; /* which side (x sign) the camera is on; dimension numbers sit on that outer side */
   function buildDims() {
     clear(dimG);
-    var z0 = P.g, z1 = P.g + P.tl, hw = P.tw / 2, sx = P.sw / 2;
+    var z0 = P.g, z1 = P.g + P.tl, hw = P.tw / 2, sx = P.sw / 2, m = dimSide, wide = Math.max(hw, sx);
     dim([-sx, 0.3, 1.5], [sx, 0.3, 1.5], P.sw + "'", 1.8);
-    dim([-sx - 2, 0.3, 0], [-sx - 2, 0.3, -P.sd], P.sd + "'", 1.8);
-    if (P.sh > 0) dim([sx + 1.5, 0, 0], [sx + 1.5, P.sh, 0], P.sh + "'", 0);
-    if (P.g > 0) dim([-hw - 3, 0.3, 0], [-hw - 3, 0.3, z0], P.g + "'", 1.8);
-    dim([-hw - 1, 0.3, z0], [-hw - 1, 0.3, z1], P.tl + "'", 1.8);
+    dim([m * (sx + 2), 0.3, 0], [m * (sx + 2), 0.3, -P.sd], P.sd + "'", 1.8);
+    if (P.sh > 0) dim([m * (sx + 1.5), 0, 0], [m * (sx + 1.5), P.sh, 0], P.sh + "'", 0);
+    if (P.g > 0) dim([m * (wide + 3), 0.3, 0], [m * (wide + 3), 0.3, z0], P.g + "'", 1.8);
+    dim([m * (hw + 1), 0.3, z0], [m * (hw + 1), 0.3, z1], P.tl + "'", 1.8);
     dim([-hw, 0.3, z1 + 3], [hw, 0.3, z1 + 3], P.tw + "'", 1.8);
-    dim([-hw, 0, z0], [-hw, P.ev, z0], P.ev + "'", 0);
+    dim([m * hw, 0, z0], [m * hw, P.ev, z0], P.ev + "'", 0);
     dim([0, 0, z0], [0, P.pk, z0], P.pk + "'", 0);
   }
   function buildPerfs() {
@@ -193,6 +194,7 @@
     else if (v === 'side') { cam.up.set(0, 1, 0); cam.position.set(80 + P.tl * 1.2, 14, mid); cam.lookAt(0, 8, mid); }
     else if (seat) { cam.up.set(0, 1, 0); cam.position.set(P.x, P.e, P.g + P.d); var tx = P.x + Math.sin(lyaw) * 50, tz = P.g + P.d - Math.cos(lyaw) * 50; cam.lookAt(tx, P.e + Math.tan(lpitch) * 50, tz); }
     else { cam.up.set(0, 1, 0); cam.position.set(tgt.x + dist * Math.cos(el) * Math.sin(az), tgt.y + dist * Math.sin(el), tgt.z + dist * Math.cos(el) * Math.cos(az)); cam.lookAt(tgt); }
+    if (!seat && Math.abs(cam.position.x) > 1) { var ns = cam.position.x >= 0 ? 1 : -1; if (ns !== dimSide) { dimSide = ns; buildDims(); } }
   }
   [].forEach.call(document.querySelectorAll('#sl-views button'), function (b) {
     b.addEventListener('click', function () {
