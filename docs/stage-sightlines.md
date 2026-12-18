@@ -48,7 +48,7 @@ crumb_parent_url: /toolkit
     </div></div>
   <div class="fr-sl-pad fr-sl-pad-opts">
     <div class="fr-sl-field">Performers on <input type="hidden" id="pon" value="stage"><span class="fr-sl-toggle" id="pon-tg" role="group" aria-label="Performers on"><button type="button" class="on" data-v="stage" aria-pressed="true">Stage</button><button type="button" data-v="ground" aria-pressed="false">Ground</button></span></div>
-    <div class="fr-sl-field">Eye height <input type="hidden" id="eye" value="3.75"><span class="fr-sl-toggle" id="eye-tg" role="group" aria-label="Eye height"><button type="button" class="on" data-v="3.75" aria-pressed="true">Sitting</button><button type="button" data-v="5.5" aria-pressed="false">Standing</button></span></div>
+    <div class="fr-sl-field">Eye height <input type="hidden" id="eye" value="3.75"><span class="fr-sl-toggle" id="eye-tg" role="group" aria-label="Eye height"><button type="button" class="on fr-sl-ico" data-v="3.75" aria-pressed="true" title="Sitting" aria-label="Sitting"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="5" r="2"/><path d="M9 8v6h6l2 6M9 14l-1 6M7 11h4"/></svg></button><button type="button" class="fr-sl-ico" data-v="5.5" aria-pressed="false" title="Standing" aria-label="Standing"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="4.5" r="2"/><path d="M12 8v7M12 15l-2.5 6M12 15l2.5 6M8 11l4-3 4 3"/></svg></button></span></div>
     <p class="fr-sl-out" id="sl-out"></p>
   </div>
 </div>
