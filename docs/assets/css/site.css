@@ -469,3 +469,8 @@ a.ls-card * {
 .fr-prose .fr-breadcrumb{margin-bottom:0}
 .fr-prose .fr-breadcrumb + .fr-page-title{margin-top:.15rem}
 .ls-doc-layout .ls-doc-toc{padding-top:calc(.875rem * 1.5 + .75rem)}
+
+/* Same spacing on every page: crumb -> title -> lead line */
+.fr-toolkit-head .fr-page-title{margin-top:.15rem;margin-bottom:0}
+.fr-toolkit-head .ls-lead{margin-top:.5rem}
+.fr-prose > .fr-page-title + :not(h2):not(h3){margin-block-start:.5rem}
