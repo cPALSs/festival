@@ -80,9 +80,9 @@
     var k = 3.6, base = 124, cx = 110, hw = P.tw / 2 * k, ev = base - P.ev * k, pk = base - P.pk * k;
     [['node-el', cx - hw, ev], ['node-er', cx + hw, ev], ['node-pk', cx, pk]].forEach(function (n) { $(n[0]).setAttribute('cx', n[1]); $(n[0]).setAttribute('cy', n[2]); });
     var tp = $('gt-pk'), te = $('gt-ev'), td = $('gt-sh');
-    tp.setAttribute('x', cx); tp.setAttribute('y', pk + 17); tp.textContent = P.pk + ' ft';
-    te.setAttribute('x', cx - hw + 8); te.setAttribute('y', ev + 14); te.textContent = P.ev + ' ft';
-    td.setAttribute('x', cx); td.setAttribute('y', base - P.sh * k / 2 + 3.5); td.textContent = P.sh * k >= 10 ? P.sh + ' ft' : '';
+    tp.setAttribute('x', cx); tp.setAttribute('y', pk - 11); tp.textContent = P.pk + ' ft';
+    te.setAttribute('x', cx - hw - 10); te.setAttribute('y', ev + 4); te.textContent = P.ev + ' ft';
+    td.setAttribute('x', cx + hw + 8); td.setAttribute('y', base - 3); td.textContent = 'Deck ' + P.sh + ' ft';
     var dh = P.sh * k, dw = P.sw * k; $('deck-rect').setAttribute('x', cx - dw / 2); $('deck-rect').setAttribute('width', dw); $('deck-rect').setAttribute('y', base - dh); $('deck-rect').setAttribute('height', dh);
     $('gable-poly').setAttribute('points', [[cx - hw, base], [cx - hw, ev], [cx, pk], [cx + hw, ev], [cx + hw, base]].map(function (q) { return q.join(','); }).join(' '));
   }
