@@ -408,3 +408,6 @@ a.ls-card * {
 .fr-sl-rect-tent .fr-sl-h-br{bottom:-9px}
 .fr-sl-planbox{overflow:visible !important}
 .fr-sl-plan .fr-sl-planbox{flex:none}
+
+.fr-sl-mv{position:absolute;left:50%;top:6px;transform:translateX(-50%);width:26px;height:26px;border-radius:50%;background:#fff;border:2px solid #c0392b;display:flex;align-items:center;justify-content:center;cursor:move;touch-action:none;z-index:3;box-sizing:border-box}
+.fr-sl-mv svg{width:16px;height:16px;fill:none;stroke:#c0392b;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}

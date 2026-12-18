@@ -25,7 +25,7 @@ crumb_parent_url: /toolkit
     <div class="fr-sl-padbox fr-sl-planbox" id="planbox" aria-label="Stage and tent from above. Drag the round handles on the corners to resize.">
       <div class="fr-sl-rect fr-sl-rect-stage" id="rect-stage"><b class="fr-sl-rl" id="rl-stage"></b><i class="fr-sl-h" data-h="stage-br" title="Drag to resize the stage"></i></div>
       <div class="fr-sl-gaplab" id="rl-gap"></div>
-      <div class="fr-sl-rect fr-sl-rect-tent" id="rect-tent"><b class="fr-sl-rl" id="rl-tent"></b><i class="fr-sl-h fr-sl-h-tr" data-h="tent-tr" title="Drag to set the gap and tent width"></i><i class="fr-sl-h fr-sl-h-br" data-h="tent-br" title="Drag to set the tent length and width"></i></div>
+      <div class="fr-sl-rect fr-sl-rect-tent" id="rect-tent"><b class="fr-sl-rl" id="rl-tent"></b><i class="fr-sl-mv" data-h="tent-move" title="Drag to move the tent toward or away from the stage" aria-label="Move tent"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M3 12h18M12 3l-3 3M12 3l3 3M12 21l-3-3M12 21l3-3M3 12l3-3M3 12l3 3M21 12l-3-3M21 12l-3 3"/></svg></i><i class="fr-sl-h fr-sl-h-br" data-h="tent-br" title="Drag to set the tent length and width"></i></div>
     </div>
     <div hidden>
       <input id="sw" type="range" min="16" max="60" step="2" value="32"><b id="v-sw"></b>

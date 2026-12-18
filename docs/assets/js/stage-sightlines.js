@@ -270,10 +270,10 @@
   (function () {
     var box = $('planbox'), K = 2.2;
     function set(id, v) { var el = $(id); el.value = v; }
-    document.querySelectorAll('.fr-sl-h').forEach(function (h) {
+    document.querySelectorAll('.fr-sl-h, .fr-sl-mv').forEach(function (h) {
       h.addEventListener('pointerdown', function (e) {
         e.preventDefault(); h.setPointerCapture(e.pointerId);
-        var kind = h.getAttribute('data-h');
+        var kind = h.getAttribute('data-h'), y0 = e.clientY, g0 = +$('gap').value;
         function move(ev) {
           var r = box.getBoundingClientRect(), x = (ev.clientX - (r.left + r.width / 2)) / K, y = (ev.clientY - r.top) / K;
           var wv = Math.max(0, x) * 2, sd = +$('sd').value, g = +$('gap').value, maxFt = (r.height - 2) / K;
@@ -281,9 +281,8 @@
             set('sw', Math.round(wv / 2) * 2); sd = Math.round(y / 2) * 2; set('sd', sd);
             var sdv = +$('sd').value; var room = maxFt - sdv - (+$('gap').value) - (+$('tl').value);
             if (room < 0) set('gap', Math.max(0, +$('gap').value + room));
-          } else if (kind === 'tent-tr') {
-            set('tw', Math.round(wv / 2) * 2); set('gap', Math.round(y - sd));
-            var room2 = maxFt - sd - (+$('gap').value) - (+$('tl').value); if (room2 < 0) set('tl', +$('tl').value + room2);
+          } else if (kind === 'tent-move') {
+            var gm = Math.round(g0 + (ev.clientY - y0) / K); set('gap', Math.min(gm, Math.floor(maxFt - sd - (+$('tl').value))));
           } else {
             set('tw', Math.round(wv / 2) * 2); set('tl', Math.min(Math.round((y - sd - g) / 2) * 2, Math.floor((maxFt - sd - g) / 2) * 2));
           }
