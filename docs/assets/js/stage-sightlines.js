@@ -250,7 +250,7 @@
     });
   }
 
-  var curView = 'orbit', az = -0.65, el = 0.42, dist = 105, tgt = new THREE.Vector3(0, 4, 28), lyaw = 0, lpitch = 0.12;
+  var curView = 'orbit', az = -0.65, el = 0.42, dist = 105, tgt = new THREE.Vector3(0, 4, 28), pan = new THREE.Vector3(), dragPan = false, lyaw = 0, lpitch = 0.12;
   function update() {
     read(); var st = build(); buildDims(); buildPerfs();
     
@@ -273,16 +273,17 @@
     var seat = v === 'seat'; eyeM.visible = !seat; dimG.visible = !seat; if (ray) ray.visible = !seat;
     cam.fov = seat ? 70 : 50; cam.near = seat ? 0.1 : 0.5; cam.updateProjectionMatrix();
     var mid = P.g / 2 + P.tl / 2 - P.sd / 2;
-    if (v === 'top') { cam.position.set(0, 90 + P.tl * 1.4, mid); cam.up.set(0, 0, -1); cam.lookAt(0, 0, mid); }
+    if (v === 'top') { cam.position.set(pan.x, 90 + P.tl * 1.4 + pan.y, mid + pan.z); cam.up.set(0, 0, -1); cam.lookAt(pan.x, pan.y, mid + pan.z); }
     else if (v === 'side') { cam.up.set(0, 1, 0); cam.position.set(80 + P.tl * 1.2, 14, mid); cam.lookAt(0, 8, mid); }
     else if (seat) { cam.up.set(0, 1, 0); var ey = P.eyeNow || P.e; cam.position.set(P.x, ey, P.g + P.d); var tx = P.x + Math.sin(lyaw) * 50, tz = P.g + P.d - Math.cos(lyaw) * 50; cam.lookAt(tx, ey + Math.tan(lpitch) * 50, tz); }
-    else { cam.up.set(0, 1, 0); cam.position.set(tgt.x + dist * Math.cos(el) * Math.sin(az), tgt.y + dist * Math.sin(el), tgt.z + dist * Math.cos(el) * Math.cos(az)); cam.lookAt(tgt); }
+    else { cam.up.set(0, 1, 0); var T = tgt.clone().add(pan); cam.position.set(T.x + dist * Math.cos(el) * Math.sin(az), T.y + dist * Math.sin(el), T.z + dist * Math.cos(el) * Math.cos(az)); cam.lookAt(T); }
     if (!seat) { var ns = Math.abs(cam.position.x) > 1 ? (cam.position.x >= 0 ? 1 : -1) : dimSide, nb = cam.position.z < 0; if (ns !== dimSide || nb !== dimBack) { dimSide = ns; dimBack = nb; buildDims(); } }
   }
   [].forEach.call(document.querySelectorAll('#sl-views button'), function (b) {
     b.addEventListener('click', function () {
       if (b.dataset.v === 'seat') { lyaw = -Math.atan2(0 - P.x, P.g + P.d + 12); lpitch = 0.12; }
       if (b.dataset.az) { az = +b.dataset.az; el = 0.42; dist = 135; }
+      if (b.dataset.v !== 'seat') pan.set(0, 0, 0);
       view(b.dataset.v);
       document.querySelectorAll('#sl-views button').forEach(function (o) { o.classList.toggle('on', o === b); });
     });
@@ -351,10 +352,17 @@
   });
   ['gap', 'sw', 'sd', 'sh', 'tw', 'tl', 'eave', 'peak'].forEach(function (i) { $(i).addEventListener('input', update); });
   var drag = null;
-  cv.addEventListener('pointerdown', function (e) { drag = [e.clientX, e.clientY]; cv.setPointerCapture(e.pointerId); });
+  cv.addEventListener('contextmenu', function (e) { e.preventDefault(); });
+  cv.addEventListener('pointerdown', function (e) { drag = [e.clientX, e.clientY]; dragPan = e.shiftKey || e.button === 2; cv.setPointerCapture(e.pointerId); });
   cv.addEventListener('pointerup', function () { drag = null; });
   cv.addEventListener('pointermove', function (e) {
     if (!drag) return; var dx = e.clientX - drag[0], dy = e.clientY - drag[1]; drag = [e.clientX, e.clientY];
+    if (dragPan && curView !== 'seat') {
+      /* Shift-drag or right-drag: slide the view along the screen's own left/right and up/down. */
+      cam.updateMatrix(); var rt = new THREE.Vector3().setFromMatrixColumn(cam.matrix, 0), up = new THREE.Vector3().setFromMatrixColumn(cam.matrix, 1);
+      var k = 2 * cam.position.distanceTo(tgt.clone().add(pan)) * Math.tan(cam.fov * Math.PI / 360) / Math.max(1, wrap.clientHeight);
+      pan.addScaledVector(rt, -dx * k).addScaledVector(up, dy * k); view(curView); return;
+    }
     if (curView === 'seat') { lyaw = Math.max(-1.3, Math.min(1.3, lyaw + dx * 0.004)); lpitch = Math.max(-0.3, Math.min(0.6, lpitch - dy * 0.004)); view('seat'); }
     else { az -= dx * 0.006; el = Math.max(0.05, Math.min(1.5, el + dy * 0.006)); view('orbit'); }
   });
