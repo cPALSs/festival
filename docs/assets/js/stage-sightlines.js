@@ -152,7 +152,7 @@
   function buildDims() {
     clear(dimG);
     var z0 = P.g, z1 = P.g + P.tl, hw = P.tw / 2, sx = P.sw / 2, m = dimSide, wide = Math.max(hw, sx);
-    var swz = dimBack ? -P.sd - 1.5 : 1.5;
+    var swz = -P.sd - 1.5; /* beyond C and D, the back edge, in every view */
     dim([-sx, 0.3, swz], [sx, 0.3, swz], P.sw + "'", 1.8);
     dim([m * (wide + 6), 0.3, 0], [m * (wide + 6), 0.3, -P.sd], P.sd + "'", 1.8);
     var dm = dimBack ? -m : m; /* rear views: camera side; front views: the opposite back corner */
