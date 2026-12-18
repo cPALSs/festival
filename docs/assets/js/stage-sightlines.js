@@ -99,7 +99,7 @@
     $('v-gap').textContent = P.g + ' ft'; $('v-sw').textContent = P.sw + ' ft'; $('v-sd').textContent = P.sd + ' ft';
     $('v-sh').textContent = P.sh + ' ft'; $('v-tw').textContent = P.tw + ' ft'; $('v-tl').textContent = P.tl + ' ft';
     $('v-ev').textContent = P.ev + ' ft'; $('v-pk').textContent = P.pk + ' ft';
-    $('v-row').textContent = 'row ' + (P.r + 1) + ' of ' + rows; $('v-chair').textContent = 'chair ' + (P.ci + 1) + ' of ' + perRow;
+    $('v-row').textContent = 'Row ' + (P.r + 1); $('v-chair').textContent = 'Chair ' + (P.ci + 1);
   }
   function openH(x) {
     var a = Math.abs(x); if (a > P.tw / 2) return -1;
