@@ -376,3 +376,6 @@ a.ls-card * {
 .fr-sl-toggle button.fr-sl-ico{padding:.4rem .8rem;line-height:0}
 .fr-sl-toggle button.fr-sl-ico svg{width:20px;height:20px;display:block;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .fr-sl-optrow{display:flex;flex-wrap:wrap;gap:1rem 2rem;align-items:flex-start}
+.fr-sl-pad label.fr-sl-padd{gap:0;line-height:1.1}
+.fr-sl-pad label.fr-sl-padd b{line-height:1.1}
+.fr-sl-pad label.fr-sl-padd input{margin-top:.4rem}
