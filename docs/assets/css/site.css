@@ -361,3 +361,4 @@ a.ls-card * {
 .fr-sl-vcol .fr-sl-padd{flex:1;width:auto;align-items:center;min-height:0}
 .fr-sl-vcol .fr-sl-padd input{flex:1;min-height:0;writing-mode:vertical-lr;direction:ltr;width:20px}
 .fr-sl-plan .fr-sl-padbody{margin:.25rem 0}
+.fr-sl-plan .fr-sl-padw-stage{margin-right:calc(64px + .6rem)}
