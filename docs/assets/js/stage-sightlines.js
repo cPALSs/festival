@@ -76,7 +76,7 @@
   function read() {
     P = {
       g: +$('gap').value, sw: +$('sw').value, sd: +$('sd').value, sh: +$('sh').value,
-      tw: +$('tw').value, tl: +$('tl').value, ev: +$('eave').value, ori: $('ori').value, pon: $('pon').value,
+      tw: +$('tw').value, tl: +$('tl').value, ev: +$('eave').value, ori: 'gable', pon: $('pon').value,
       h: +$('ph').value, e: +$('eye').value
     };
     P.pk = Math.max(+$('peak').value, P.ev + 1);
@@ -213,7 +213,7 @@
       document.querySelectorAll('#sl-views button').forEach(function (o) { o.classList.toggle('on', o === b); });
     });
   });
-  ['gap', 'sw', 'sd', 'sh', 'tw', 'tl', 'eave', 'peak', 'ori', 'pon', 'ph', 'eye', 'row', 'chair'].forEach(function (i) { $(i).addEventListener('input', update); });
+  ['gap', 'sw', 'sd', 'sh', 'tw', 'tl', 'eave', 'peak', 'pon', 'ph', 'eye', 'row', 'chair'].forEach(function (i) { $(i).addEventListener('input', update); });
   var drag = null;
   cv.addEventListener('pointerdown', function (e) { drag = [e.clientX, e.clientY]; cv.setPointerCapture(e.pointerId); });
   cv.addEventListener('pointerup', function () { drag = null; });

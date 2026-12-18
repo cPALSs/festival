@@ -22,7 +22,6 @@ Before you pay for a tent, a stage, and 300 chairs, check who can see the show. 
   <label>Tent length: <b id="v-tl"></b><input id="tl" type="range" min="20" max="100" step="2" value="60"></label>
   <label>Eave height: <b id="v-ev"></b><input id="eave" type="range" min="6" max="14" step="0.5" value="8"></label>
   <label>Peak height: <b id="v-pk"></b><input id="peak" type="range" min="10" max="24" step="0.5" value="15"></label>
-  <label>Tent end facing the stage: <select id="ori"><option value="gable">Gable end (peak in the middle)</option><option value="side">Long side (eave edge)</option></select></label>
   <label>Performers on: <select id="pon"><option value="stage">The stage deck</option><option value="ground">Ground in front of the stage</option></select></label>
   <label>Performer height: <b id="v-ph"></b><input id="ph" type="range" min="4" max="14" step="0.5" value="6"></label>
   <label>Eye height: <select id="eye"><option value="3.75">Seated (3.75 ft)</option><option value="5.5">Standing (5.5 ft)</option></select></label>
@@ -40,7 +39,7 @@ Before you pay for a tent, a stage, and 300 chairs, check who can see the show. 
 - **Seats.** Rows are 3 feet apart, starting 2 feet inside the tent's front edge. Chairs are 1.75 feet apart in a straight grid, with a 5 foot aisle down the middle. The room is a full house.
 - **Performers.** Fifteen spots in a 5 by 3 grid across the stage, or in the gap in front of it when you pick ground level.
 - **What counts as seeing.** A chair sees a performer when a straight line from the person's eyes to the top of the performer's head clears the tent's front opening and misses the heads of everyone seated in earlier rows. Seated heads are 0.8 feet wide and reach about 4.4 feet.
-- **Tent.** A simple frame tent. With the gable end toward the stage the opening rises from the eave height at the sides to the peak in the middle. With the long side toward the stage the opening is only as tall as the eave.
+- **Tent.** A simple frame tent. The gable end faces the stage, so the opening rises from the eave height at the sides to the peak in the middle.
 
 ## What it does not do
 
