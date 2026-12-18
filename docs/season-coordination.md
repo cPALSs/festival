@@ -7,6 +7,8 @@ season: cross
 redirect_from:
   - /autumn/season-coordination.html
   - /autumn/season-coordination/
+crumb_parent: Toolkit
+crumb_parent_url: /toolkit
 ---
 
 *Bao Thien Ngo · cPALSs Festivals Chair · July 2026*

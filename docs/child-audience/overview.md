@@ -2,6 +2,8 @@
 title: Child Audience Overview
 asset_type: guide
 season: cross
+crumb_parent: Toolkit
+crumb_parent_url: /toolkit
 ---
 
 > **Stub** — hyper-focused cohort design for capstone festivals. Split into topic pages below; narrative walkthroughs coming later.

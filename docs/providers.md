@@ -2,6 +2,8 @@
 title: Providers & tech stack
 layout: default
 description: Businesses and tools that are useful in festival production — the platforms we run on, the production services we have hired, and the photographers and other providers who have worked with or approached Greater Sacramento festivals.
+crumb_parent: Toolkit
+crumb_parent_url: /toolkit
 ---
 
 Who to call when you produce a festival. This page lists the platforms we run on and the businesses we have worked with or heard from while producing **Elk Grove Lunar New Year Tết (EGLNY)** and the **Great Lantern Festival (GLF)** in Greater Sacramento.

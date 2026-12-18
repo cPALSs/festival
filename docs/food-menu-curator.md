@@ -1,6 +1,8 @@
 ---
 title: Food Menu Curator
 layout: default
+crumb_parent: Toolkit
+crumb_parent_url: /toolkit
 ---
 
 Composition-first **food vendor curation** for outdoor festivals: capacity by attendance, need-profile scoring, gap analysis, conditional offers, and a guest-facing menu publish path.

@@ -2,6 +2,8 @@
 title: Plan with AI
 asset_type: guide
 season: cross
+crumb_parent: Toolkit
+crumb_parent_url: /toolkit
 ---
 
 For agents: **clone the repo** first. GitHub Pages is for humans; agents work from the repository files.

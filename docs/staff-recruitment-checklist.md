@@ -7,6 +7,8 @@ layout: default
 redirect_from:
   - /volunteer-staff-recruitment-checklist.html
   - /volunteer-staff-recruitment-checklist/
+crumb_parent: Toolkit
+crumb_parent_url: /toolkit
 ---
 
 Use this when recruiting **capstone staff** — festival **directors** and other season-shaping roles with a named owner, a bounded scope, and a check-in rhythm. Any host can fork and adapt it; pair with your season’s [market research](research) and [principles](principles).

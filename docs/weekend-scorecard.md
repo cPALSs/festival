@@ -3,6 +3,8 @@ title: Weekend Scorecard
 layout: default
 redirect_from:
   - /auspicious-date-picker.html
+crumb_parent: Toolkit
+crumb_parent_url: /toolkit
 ---
 
 Organizers weigh festival weekends differently. One cares most about spending, another about family time, another about the weather. The **Weekend Scorecard** shows every factor's score on its own, so people can see where they disagree before anyone adds the scores up. Then each person sets their own weights and watches the totals move.
