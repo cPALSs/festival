@@ -4,9 +4,7 @@ layout: default
 description: A 3D planning tool for how far back an audience can see a stage, with the tent, the gap, the seating rows, and the heads of the people in front all in the picture.
 ---
 
-Before you pay for a tent, a stage, and 300 chairs, check who can see the show. **Stage and tent sightlines** is a small 3D model: set the stage, the tent, the gap between them, and the heights, and it colors every chair by whether the person in it can see each performer. Seated heads in the rows ahead block the view, the way they do on the day.
-
-**How to use it.** Drag to rotate the view. Pick a row and a chair, then press **Seat view** to stand in that chair at eye level and look at the stage. Switch *Performers on* to **ground in front of the stage** to test lion dance and anything else that happens at floor level.
+**How to use it.** Drag to rotate the view. Click a chair on the seat map, then press **Seat view** to stand in that chair at eye level and look at the stage. Switch *Performers on* to **ground in front of the stage** to test lion dance and anything else that happens at floor level.
 
 <div class="fr-sl" markdown="0">
 <div id="sl-wrap"><canvas id="sl-cv"></canvas></div>
