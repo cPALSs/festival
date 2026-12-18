@@ -154,11 +154,11 @@
     var z0 = P.g, z1 = P.g + P.tl, hw = P.tw / 2, sx = P.sw / 2, m = dimSide, wide = Math.max(hw, sx);
     var swz = dimBack ? -P.sd - 1.5 : 1.5;
     dim([-sx, 0.3, swz], [sx, 0.3, swz], P.sw + "'", 1.8);
-    dim([m * (sx + 2), 0.3, 0], [m * (sx + 2), 0.3, -P.sd], P.sd + "'", 1.8);
+    dim([m * (wide + 6), 0.3, 0], [m * (wide + 6), 0.3, -P.sd], P.sd + "'", 1.8);
     var dm = dimBack ? -m : m; /* rear views: camera side; front views: the opposite back corner */
     if (P.sh > 0) dim([dm * (sx + 1.5), 0, -P.sd], [dm * (sx + 1.5), P.sh, -P.sd], P.sh + "'", 0);
-    if (P.g > 0) dim([m * (wide + 3), 0.3, 0], [m * (wide + 3), 0.3, z0], P.g + "'", 1.8);
-    dim([m * (hw + 6), 0.3, z0], [m * (hw + 6), 0.3, z1], P.tl + "'", 1.8);
+    if (P.g > 0) dim([m * (wide + 6), 0.3, 0], [m * (wide + 6), 0.3, z0], P.g + "'", 1.8);
+    dim([m * (wide + 6), 0.3, z0], [m * (wide + 6), 0.3, z1], P.tl + "'", 1.8);
     dim([-hw, 0.3, z0 - 2.5], [hw, 0.3, z0 - 2.5], P.tw + "'", 1.8);
     dim([m * hw, 0, z0], [m * hw, P.ev, z0], P.ev + "'", 0);
     dim([0, 0, z1], [0, P.pk, z1], P.pk + "'", 0);
