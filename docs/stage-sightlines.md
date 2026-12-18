@@ -21,7 +21,7 @@ crumb_parent_url: /toolkit
 </div>
 <div class="fr-sl-pads">
 <div class="fr-sl-c fr-sl-c-plan">
-  <div class="fr-sl-pad fr-sl-plan"><div class="fr-sl-padtitle">Stage and tent, from above</div>
+  <div class="fr-sl-pad fr-sl-plan">
     <label class="fr-sl-padw fr-sl-padw-stage">Stage width <b id="v-sw"></b><input id="sw" type="range" min="16" max="60" step="2" value="32"></label>
     <div class="fr-sl-padbody">
       <div class="fr-sl-padbox fr-sl-planbox"><div class="fr-sl-rect fr-sl-rect-stage" id="rect-stage"></div><div class="fr-sl-rect fr-sl-rect-tent" id="rect-tent"></div></div>
@@ -45,7 +45,7 @@ crumb_parent_url: /toolkit
 <p class="fr-sl-key"><span class="fr-sl-keyhead">All <b id="k-n"></b> chairs</span><span class="fr-sl-k"><i style="background:#3a9d5d"></i>Sees every performer spot<b id="k-all"></b></span><span class="fr-sl-k"><i style="background:#d9a43a"></i>Sees some<b id="k-some"></b></span><span class="fr-sl-k"><i style="background:#c8493e"></i>Sees none<b id="k-none"></b></span></p>
 </div>
 <div class="fr-sl-c fr-sl-c-gable">
-  <div class="fr-sl-pad"><div class="fr-sl-padtitle">Tent gable end</div>
+  <div class="fr-sl-pad">
     <div class="fr-sl-padbody fr-sl-gablebody">
       <label class="fr-sl-padd">Eave <b id="v-ev"></b><input id="eave" type="range" min="7" max="12" step="0.5" value="8"></label>
       <div class="fr-sl-padbox"><svg id="gable-svg" viewBox="0 0 220 130" preserveAspectRatio="xMidYMax meet" aria-label="Tent gable end to scale"><line x1="0" y1="124" x2="220" y2="124" stroke="#b9b2a4"/><polygon id="gable-poly" fill="rgba(192,57,43,.15)" stroke="#c0392b" stroke-width="2" points=""/></svg></div>
