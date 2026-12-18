@@ -322,3 +322,4 @@ a.ls-card * {
 .fr-sl-gablebody .fr-sl-padbox svg{width:100%;height:100%;display:block}
 .fr-sl-gablebody .fr-sl-padd input{writing-mode:vertical-lr;direction:rtl}
 .fr-sl-pad{width:320px}
+.fr-sl-padw-stage{margin-right:calc(44px + .6rem)}

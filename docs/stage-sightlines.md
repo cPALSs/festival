@@ -14,7 +14,7 @@ crumb_parent_url: /toolkit
 </div>
 <div class="fr-sl-pads">
   <div class="fr-sl-pad"><div class="fr-sl-padtitle">Stage</div>
-    <label class="fr-sl-padw">Width <b id="v-sw"></b><input id="sw" type="range" min="16" max="60" step="2" value="32"></label>
+    <label class="fr-sl-padw fr-sl-padw-stage">Width <b id="v-sw"></b><input id="sw" type="range" min="16" max="60" step="2" value="32"></label>
     <div class="fr-sl-padbody"><div class="fr-sl-padbox"><div class="fr-sl-rect fr-sl-rect-stage" id="rect-stage"></div></div>
     <label class="fr-sl-padd">Depth <b id="v-sd"></b><input id="sd" type="range" min="12" max="40" step="2" value="24" orient="vertical"></label></div></div>
   <div class="fr-sl-pad"><div class="fr-sl-padtitle">Tent gable end</div>
