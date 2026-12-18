@@ -445,3 +445,6 @@ a.ls-card * {
 .fr-sl-nb i{font-style:normal;font-weight:600}
 .fr-sl-gd .fr-sl-nb input{width:2.2em;padding:0;border:0;background:none;text-align:right;border-radius:0}
 .fr-sl-gd .fr-sl-nb input::-webkit-inner-spin-button,.fr-sl-gd .fr-sl-nb input::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}
+.fr-sl-nb{border:0;border-bottom:1px solid #c9bfa9;border-radius:0;background:none;padding:.1rem .1rem}
+.fr-sl-nb:hover{border-bottom-color:#a8332a}
+.fr-sl-nb:focus-within{border-bottom:2px solid #a8332a;background:none}
