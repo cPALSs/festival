@@ -448,3 +448,6 @@ a.ls-card * {
 .fr-sl-nb{border:0;border-bottom:1px solid #c9bfa9;border-radius:0;background:none;padding:.1rem .1rem}
 .fr-sl-nb:hover{border-bottom-color:#a8332a}
 .fr-sl-nb:focus-within{border-bottom:2px solid #a8332a;background:none}
+
+.fr-sl-gd.fr-sl-ge{left:.45rem;right:auto}
+.fr-sl-gd.fr-sl-gp{left:50%;right:auto;transform:translateX(-50%)}

@@ -79,10 +79,7 @@
   function drawGable() {
     var k = 3.6, base = 124, cx = 110, hw = P.tw / 2 * k, ev = base - P.ev * k, pk = base - P.pk * k;
     [['node-el', cx - hw, ev], ['node-pk', cx, pk]].forEach(function (n) { $(n[0]).setAttribute('cx', n[1]); $(n[0]).setAttribute('cy', n[2]); });
-    var tp = $('gt-pk'), te = $('gt-ev'), td = $('gt-sh');
-    tp.textContent = 'Peak ' + P.pk + ' ft';
-    te.textContent = 'Eave ' + P.ev + ' ft';
-    var di = $('sh-in'); if (document.activeElement !== di) di.value = P.sh;
+    [['ev-in', P.ev], ['pk-in', P.pk], ['sh-in', P.sh]].forEach(function (n) { var el = $(n[0]); if (document.activeElement !== el) el.value = n[1]; });
     var dh = P.sh * k, dw = P.sw * k; $('deck-rect').setAttribute('x', cx - dw / 2); $('deck-rect').setAttribute('width', dw); $('deck-rect').setAttribute('y', base - dh); $('deck-rect').setAttribute('height', dh);
     $('gable-poly').setAttribute('points', [[cx - hw, base], [cx - hw, ev], [cx, pk], [cx + hw, ev], [cx + hw, base]].map(function (q) { return q.join(','); }).join(' '));
   }
@@ -316,12 +313,12 @@
       });
     });
   })();
-  /* Deck height number box (upper right of the gable diagram). */
-  (function () {
-    var di = $('sh-in');
-    di.addEventListener('input', function () { if (di.value === '' || isNaN(+di.value)) return; $('sh').value = Math.max(0, Math.min(4, Math.round(+di.value * 2) / 2)); update(); });
-    di.addEventListener('blur', function () { di.value = $('sh').value; });
-  })();
+  /* Eave, peak and deck number boxes on the gable diagram. */
+  [['ev-in', 'eave', 7, 12], ['pk-in', 'peak', 10, 24], ['sh-in', 'sh', 0, 4]].forEach(function (c) {
+    var di = $(c[0]), tg = $(c[1]);
+    di.addEventListener('input', function () { if (di.value === '' || isNaN(+di.value)) return; tg.value = Math.max(c[2], Math.min(c[3], Math.round(+di.value * 2) / 2)); update(); });
+    di.addEventListener('blur', function () { update(); di.value = tg.value; });
+  });
   ['gap', 'sw', 'sd', 'sh', 'tw', 'tl', 'eave', 'peak'].forEach(function (i) { $(i).addEventListener('input', update); });
   var drag = null;
   cv.addEventListener('pointerdown', function (e) { drag = [e.clientX, e.clientY]; cv.setPointerCapture(e.pointerId); });
