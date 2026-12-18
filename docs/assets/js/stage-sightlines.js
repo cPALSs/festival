@@ -249,14 +249,17 @@
       document.querySelectorAll('#sl-views button').forEach(function (o) { o.classList.toggle('on', o === b); });
     });
   });
-  var tg = $('eye-tg');
-  tg.addEventListener('click', function (e) {
-    var b = e.target.closest('button'); if (!b) return;
-    $('eye').value = b.getAttribute('data-v');
-    [].forEach.call(tg.children, function (x) { var on = x === b; x.classList.toggle('on', on); x.setAttribute('aria-pressed', on); });
-    update();
-  });
-  ['gap', 'sw', 'sd', 'sh', 'tw', 'tl', 'eave', 'peak', 'pon', 'eye'].forEach(function (i) { $(i).addEventListener('input', update); });
+  function wireToggle(tgId, valId) {
+    var tg = $(tgId);
+    tg.addEventListener('click', function (e) {
+      var b = e.target.closest('button'); if (!b) return;
+      $(valId).value = b.getAttribute('data-v');
+      [].forEach.call(tg.children, function (x) { var on = x === b; x.classList.toggle('on', on); x.setAttribute('aria-pressed', on); });
+      update();
+    });
+  }
+  wireToggle('eye-tg', 'eye'); wireToggle('pon-tg', 'pon');
+  ['gap', 'sw', 'sd', 'sh', 'tw', 'tl', 'eave', 'peak'].forEach(function (i) { $(i).addEventListener('input', update); });
   var drag = null;
   cv.addEventListener('pointerdown', function (e) { drag = [e.clientX, e.clientY]; cv.setPointerCapture(e.pointerId); });
   cv.addEventListener('pointerup', function () { drag = null; });
