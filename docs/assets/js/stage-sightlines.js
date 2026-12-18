@@ -226,7 +226,7 @@
     ray = new THREE.Line(g, new THREE.LineBasicMaterial({ color: ok ? 0x3a9d5d : 0xc8493e })); S.add(ray);
     tgt.set(0, 4, P.g + P.tl / 2 - 6);
     $('k-n').textContent = st.n; $('k-all').textContent = st.all; $('k-some').textContent = st.some; $('k-none').textContent = st.none;
-    $('sl-out').innerHTML = '<b>Your chair:</b> sees ' + seen + ' of ' + perfs.length + ' performer spots (the line to the center performer’s head is green when clear, red when blocked).';
+    $('sl-out').textContent = 'Sees ' + seen + ' of ' + perfs.length + ' performer spots';
     view(curView);
   }
   function view(v) {
