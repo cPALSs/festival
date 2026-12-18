@@ -78,7 +78,7 @@
   /* Gable end to scale (3.6 px per foot): width, eave and peak. */
   function drawGable() {
     var k = 3.6, base = 124, cx = 110, hw = P.tw / 2 * k, ev = base - P.ev * k, pk = base - P.pk * k;
-    [['node-el', cx - hw, ev], ['node-er', cx + hw, ev], ['node-pk', cx, pk]].forEach(function (n) { $(n[0]).setAttribute('cx', n[1]); $(n[0]).setAttribute('cy', n[2]); });
+    [['node-el', cx - hw, ev], ['node-dk', cx + P.sw * k / 2, base - P.sh * k], ['node-pk', cx, pk]].forEach(function (n) { $(n[0]).setAttribute('cx', n[1]); $(n[0]).setAttribute('cy', n[2]); });
     var tp = $('gt-pk'), te = $('gt-ev'), td = $('gt-sh');
     tp.textContent = 'Peak ' + P.pk + ' ft';
     te.textContent = 'Eave ' + P.ev + ' ft';
@@ -309,7 +309,7 @@
         function move(ev) {
           var pt = svg.createSVGPoint(); pt.x = ev.clientX; pt.y = ev.clientY;
           var q = pt.matrixTransform(svg.getScreenCTM().inverse()), ft = (124 - q.y) / 3.6;
-          $(which === 'eave' ? 'eave' : 'peak').value = Math.round(ft * 2) / 2; update();
+          $(which === 'eave' ? 'eave' : which === 'deck' ? 'sh' : 'peak').value = Math.round(ft * 2) / 2; update();
         }
         function up() { n.removeEventListener('pointermove', move); n.removeEventListener('pointerup', up); n.removeEventListener('pointercancel', up); }
         n.addEventListener('pointermove', move); n.addEventListener('pointerup', up); n.addEventListener('pointercancel', up);
