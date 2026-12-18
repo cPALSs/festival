@@ -153,12 +153,12 @@
     var z0 = P.g, z1 = P.g + P.tl, hw = P.tw / 2, sx = P.sw / 2, m = dimSide, wide = Math.max(hw, sx);
     dim([-sx, 0.3, 1.5], [sx, 0.3, 1.5], P.sw + "'", 1.8);
     dim([m * (sx + 2), 0.3, 0], [m * (sx + 2), 0.3, -P.sd], P.sd + "'", 1.8);
-    if (P.sh > 0) dim([m * (sx + 1.5), 0, 0], [m * (sx + 1.5), P.sh, 0], P.sh + "'", 0);
+    if (P.sh > 0) dim([m * (sx + 1.5), 0, -P.sd], [m * (sx + 1.5), P.sh, -P.sd], P.sh + "'", 0);
     if (P.g > 0) dim([m * (wide + 3), 0.3, 0], [m * (wide + 3), 0.3, z0], P.g + "'", 1.8);
     dim([m * (hw + 1), 0.3, z0], [m * (hw + 1), 0.3, z1], P.tl + "'", 1.8);
     dim([-hw, 0.3, z1 + 3], [hw, 0.3, z1 + 3], P.tw + "'", 1.8);
     dim([m * hw, 0, z0], [m * hw, P.ev, z0], P.ev + "'", 0);
-    dim([0, 0, z0], [0, P.pk, z0], P.pk + "'", 0);
+    dim([0, 0, z1], [0, P.pk, z1], P.pk + "'", 0);
     var top = Math.max(P.sh, 0) + 2.5;
     [['A', -sx, -0], ['B', sx, 0], ['C', sx, -P.sd], ['D', -sx, -P.sd]].forEach(function (c) { var l = label(c[0], '#c0392b'); l.scale.set(12, 5.3, 1); l.position.set(c[1], top, c[2]); dimG.add(l); });
     [['E', -hw, z0], ['F', hw, z0], ['G', hw, z1], ['H', -hw, z1]].forEach(function (c) { var l = label(c[0], '#c0392b'); l.scale.set(12, 5.3, 1); l.position.set(c[1], 2.5, c[2]); dimG.add(l); });
