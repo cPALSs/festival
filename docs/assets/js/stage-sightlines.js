@@ -26,6 +26,8 @@
   var inst = new THREE.InstancedMesh(new THREE.BoxGeometry(1.2, 1.6, 1.2), new THREE.MeshLambertMaterial({ color: 0xffffff }), MAX_CHAIRS);
   inst.instanceColor = new THREE.InstancedBufferAttribute(new Float32Array(MAX_CHAIRS * 3), 3); S.add(inst);
   var heads = new THREE.InstancedMesh(new THREE.SphereGeometry(HR, 12, 10), new THREE.MeshLambertMaterial({ color: 0x444444 }), MAX_CHAIRS); S.add(heads);
+  /* Seated bodies under the heads: torso from the chair top (1.6 ft) to the shoulders (3.5 ft). Drawn only: every ray to a performer rises above shoulder height, so bodies never change who sees what. */
+  var bodies = new THREE.InstancedMesh(new THREE.BoxGeometry(1.3, 1.9, 0.7), new THREE.MeshLambertMaterial({ color: 0x5f6b7a }), MAX_CHAIRS); S.add(bodies);
   var mtx = new THREE.Matrix4(), col = new THREE.Color();
   var eyeM = new THREE.Mesh(new THREE.SphereGeometry(0.7, 16, 12), new THREE.MeshBasicMaterial({ color: 0x2b6cb0 })); S.add(eyeM);
   var ray = null;
@@ -150,11 +152,12 @@
       if (vis === perfs.length) all++; else if (vis === 0) none++; else some++;
       mtx.makeTranslation(c.x, 0.8, sz); inst.setMatrixAt(i, mtx);
       mtx.makeTranslation(c.x, HY, sz); heads.setMatrixAt(i, mtx);
+      mtx.makeTranslation(c.x, 2.55, sz); bodies.setMatrixAt(i, mtx);
       c.vis = vis;
       col.set(vis === perfs.length ? 0x3a9d5d : (vis === 0 ? 0xc8493e : 0xd9a43a)); inst.setColorAt(i, col);
     });
-    inst.count = chairs.length; heads.count = chairs.length;
-    inst.instanceMatrix.needsUpdate = true; inst.instanceColor.needsUpdate = true; heads.instanceMatrix.needsUpdate = true;
+    inst.count = chairs.length; heads.count = chairs.length; bodies.count = chairs.length;
+    inst.instanceMatrix.needsUpdate = true; inst.instanceColor.needsUpdate = true; heads.instanceMatrix.needsUpdate = true; bodies.instanceMatrix.needsUpdate = true;
     drawMap();
     return { all: all, some: some, none: none, n: chairs.length };
   }
