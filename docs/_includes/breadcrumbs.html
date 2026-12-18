@@ -1,3 +1,5 @@
+{%- assign fr_url_size = page.url | split: '/' | size -%}
+{%- if page.crumb_parent or fr_url_size > 2 -%}
 <nav class="fr-breadcrumb" aria-label="Breadcrumb">
   <ol>
     <li><a href="{{ '/' | relative_url }}">Home</a></li>
@@ -9,9 +11,7 @@
     {%- for part in url_parts -%}
       {%- if part != '' -%}
         {%- assign crumb_path = crumb_path | append: '/' | append: part -%}
-        {%- if forloop.last %}
-    <li aria-current="page">{{ page.title }}</li>
-        {%- else -%}
+        {%- unless forloop.last -%}
           {%- case part -%}
             {%- when 'lny' -%}{%- assign section_label = 'Lunar New Year' -%}{%- assign section_href = crumb_path | append: '/market-research' -%}
             {%- when 'autumn' -%}{%- assign section_label = 'Autumn Season' -%}{%- assign section_href = crumb_path | append: '/market-research' -%}
@@ -20,8 +20,9 @@
             {%- else -%}{%- assign section_label = part | replace: '-', ' ' | capitalize -%}{%- assign section_href = crumb_path -%}
           {%- endcase %}
     <li><a href="{{ section_href | relative_url }}">{{ section_label }}</a></li>
-        {%- endif -%}
+        {%- endunless -%}
       {%- endif -%}
     {%- endfor %}
   </ol>
 </nav>
+{%- endif -%}
