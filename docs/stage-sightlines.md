@@ -3,6 +3,7 @@ title: Stage and tent sightlines
 layout: default
 crumb_parent: Toolkit
 crumb_parent_url: /toolkit
+image: /assets/images/og-stage-sightlines.png
 ---
 
 <div class="fr-sl" markdown="0">
