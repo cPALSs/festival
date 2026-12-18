@@ -1,7 +1,6 @@
 ---
 title: Stage and tent sightlines
 layout: default
-description: A 3D planning tool for how far back an audience can see a stage, with the tent, the gap, the seating rows, and the heads of the people in front all in the picture.
 ---
 
 **How to use it.** Drag to rotate the view. Click a chair on the seat map, then press **Seat view** to stand in that chair at eye level and look at the stage. Switch *Performers on* to **ground in front of the stage** to test lion dance and anything else that happens at floor level.
