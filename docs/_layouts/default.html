@@ -21,7 +21,7 @@
       <h1 class="fr-hero-title">{{ site.title }}</h1>
       <p class="ls-lead fr-hero-lead">{{ site.tagline }}</p>
     </header>
-    {% else %}
+    {% elsif page.toolkit_grid %}
     {% include breadcrumbs.html %}
     {% endif %}
 
@@ -42,6 +42,7 @@
         </nav>
         <div class="ls-doc-main">
           <article class="ls-prose fr-prose">
+            {% if page.url != '/' and page.toolkit_grid != true %}{% include breadcrumbs.html %}{% endif %}
             {% if page.title and page.url != '/' and page.hide_title != true %}
             <h1 class="fr-page-title">{{ page.title }}</h1>
             {% endif %}
