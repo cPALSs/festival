@@ -113,7 +113,7 @@ Festival Organizer Resource is a **coordination library**, not an event owner. T
 - Separate **coalition capstone** economics from **network member** events (different P&L, same season story)
 - Debrief templates that include a **P4 check** (vendor/sponsor/partner)
 
-**Assets:** [stakeholder sustainability playbook](https://github.com/cPALSs/festival/blob/main/assets/autumn/playbooks/stakeholder-sustainability.md), [pilot debrief template](https://github.com/cPALSs/festival/blob/main/assets/autumn/playbooks/pilot-debrief-template.md), [case studies](https://github.com/cPALSs/festival/tree/main/assets/case-studies).
+**Assets:** [stakeholder sustainability playbook](https://github.com/cPALSs/festival/blob/main/assets/autumn/playbooks/stakeholder-sustainability.md), [pilot debrief template](https://github.com/cPALSs/festival/blob/main/assets/autumn/playbooks/pilot-debrief-template.md).
 
 ---
 

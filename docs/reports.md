@@ -17,4 +17,4 @@ Write-ups and data products for festival organizers — research, booking exampl
 | [LNY 2026 food curation backtest](https://github.com/cPALSs/festival/blob/main/assets/case-studies/lny-2026-food-curation-backtest.md) | Backtest of food-vendor curation against 2026 results. |
 | [Daisy Chain Fields 2026 food capacity](https://github.com/cPALSs/festival/blob/main/assets/case-studies/daisy-chain-fields-2026-food-capacity.md) | Capacity notes from a 2026 food-vendor site. |
 
-More case studies: [assets/case-studies](https://github.com/cPALSs/festival/tree/main/assets/case-studies) · Decision engines: [LNY](lny/weekend-booking-decision-engine) · [Autumn](autumn/weekend-booking-decision-engine)
+Decision engines: [LNY](lny/weekend-booking-decision-engine) · [Autumn](autumn/weekend-booking-decision-engine)
