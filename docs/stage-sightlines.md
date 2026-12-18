@@ -31,7 +31,7 @@ crumb_parent_url: /toolkit
       <input id="sw" type="range" min="16" max="60" step="2" value="32"><b id="v-sw"></b>
       <input id="sd" type="range" min="12" max="40" step="2" value="24"><b id="v-sd"></b>
       <input id="gap" type="range" min="0" max="40" step="1" value="20"><b id="v-gap"></b>
-      <input id="tl" type="range" min="20" max="100" step="2" value="60"><b id="v-tl"></b>
+      <input id="tl" type="range" min="20" max="120" step="2" value="60"><b id="v-tl"></b>
       <input id="eave" type="range" min="7" max="12" step="0.5" value="8"><b id="v-ev"></b>
       <input id="peak" type="range" min="10" max="24" step="0.5" value="13"><b id="v-pk"></b>
       <input id="sh" type="range" min="0" max="4" step="0.5" value="4"><b id="v-sh"></b>

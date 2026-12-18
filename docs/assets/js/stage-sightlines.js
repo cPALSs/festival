@@ -11,7 +11,7 @@
   S.add(new THREE.AmbientLight(0xffffff, 0.9));
   var dl = new THREE.DirectionalLight(0xffffff, 0.4); dl.position.set(40, 80, 60); S.add(dl);
 
-  var ROW_PITCH = 3, FIRST_ROW = 2, CHAIR_PITCH = 1.75, AISLE = 5, HR = 0.4, HY = 4.0, MAX_CHAIRS = 1400;
+  var ROW_PITCH = 3, FIRST_ROW = 2, CHAIR_PITCH = 1.75, AISLE = 5, HR = 0.4, HY = 4.0, MAX_CHAIRS = 1800;
   var ground = new THREE.Mesh(new THREE.PlaneGeometry(400, 400), new THREE.MeshBasicMaterial({ color: 0x8a8f98, transparent: true, opacity: 0.12, side: THREE.DoubleSide }));
   ground.rotation.x = -Math.PI / 2; S.add(ground);
   var grid = new THREE.GridHelper(320, 64, 0x888888, 0xaaaaaa); grid.material.transparent = true; grid.material.opacity = 0.25; S.add(grid);
