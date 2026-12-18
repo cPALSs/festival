@@ -152,8 +152,9 @@
   function buildDims() {
     clear(dimG);
     var z0 = P.g, z1 = P.g + P.tl, hw = P.tw / 2, sx = P.sw / 2, m = dimSide, wide = Math.max(hw, sx);
-    var swz = -P.sd - 7; /* beyond C and D, the back edge, in every view */
-    dim([-sx, P.sh + 0.3, swz], [sx, P.sh + 0.3, swz], P.sw + "'", 1.8);
+    /* beyond C and D, the back edge: raised and farther out in rear views (clears the deck), close to the stage on the ground in front views */
+    var swz = dimBack ? -P.sd - 2.5 : -P.sd - 7, swy = dimBack ? 0.3 : P.sh + 0.3;
+    dim([-sx, swy, swz], [sx, swy, swz], P.sw + "'", 1.8);
     dim([m * (wide + 6), 0.3, 0], [m * (wide + 6), 0.3, -P.sd], P.sd + "'", 1.8);
     var dm = dimBack ? -m : m; /* rear views: camera side; front views: the opposite back corner */
     if (P.sh > 0) dim([dm * (sx + 1.5), 0, -P.sd], [dm * (sx + 1.5), P.sh, -P.sd], P.sh + "'", 0);
