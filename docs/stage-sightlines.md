@@ -15,11 +15,19 @@ crumb_parent_url: /toolkit
   <button type="button" data-v="seat" title="Seat view (eye level)" aria-label="Seat view (eye level)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.6-6.5 10-6.5S22 12 22 12s-3.6 6.5-10 6.5S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg></button>
 </div></div>
 <div class="fr-sl-pads">
-<div class="fr-sl-c fr-sl-c-stage">
-  <div class="fr-sl-pad fr-sl-pad-stagebox"><div class="fr-sl-padtitle">Stage</div>
-    <label class="fr-sl-padw fr-sl-padw-stage">Width <b id="v-sw"></b><input id="sw" type="range" min="16" max="60" step="2" value="32"></label>
-    <div class="fr-sl-padbody"><div class="fr-sl-padbox"><div class="fr-sl-rect fr-sl-rect-stage" id="rect-stage"></div></div>
-    <label class="fr-sl-padd">Depth <b id="v-sd"></b><input id="sd" type="range" min="12" max="40" step="2" value="24" orient="vertical"></label></div></div>
+<div class="fr-sl-c fr-sl-c-plan">
+  <div class="fr-sl-pad fr-sl-plan"><div class="fr-sl-padtitle">Stage and tent, from above</div>
+    <label class="fr-sl-padw fr-sl-padw-stage">Stage width <b id="v-sw"></b><input id="sw" type="range" min="16" max="60" step="2" value="32"></label>
+    <div class="fr-sl-padbody">
+      <div class="fr-sl-padbox fr-sl-planbox"><div class="fr-sl-rect fr-sl-rect-stage" id="rect-stage"></div><div class="fr-sl-rect fr-sl-rect-tent" id="rect-tent"></div></div>
+      <div class="fr-sl-vcol">
+        <label class="fr-sl-padd">Depth <b id="v-sd"></b><input id="sd" type="range" min="12" max="40" step="2" value="24"></label>
+        <label class="fr-sl-padd">Gap <b id="v-gap"></b><input id="gap" type="range" min="0" max="40" step="1" value="20"></label>
+        <label class="fr-sl-padd">Length <b id="v-tl"></b><input id="tl" type="range" min="20" max="100" step="2" value="60"></label>
+      </div>
+    </div>
+    <label class="fr-sl-padw fr-sl-padw-stage">Tent width <b id="v-tw"></b><input id="tw" type="range" min="20" max="60" step="2" value="40"></label>
+  </div>
 </div>
 <div class="fr-sl-c fr-sl-c-deck">
   <div class="fr-sl-pad"><div class="fr-sl-padtitle">&nbsp;</div>
@@ -29,15 +37,6 @@ crumb_parent_url: /toolkit
 <div class="fr-sl-c fr-sl-c-map">
 <input type="hidden" id="row" value="9"><input type="hidden" id="chair" value="13">
 <div class="fr-sl-mapwrap"><div class="fr-sl-maphead">Pick your seat: <b id="v-row"></b>, <b id="v-chair"></b></div><canvas id="sl-map" class="fr-sl-map" aria-label="Seat map: click a chair to select it"></canvas><div class="fr-sl-mapnote">Top-down, stage at the top. Click any chair, then press Seat view.</div></div>
-</div>
-<div class="fr-sl-c fr-sl-c-gap">
-  <label class="fr-sl-gap fr-sl-padw-stage">Gap, stage to tent <b id="v-gap"></b><input id="gap" type="range" min="0" max="40" step="1" value="20"></label>
-</div>
-<div class="fr-sl-c fr-sl-c-tent">
-  <div class="fr-sl-pad fr-sl-pad-tentbox"><div class="fr-sl-padtitle">Tent</div>
-    <label class="fr-sl-padw fr-sl-padw-stage">Width <b id="v-tw"></b><input id="tw" type="range" min="20" max="60" step="2" value="40"></label>
-    <div class="fr-sl-padbody"><div class="fr-sl-padbox"><div class="fr-sl-rect fr-sl-rect-tent" id="rect-tent"></div></div>
-    <label class="fr-sl-padd">Length <b id="v-tl"></b><input id="tl" type="range" min="20" max="100" step="2" value="60" orient="vertical"></label></div></div>
 </div>
 <div class="fr-sl-c fr-sl-c-gable">
   <div class="fr-sl-pad"><div class="fr-sl-padtitle">Tent gable end</div>

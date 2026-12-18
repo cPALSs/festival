@@ -351,3 +351,13 @@ a.ls-card * {
 .fr-sl #sl-wrap .fr-sl-views{position:absolute;left:.6rem;bottom:.6rem;margin:0;gap:.4rem;flex-wrap:nowrap;z-index:2}
 .fr-sl-views button svg{width:20px;height:20px;display:block;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .fr-sl #sl-wrap .fr-sl-views button{padding:.4rem;line-height:0;background:rgba(255,255,255,.92)}
+
+.fr-sl-c-plan{grid-column:1;grid-row:1 / span 3}
+.fr-sl-c-deck{grid-column:2;grid-row:1}
+.fr-sl-c-gable{grid-column:2;grid-row:2}
+.fr-sl-planbox{height:400px !important;overflow:hidden}
+.fr-sl-planbox .fr-sl-rect{transition:none}
+.fr-sl-vcol{display:flex;flex-direction:column;justify-content:space-between;gap:.5rem;width:64px;height:400px}
+.fr-sl-vcol .fr-sl-padd{flex:1;width:auto;align-items:center;min-height:0}
+.fr-sl-vcol .fr-sl-padd input{flex:1;min-height:0;writing-mode:vertical-lr;direction:ltr;width:20px}
+.fr-sl-plan .fr-sl-padbody{margin:.25rem 0}
