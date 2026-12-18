@@ -42,14 +42,14 @@
     var s = new THREE.Sprite(new THREE.SpriteMaterial({ map: t, depthTest: false, transparent: true }));
     s.scale.set(8.5, 3.8, 1); s.renderOrder = 10; return s;
   }
-  function dim(a, b, txt, lift, dx) {
+  function dim(a, b, txt, lift, dx, dz) {
     var g = new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(a[0], a[1], a[2]), new THREE.Vector3(b[0], b[1], b[2])]);
     var l = new THREE.Line(g, dimMat); l.renderOrder = 9; dimG.add(l);
     [a, b].forEach(function (p) {
       var tk = new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(p[0] - 0.5, p[1] - 0.5, p[2]), new THREE.Vector3(p[0] + 0.5, p[1] + 0.5, p[2])]);
       dimG.add(new THREE.Line(tk, dimMat));
     });
-    var s = label(txt); s.position.set((a[0] + b[0]) / 2 + (dx || 0), (a[1] + b[1]) / 2 + (lift || 0), (a[2] + b[2]) / 2); dimG.add(s);
+    var s = label(txt); s.position.set((a[0] + b[0]) / 2 + (dx || 0), (a[1] + b[1]) / 2 + (lift || 0), (a[2] + b[2]) / 2 + (dz || 0)); dimG.add(s);
   }
   function clear(g) { while (g.children.length) g.remove(g.children[0]); }
 
@@ -160,11 +160,11 @@
     if (P.sh > 0) dim([dm * (sx + 1.5), 0, -P.sd], [dm * (sx + 1.5), P.sh, -P.sd], P.sh + "'", 0);
     if (P.g > 0) dim([m * (wide + 1.5), 0.3, 0], [m * (wide + 1.5), 0.3, z0], P.g + "'", 1.8, m * 5);
     dim([m * (wide + 1.5), 0.3, z0], [m * (wide + 1.5), 0.3, z1], P.tl + "'", 1.8, m * 5);
-    var twz = dimBack ? z0 - 5.5 : z1 + 5.5; /* rear views: beyond G and H; front views: between E and F */
-    dim([-hw, 0.3, twz], [hw, 0.3, twz], P.tw + "'", 1.8);
+    var twz = dimBack ? z0 - 2.5 : z1 + 2.5, out = dimBack ? -4 : 4; /* labels move outward from the line, the line stays put */ /* rear views: beyond G and H; front views: between E and F */
+    dim([-hw, 0.3, twz], [hw, 0.3, twz], P.tw + "'", 1.8, 0, out);
     /* Height lines stand just outside the tent end that the width label is on, so no number sits over seats. */
     var ez = dimBack ? z0 - 2.5 : z1 + 2.5;
-    dim([(dimBack ? m : -m) * hw, 0, twz], [(dimBack ? m : -m) * hw, P.ev, twz], P.ev + "'", 0);
+    dim([(dimBack ? m : -m) * hw, 0, twz], [(dimBack ? m : -m) * hw, P.ev, twz], P.ev + "'", 0, 0, out);
     dim([0, 0, ez], [0, P.pk, ez], P.pk + "'", 0);
     var top = Math.max(P.sh, 0) + 2.5;
     [['A', -sx, -0], ['B', sx, 0], ['C', sx, -P.sd], ['D', -sx, -P.sd]].forEach(function (c) { var l = label(c[0], '#c0392b'); l.scale.set(12, 5.3, 1); l.position.set(c[1], top, c[2]); dimG.add(l); });
