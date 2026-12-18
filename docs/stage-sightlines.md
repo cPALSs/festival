@@ -20,8 +20,8 @@ Before you pay for a tent, a stage, and 300 chairs, check who can see the show. 
   <label>Stage deck height: <b id="v-sh"></b><input id="sh" type="range" min="0" max="8" step="0.5" value="4"></label>
   <label>Tent width: <b id="v-tw"></b><input id="tw" type="range" min="20" max="60" step="2" value="40"></label>
   <label>Tent length: <b id="v-tl"></b><input id="tl" type="range" min="20" max="100" step="2" value="60"></label>
-  <label>Eave height: <b id="v-ev"></b><input id="eave" type="range" min="6" max="14" step="0.5" value="8"></label>
-  <label>Peak height: <b id="v-pk"></b><input id="peak" type="range" min="10" max="24" step="0.5" value="15"></label>
+  <label>Eave height: <b id="v-ev"></b><input id="eave" type="range" min="7" max="12" step="0.5" value="8"></label>
+  <label>Peak height: <b id="v-pk"></b><input id="peak" type="range" min="10" max="24" step="0.5" value="13"></label>
   <label>Performers on: <select id="pon"><option value="stage">The stage deck</option><option value="ground">Ground in front of the stage</option></select></label>
   <div class="fr-sl-field">Eye height <input type="hidden" id="eye" value="3.75"><span class="fr-sl-toggle" id="eye-tg" role="group" aria-label="Eye height"><button type="button" class="on" data-v="3.75" aria-pressed="true">Sitting</button><button type="button" data-v="5.5" aria-pressed="false">Standing</button></span></div>
 </div>
