@@ -139,8 +139,8 @@ Event liability (and liquor, if you pour) is usually required by the park and th
     <tr><td>You and I Media</td><td>Promo video</td><td>2026</td></tr>
     <tr><td><a href="https://www.shotarchives.com/">Shot Archives</a></td><td>Event video (highlight reel)</td><td>2024</td></tr>
     <tr><td><a href="https://avciphoto.com/">Avci Photography</a></td><td>Event photography</td><td>—</td></tr>
+    <tr><td><a href="https://circleyou360.com/">Circle U 360</a></td><td>360 and print photo booths, DJ, photo and video</td><td>—</td></tr>
     <tr><td><a href="https://loveiam.com/">LOVE I AM</a></td><td>Event photography and video</td><td>—</td></tr>
-    <tr><td>Circle U 360</td><td>360 and print photo booths, DJ, photo and video</td><td>—</td></tr>
   </tbody>
 </table>
 </div>
