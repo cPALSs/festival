@@ -44,8 +44,7 @@ crumb_parent_url: /toolkit
     <div class="fr-sl-padbody fr-sl-gablebody">
       <label class="fr-sl-padd">Eave <b id="v-ev"></b><input id="eave" type="range" min="7" max="12" step="0.5" value="8"></label>
       <div class="fr-sl-gcol">
-        <div class="fr-sl-padbox"><svg id="gable-svg" viewBox="0 0 220 130" preserveAspectRatio="xMidYMax meet" aria-label="Tent gable end to scale"><line x1="0" y1="124" x2="220" y2="124" stroke="#b9b2a4"/><polygon id="gable-poly" fill="rgba(192,57,43,.15)" stroke="#c0392b" stroke-width="2" points=""/></svg></div>
-        <div class="fr-sl-padbox fr-sl-deckbox"><svg id="deck-svg" viewBox="0 0 220 24" preserveAspectRatio="xMidYMax meet" aria-label="Stage deck height to scale"><line x1="0" y1="20" x2="220" y2="20" stroke="#b9b2a4"/><rect id="deck-rect" x="55" y="20" width="110" height="0" fill="#7a63c7" stroke="#5b46a8" stroke-width="1.5"/></svg></div>
+        <div class="fr-sl-padbox"><svg id="gable-svg" viewBox="0 0 220 130" preserveAspectRatio="xMidYMax meet" aria-label="Tent gable end to scale"><line x1="0" y1="124" x2="220" y2="124" stroke="#b9b2a4"/><polygon id="gable-poly" fill="rgba(192,57,43,.15)" stroke="#c0392b" stroke-width="2" points=""/><rect id="deck-rect" x="55" y="124" width="110" height="0" fill="#7a63c7" fill-opacity=".9" stroke="#5b46a8" stroke-width="1.5"/></svg></div>
         <label class="fr-sl-padw"><span>Stage deck height</span> <b id="v-sh"></b><input id="sh" type="range" min="0" max="4" step="0.5" value="4"></label>
       </div>
       <label class="fr-sl-padd">Peak <b id="v-pk"></b><input id="peak" type="range" min="10" max="24" step="0.5" value="13"></label>
