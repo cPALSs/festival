@@ -147,11 +147,13 @@
     inst.instanceMatrix.needsUpdate = true; inst.instanceColor.needsUpdate = true; heads.instanceMatrix.needsUpdate = true;
     return { all: all, some: some, none: none, n: chairs.length };
   }
+  var dimBack = false; /* camera is behind the stage */
   var dimSide = -1; /* which side (x sign) the camera is on; dimension numbers sit on that outer side */
   function buildDims() {
     clear(dimG);
     var z0 = P.g, z1 = P.g + P.tl, hw = P.tw / 2, sx = P.sw / 2, m = dimSide, wide = Math.max(hw, sx);
-    dim([-sx, 0.3, 1.5], [sx, 0.3, 1.5], P.sw + "'", 1.8);
+    var swz = dimBack ? -P.sd - 1.5 : 1.5;
+    dim([-sx, 0.3, swz], [sx, 0.3, swz], P.sw + "'", 1.8);
     dim([m * (sx + 2), 0.3, 0], [m * (sx + 2), 0.3, -P.sd], P.sd + "'", 1.8);
     if (P.sh > 0) dim([m * (sx + 1.5), 0, -P.sd], [m * (sx + 1.5), P.sh, -P.sd], P.sh + "'", 0);
     if (P.g > 0) dim([m * (wide + 3), 0.3, 0], [m * (wide + 3), 0.3, z0], P.g + "'", 1.8);
@@ -197,7 +199,7 @@
     else if (v === 'side') { cam.up.set(0, 1, 0); cam.position.set(80 + P.tl * 1.2, 14, mid); cam.lookAt(0, 8, mid); }
     else if (seat) { cam.up.set(0, 1, 0); cam.position.set(P.x, P.e, P.g + P.d); var tx = P.x + Math.sin(lyaw) * 50, tz = P.g + P.d - Math.cos(lyaw) * 50; cam.lookAt(tx, P.e + Math.tan(lpitch) * 50, tz); }
     else { cam.up.set(0, 1, 0); cam.position.set(tgt.x + dist * Math.cos(el) * Math.sin(az), tgt.y + dist * Math.sin(el), tgt.z + dist * Math.cos(el) * Math.cos(az)); cam.lookAt(tgt); }
-    if (!seat && Math.abs(cam.position.x) > 1) { var ns = cam.position.x >= 0 ? 1 : -1; if (ns !== dimSide) { dimSide = ns; buildDims(); } }
+    if (!seat) { var ns = Math.abs(cam.position.x) > 1 ? (cam.position.x >= 0 ? 1 : -1) : dimSide, nb = cam.position.z < 0; if (ns !== dimSide || nb !== dimBack) { dimSide = ns; dimBack = nb; buildDims(); } }
   }
   [].forEach.call(document.querySelectorAll('#sl-views button'), function (b) {
     b.addEventListener('click', function () {
