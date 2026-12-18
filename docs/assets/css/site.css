@@ -370,3 +370,6 @@ a.ls-card * {
 .fr-sl-key .fr-sl-k b{margin-left:auto;padding-left:1rem;font-weight:600}
 .fr-sl-key .fr-sl-keyhead{display:block;width:auto;height:auto;margin:0 0 .1rem;border-radius:0;font-weight:600;white-space:nowrap}
 .fr-sl-key .fr-sl-keyhead b{margin:0;padding:0}
+.fr-sl-pad-opts{margin-top:1rem;display:flex;flex-direction:column;gap:.9rem}
+.fr-sl-pad-opts .fr-sl-out{margin:0;font-size:.9rem}
+.fr-sl-c-gable .fr-sl-field{margin-top:0}
