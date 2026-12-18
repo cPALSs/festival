@@ -254,7 +254,7 @@
   function update() {
     read(); var st = build(); buildDims(); buildPerfs();
     
-    var vx = P.x, vy = (P.real && standing[P.r * perRow + P.ci]) ? 5.5 : P.e, vz = P.g + P.d; eyeM.position.set(vx, vy, vz);
+    var vx = P.x, vy = (P.real && standing[P.r * perRow + P.ci]) ? 5.5 : P.e, vz = P.g + P.d; P.eyeNow = vy; eyeM.position.set(vx, vy, vz);
     if (ray) S.remove(ray);
     var seen = 0; perfs.forEach(function (p) { if (sees(vx, vy, vz, p, P.r)) seen++; });
     var fc = perfs[Math.floor(perfs.length / 2)];
@@ -275,7 +275,7 @@
     var mid = P.g / 2 + P.tl / 2 - P.sd / 2;
     if (v === 'top') { cam.position.set(0, 90 + P.tl * 1.4, mid); cam.up.set(0, 0, -1); cam.lookAt(0, 0, mid); }
     else if (v === 'side') { cam.up.set(0, 1, 0); cam.position.set(80 + P.tl * 1.2, 14, mid); cam.lookAt(0, 8, mid); }
-    else if (seat) { cam.up.set(0, 1, 0); cam.position.set(P.x, P.e, P.g + P.d); var tx = P.x + Math.sin(lyaw) * 50, tz = P.g + P.d - Math.cos(lyaw) * 50; cam.lookAt(tx, P.e + Math.tan(lpitch) * 50, tz); }
+    else if (seat) { cam.up.set(0, 1, 0); var ey = P.eyeNow || P.e; cam.position.set(P.x, ey, P.g + P.d); var tx = P.x + Math.sin(lyaw) * 50, tz = P.g + P.d - Math.cos(lyaw) * 50; cam.lookAt(tx, ey + Math.tan(lpitch) * 50, tz); }
     else { cam.up.set(0, 1, 0); cam.position.set(tgt.x + dist * Math.cos(el) * Math.sin(az), tgt.y + dist * Math.sin(el), tgt.z + dist * Math.cos(el) * Math.cos(az)); cam.lookAt(tgt); }
     if (!seat) { var ns = Math.abs(cam.position.x) > 1 ? (cam.position.x >= 0 ? 1 : -1) : dimSide, nb = cam.position.z < 0; if (ns !== dimSide || nb !== dimBack) { dimSide = ns; dimBack = nb; buildDims(); } }
   }
