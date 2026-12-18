@@ -419,3 +419,7 @@ a.ls-card * {
 
 .fr-sl-node{fill:#fff;stroke:#c0392b;stroke-width:2;cursor:ns-resize}
 .fr-sl-node:hover{fill:#f7d9d5}
+
+.fr-sl-gt{font-size:10px;font-weight:600;pointer-events:none}
+.fr-sl-gt-t{fill:#a8332a}
+.fr-sl-gt-d{fill:#fff}
