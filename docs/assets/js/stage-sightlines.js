@@ -160,10 +160,10 @@
     if (P.sh > 0) dim([dm * (sx + 1.5), 0, -P.sd], [dm * (sx + 1.5), P.sh, -P.sd], P.sh + "'", 0);
     if (P.g > 0) dim([m * (wide + 1.5), 0.3, 0], [m * (wide + 1.5), 0.3, z0], P.g + "'", 1.8, m * 5);
     dim([m * (wide + 1.5), 0.3, z0], [m * (wide + 1.5), 0.3, z1], P.tl + "'", 1.8, m * 5);
-    var twz = dimBack ? z0 - 2.5 : z1 + 2.5, out = dimBack ? -4 : 4; /* labels move outward from the line, the line stays put */ /* rear views: beyond G and H; front views: between E and F */
+    var twz = dimBack ? z0 - 1.5 : z1 + 1.5, out = dimBack ? -4 : 4; /* labels move outward from the line, the line stays put */ /* rear views: beyond G and H; front views: between E and F */
     dim([-hw, 0.3, twz], [hw, 0.3, twz], P.tw + "'", 1.8, 0, out);
     /* Height lines stand just outside the tent end that the width label is on, so no number sits over seats. */
-    var ez = dimBack ? z0 - 2.5 : z1 + 2.5;
+    var ez = twz;
     dim([(dimBack ? m : -m) * hw, 0, twz], [(dimBack ? m : -m) * hw, P.ev, twz], P.ev + "'", 0, 0, out);
     dim([0, 0, ez], [0, P.pk, ez], P.pk + "'", 0);
     var top = Math.max(P.sh, 0) + 2.5;
