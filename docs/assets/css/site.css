@@ -474,6 +474,6 @@ a.ls-card * {
 .fr-toolkit-head .fr-page-title{margin-top:var(--ls-space-3xs);margin-bottom:0}
 .fr-toolkit-head .ls-lead{margin-top:var(--ls-space-2xs)}
 .fr-prose > .fr-page-title + :not(h2):not(h3){margin-block-start:var(--ls-space-2xs)}
-.fr-sl-opts .fr-sl-field{text-shadow:0 0 1.5px rgba(255,255,255,.95),0 0 1.5px rgba(255,255,255,.95)}
+.fr-sl-opts .fr-sl-field{text-shadow:-1px -1px 0 #fff,1px -1px 0 #fff,-1px 1px 0 #fff,1px 1px 0 #fff,0 -1px 0 #fff,0 1px 0 #fff,-1px 0 0 #fff,1px 0 0 #fff}
 
 .fr-toolkit-all{margin:var(--ls-space-sm) 0 0;text-align:center;font-weight:600}
