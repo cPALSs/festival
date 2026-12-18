@@ -158,7 +158,7 @@
     if (P.sh > 0) dim([m * (sx + 1.5), 0, -P.sd], [m * (sx + 1.5), P.sh, -P.sd], P.sh + "'", 0);
     if (P.g > 0) dim([m * (wide + 3), 0.3, 0], [m * (wide + 3), 0.3, z0], P.g + "'", 1.8);
     dim([m * (hw + 1), 0.3, z0], [m * (hw + 1), 0.3, z1], P.tl + "'", 1.8);
-    dim([-hw, 0.3, z1 + 3], [hw, 0.3, z1 + 3], P.tw + "'", 1.8);
+    dim([-hw, 0.3, z0 - 2.5], [hw, 0.3, z0 - 2.5], P.tw + "'", 1.8);
     dim([m * hw, 0, z0], [m * hw, P.ev, z0], P.ev + "'", 0);
     dim([0, 0, z1], [0, P.pk, z1], P.pk + "'", 0);
     var top = Math.max(P.sh, 0) + 2.5;
