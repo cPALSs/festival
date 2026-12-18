@@ -77,7 +77,7 @@
     P = {
       g: +$('gap').value, sw: +$('sw').value, sd: +$('sd').value, sh: +$('sh').value,
       tw: +$('tw').value, tl: +$('tl').value, ev: +$('eave').value, ori: 'gable', pon: $('pon').value,
-      h: +$('ph').value, e: +$('eye').value
+      h: 5.5, e: +$('eye').value
     };
     P.pk = Math.max(+$('peak').value, P.ev + 1);
     layout();
@@ -89,7 +89,7 @@
     P.x = RXs[P.ci]; P.d = FIRST_ROW + P.r * ROW_PITCH;
     $('v-gap').textContent = P.g + ' ft'; $('v-sw').textContent = P.sw + ' ft'; $('v-sd').textContent = P.sd + ' ft';
     $('v-sh').textContent = P.sh + ' ft'; $('v-tw').textContent = P.tw + ' ft'; $('v-tl').textContent = P.tl + ' ft';
-    $('v-ev').textContent = P.ev + ' ft'; $('v-pk').textContent = P.pk + ' ft'; $('v-ph').textContent = P.h + ' ft';
+    $('v-ev').textContent = P.ev + ' ft'; $('v-pk').textContent = P.pk + ' ft';
     $('v-row').textContent = 'row ' + (P.r + 1) + ' of ' + rows; $('v-chair').textContent = 'chair ' + (P.ci + 1) + ' of ' + perRow;
   }
   function openH(x) {
@@ -220,7 +220,7 @@
     [].forEach.call(tg.children, function (x) { var on = x === b; x.classList.toggle('on', on); x.setAttribute('aria-pressed', on); });
     update();
   });
-  ['gap', 'sw', 'sd', 'sh', 'tw', 'tl', 'eave', 'peak', 'pon', 'ph', 'eye', 'row', 'chair'].forEach(function (i) { $(i).addEventListener('input', update); });
+  ['gap', 'sw', 'sd', 'sh', 'tw', 'tl', 'eave', 'peak', 'pon', 'eye', 'row', 'chair'].forEach(function (i) { $(i).addEventListener('input', update); });
   var drag = null;
   cv.addEventListener('pointerdown', function (e) { drag = [e.clientX, e.clientY]; cv.setPointerCapture(e.pointerId); });
   cv.addEventListener('pointerup', function () { drag = null; });
