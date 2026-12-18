@@ -167,7 +167,7 @@
     /* eave pole: always at the tent's rear end; Rear left G, Rear right H, Front left H, Front right G */
     var exx = (dimBack ? m : -m) * hw, ezz = z1 + 1.5;
     dim([exx, 0, ezz], [exx, P.ev, ezz], P.ev + "'", 0, 0, 4);
-    dim([0, 0, ez], [0, P.pk, ez], P.pk + "'", 0);
+    dim([0, 0, z1 + 1.5], [0, P.pk, z1 + 1.5], P.pk + "'", 0); /* peak: between G and H in every view */
     var top = Math.max(P.sh, 0) + 2.5;
     [['A', -sx, -0], ['B', sx, 0], ['C', sx, -P.sd], ['D', -sx, -P.sd]].forEach(function (c) { var l = label(c[0], '#c0392b'); l.scale.set(12, 5.3, 1); l.position.set(c[1], top, c[2]); dimG.add(l); });
     [['E', -hw, z0], ['F', hw, z0], ['G', hw, z1], ['H', -hw, z1]].forEach(function (c) { var l = label(c[0], '#c0392b'); l.scale.set(12, 5.3, 1); l.position.set(c[1], 2.5, c[2]); dimG.add(l); });
