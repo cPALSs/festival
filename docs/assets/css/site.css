@@ -423,3 +423,4 @@ a.ls-card * {
 .fr-sl-gt{font-size:10px;font-weight:600;pointer-events:none}
 .fr-sl-gt-t{fill:#a8332a}
 .fr-sl-gt-d{fill:#fff}
+.fr-sl-mv{top:calc(50% + 12px)}
