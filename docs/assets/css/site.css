@@ -302,3 +302,17 @@ a.ls-card * {
 .fr-sl-maphead{font-size:.9rem;margin-bottom:.35rem}
 .fr-sl-map{display:block;max-width:100%;cursor:pointer;border:1px solid var(--line,#d9d3c7);border-radius:8px;background:#fff}
 .fr-sl-mapnote{font-size:.8rem;opacity:.7;margin-top:.25rem}
+
+.fr-sl-pads{display:flex;flex-wrap:wrap;gap:1.25rem 2rem;margin:.75rem 0}
+.fr-sl-pad{display:flex;flex-direction:column;gap:.35rem;width:260px}
+.fr-sl-padtitle{font-weight:600;font-size:.9rem}
+.fr-sl-pad label{display:flex;flex-direction:column;gap:.15rem;font-size:.85rem}
+.fr-sl-pad label b{font-weight:600}
+.fr-sl-padw input{width:100%}
+.fr-sl-padbody{display:flex;gap:.6rem;align-items:stretch}
+.fr-sl-padbox{position:relative;flex:1;height:190px;border:1px dashed var(--line,#d9d3c7);border-radius:6px;background:#fff}
+.fr-sl-rect{position:absolute;left:50%;top:0;transform:translateX(-50%);border-radius:3px;min-width:6px;min-height:6px}
+.fr-sl-rect-stage{background:#7a63c9}
+.fr-sl-rect-tent{background:rgba(192,57,43,.15);border:2px solid #c0392b}
+.fr-sl-padd{align-items:center;width:44px}
+.fr-sl-padd input{writing-mode:vertical-lr;direction:ltr;width:20px;flex:1;min-height:0}
