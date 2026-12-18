@@ -455,3 +455,4 @@ a.ls-card * {
 .fr-sl-howto{margin:.9rem 0 0;font-size:.85rem;line-height:1.45;color:var(--ink-2,#5a5448)}
 
 .fr-prose .fr-breadcrumb{max-width:none;margin:0 0 var(--ls-space-xs);padding:0}
+.ls-doc-layout .ls-doc-toc{padding-top:calc(.875rem * 1.6 + var(--ls-space-xs) + .5rem)}
