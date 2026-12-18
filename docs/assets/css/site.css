@@ -438,3 +438,10 @@ a.ls-card * {
 .fr-sl-gd input{width:2.8em;flex:none}
 .fr-sl-gd input::-webkit-inner-spin-button{opacity:0}
 .fr-sl-gd input:hover::-webkit-inner-spin-button,.fr-sl-gd input:focus::-webkit-inner-spin-button{opacity:1}
+
+.fr-sl-nb{display:inline-flex;align-items:center;gap:.15rem;padding:.1rem .4rem;border:1px solid #e3ddd0;border-radius:4px;background:rgba(0,0,0,.035)}
+.fr-sl-nb:hover{border-color:#cfc6b4}
+.fr-sl-nb:focus-within{border-color:#a8332a;background:#fff}
+.fr-sl-nb i{font-style:normal;font-weight:600}
+.fr-sl-gd .fr-sl-nb input{width:2.2em;padding:0;border:0;background:none;text-align:right;border-radius:0}
+.fr-sl-gd .fr-sl-nb input::-webkit-inner-spin-button,.fr-sl-gd .fr-sl-nb input::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}
