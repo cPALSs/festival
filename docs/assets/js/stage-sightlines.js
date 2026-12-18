@@ -89,7 +89,7 @@
     P = {
       g: +$('gap').value, sw: +$('sw').value, sd: +$('sd').value, sh: +$('sh').value,
       tw: +$('tw').value, tl: +$('tl').value, ev: +$('eave').value, ori: 'gable', pon: $('pon').value,
-      h: 5.5, e: +$('eye').value
+      h: 5.5, real: $('eye').value === 'real', e: $('eye').value === 'real' ? 3.75 : +$('eye').value
     };
     P.pk = Math.max(+$('peak').value, P.ev + 1);
     layout();
@@ -119,18 +119,46 @@
     var t = (vz - P.g) / (vz - p.z), ix = vx + t * (p.x - vx), iy = vy + t * (hy - vy);
     return iy <= openH(ix);
   }
+  /* What a person blocks: a seated head, or a standing head, shoulders and chest (spheres: height, radius). */
+  var SPH_SIT = [[HY, HR]], SPH_STAND = [[5.75, 0.4], [5.0, 0.6], [4.2, 0.6]], standing = [];
   function headHit(vx, vy, vz, p, rowLimit) {
     var hy = p.base + P.h, dx = p.x - vx, dy = hy - vy, dz = p.z - vz, L2 = dx * dx + dy * dy + dz * dz;
-    for (var i = 0; i < chairs.length; i++) {
-      var c = chairs[i]; if (c.r >= rowLimit) continue;
-      var hz = P.g + FIRST_ROW + c.r * ROW_PITCH; if (hz > vz || hz < p.z) continue;
-      var px = c.x - vx, py = HY - vy, pz = hz - vz, t = (px * dx + py * dy + pz * dz) / L2; if (t < 0 || t > 1) continue;
-      var qx = px - t * dx, qy = py - t * dy, qz = pz - t * dz;
-      if (qx * qx + qy * qy + qz * qz < HR * HR) return true;
+    var wide = 0.6 * Math.sqrt(1 + (dx * dx + dy * dy) / Math.max(dz * dz, 1e-6));
+    for (var rr = 0; rr < rowLimit && rr < rows; rr++) {
+      var hz = P.g + FIRST_ROW + rr * ROW_PITCH; if (hz > vz || hz < p.z) continue;
+      var xr = vx + (hz - vz) / dz * dx, lo = 0, hi = RXs.length;
+      while (lo < hi) { var mid = (lo + hi) >> 1; if (RXs[mid] < xr - wide) lo = mid + 1; else hi = mid; }
+      for (var k = lo; k < perRow && RXs[k] <= xr + wide; k++) {
+        var ci = rr * perRow + k; if (ci >= chairs.length) break;
+        var sp = (P.real && standing[ci]) ? SPH_STAND : SPH_SIT;
+        for (var q = 0; q < sp.length; q++) {
+          var px = RXs[k] - vx, py = sp[q][0] - vy, pz = hz - vz, t = (px * dx + py * dy + pz * dz) / L2; if (t < 0 || t > 1) continue;
+          var qx = px - t * dx, qy = py - t * dy, qz = pz - t * dz;
+          if (qx * qx + qy * qy + qz * qz < sp[q][1] * sp[q][1]) return true;
+        }
+      }
     }
     return false;
   }
   function sees(vx, vy, vz, p, rowLimit) { return tentOK(vx, vy, vz, p) && !(rowLimit > 0 && headHit(vx, vy, vz, p, rowLimit)); }
+  function visCount(c, vy, z0) { var sz = z0 + FIRST_ROW + c.r * ROW_PITCH, n = 0; perfs.forEach(function (p) { if (sees(c.x, vy, sz, p, c.r)) n++; }); return n; }
+  /* Realistic mode: front to back, a seated person who sees fewer than half the performer spots stands, if standing helps. Standing people then block the rows behind, so repeat until nobody else changes. */
+  function solveStanding(z0) {
+    var n = 0, i, pass, changed, half = perfs.length / 2;
+    standing = []; for (i = 0; i < chairs.length; i++) standing.push(false);
+    if (!P.real) return 0;
+    for (pass = 0; pass < 12; pass++) {
+      changed = false;
+      for (i = 0; i < chairs.length; i++) {
+        if (standing[i]) continue;
+        var v = visCount(chairs[i], 3.75, z0);
+        if (v >= half) continue;
+        if (visCount(chairs[i], 5.5, z0) > v) { standing[i] = true; changed = true; n++; }
+      }
+      if (!changed) break;
+    }
+    return n;
+  }
 
   function build() {
     clear(tentG);
@@ -150,21 +178,21 @@
       line([[-hw, 0, z0], [-hw, 0, z1]]); line([[hw, 0, z0], [hw, 0, z1]]);
       [-1, 1].forEach(function (s) { tri([s * hw, P.ev, z0, 0, P.pk, z0, 0, P.pk, z1, s * hw, P.ev, z0, 0, P.pk, z1, s * hw, P.ev, z1]); });
     }
-    var all = 0, some = 0, none = 0;
+    var all = 0, some = 0, none = 0, stood = solveStanding(z0);
     chairs.forEach(function (c, i) {
-      var sz = z0 + FIRST_ROW + c.r * ROW_PITCH, vis = 0;
-      perfs.forEach(function (p) { if (sees(c.x, P.e, sz, p, c.r)) vis++; });
+      var sz = z0 + FIRST_ROW + c.r * ROW_PITCH, vis = visCount(c, (P.real && standing[i]) ? 5.5 : P.e, z0), up = P.real && standing[i];
       if (vis === perfs.length) all++; else if (vis === 0) none++; else some++;
       mtx.makeTranslation(c.x, 0.8, sz); inst.setMatrixAt(i, mtx);
-      mtx.makeTranslation(c.x, HY, sz); heads.setMatrixAt(i, mtx);
-      mtx.makeTranslation(c.x, 2.55, sz); bodies.setMatrixAt(i, mtx);
-      c.vis = vis;
+      mtx.makeTranslation(c.x, up ? 5.75 : HY, sz); heads.setMatrixAt(i, mtx);
+      if (up) { mtx.makeScale(1, 3.4 / 1.9, 1); mtx.setPosition(c.x, 3.3, sz); } else mtx.makeTranslation(c.x, 2.55, sz);
+      bodies.setMatrixAt(i, mtx);
+      c.vis = vis; c.up = !!up;
       col.set(vis === perfs.length ? 0x3a9d5d : (vis === 0 ? 0xc8493e : 0xd9a43a)); inst.setColorAt(i, col);
     });
     inst.count = chairs.length; heads.count = chairs.length; bodies.count = chairs.length;
     inst.instanceMatrix.needsUpdate = true; inst.instanceColor.needsUpdate = true; heads.instanceMatrix.needsUpdate = true; bodies.instanceMatrix.needsUpdate = true;
     drawMap();
-    return { all: all, some: some, none: none, n: chairs.length };
+    return { all: all, some: some, none: none, n: chairs.length, stood: stood };
   }
 
   /* Top-down seat map: stage at the top, same left/right as the audience looking at the stage. Click a chair to pick it. */
@@ -181,6 +209,7 @@
       var x = w / 2 + c.x * k - cw / 2, y = top + c.r * rowH, picked = c.r === sel[0] && (i % perRow) === sel[1];
       mapCtx.fillStyle = c.vis === perfs.length ? '#3a9d5d' : (c.vis === 0 ? '#c8493e' : '#d9a43a');
       mapCtx.fillRect(x, y, cw, rowH - 3);
+      if (c.up) { mapCtx.fillStyle = '#fff'; mapCtx.beginPath(); mapCtx.arc(x + cw / 2, y + (rowH - 3) / 2, Math.max(1.2, Math.min(cw, rowH - 3) * 0.22), 0, 6.283); mapCtx.fill(); }
       if (picked) { mapCtx.strokeStyle = '#111'; mapCtx.lineWidth = 2; mapCtx.strokeRect(x - 1, y - 1, cw + 2, rowH - 1); }
     });
   }
@@ -225,7 +254,7 @@
   function update() {
     read(); var st = build(); buildDims(); buildPerfs();
     
-    var vx = P.x, vy = P.e, vz = P.g + P.d; eyeM.position.set(vx, vy, vz);
+    var vx = P.x, vy = (P.real && standing[P.r * perRow + P.ci]) ? 5.5 : P.e, vz = P.g + P.d; eyeM.position.set(vx, vy, vz);
     if (ray) S.remove(ray);
     var seen = 0; perfs.forEach(function (p) { if (sees(vx, vy, vz, p, P.r)) seen++; });
     var fc = perfs[Math.floor(perfs.length / 2)];
@@ -235,6 +264,7 @@
     tgt.set(0, 4, P.g + P.tl / 2 - 6);
     $('k-n').textContent = st.n; $('k-all').textContent = st.all; $('k-some').textContent = st.some; $('k-none').textContent = st.none;
     $('sl-out').textContent = 'Sees ' + seen + ' of ' + perfs.length + ' performer spots';
+    var sg = $('sl-stand'); if (sg) { sg.hidden = !P.real; sg.textContent = st.stood + ' of ' + st.n + ' people stand up' + (standing[P.r * perRow + P.ci] ? ' (including you)' : ''); }
     view(curView);
   }
   function view(v) {
