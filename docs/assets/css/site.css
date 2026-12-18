@@ -429,3 +429,12 @@ a.ls-card * {
 
 .fr-sl-gd{left:auto;top:auto;right:0;bottom:0}
 .fr-sl-node-d{stroke:#5b46a8}
+
+.fr-sl-gd{position:absolute;right:.45rem;top:.3rem;left:auto;bottom:auto;display:flex;align-items:center;gap:.25rem;font-size:.72rem;font-weight:600;color:#a8332a;pointer-events:auto}
+.fr-sl-gd input{width:3.1em;font:inherit;color:inherit;text-align:center;padding:.1rem .2rem;border:1px solid #e3ddd0;border-radius:4px;background:rgba(0,0,0,.035);-moz-appearance:textfield}
+.fr-sl-gd input:hover{border-color:#cfc6b4}
+.fr-sl-gd input:focus{outline:none;border-color:#a8332a;background:#fff}
+.fr-sl-pad label.fr-sl-gd{flex-direction:row;flex-wrap:nowrap;white-space:nowrap;width:auto}
+.fr-sl-gd input{width:2.8em;flex:none}
+.fr-sl-gd input::-webkit-inner-spin-button{opacity:0}
+.fr-sl-gd input:hover::-webkit-inner-spin-button,.fr-sl-gd input:focus::-webkit-inner-spin-button{opacity:1}

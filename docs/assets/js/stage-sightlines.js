@@ -82,7 +82,7 @@
     var tp = $('gt-pk'), te = $('gt-ev'), td = $('gt-sh');
     tp.textContent = 'Peak ' + P.pk + ' ft';
     te.textContent = 'Eave ' + P.ev + ' ft';
-    td.textContent = 'Deck ' + P.sh + ' ft';
+    var di = $('sh-in'); if (document.activeElement !== di) di.value = P.sh;
     var dh = P.sh * k, dw = P.sw * k; $('deck-rect').setAttribute('x', cx - dw / 2); $('deck-rect').setAttribute('width', dw); $('deck-rect').setAttribute('y', base - dh); $('deck-rect').setAttribute('height', dh);
     $('gable-poly').setAttribute('points', [[cx - hw, base], [cx - hw, ev], [cx, pk], [cx + hw, ev], [cx + hw, base]].map(function (q) { return q.join(','); }).join(' '));
   }
@@ -315,6 +315,12 @@
         n.addEventListener('pointermove', move); n.addEventListener('pointerup', up); n.addEventListener('pointercancel', up);
       });
     });
+  })();
+  /* Deck height number box (upper right of the gable diagram). */
+  (function () {
+    var di = $('sh-in');
+    di.addEventListener('input', function () { if (di.value === '' || isNaN(+di.value)) return; $('sh').value = Math.max(0, Math.min(4, Math.round(+di.value * 2) / 2)); update(); });
+    di.addEventListener('blur', function () { di.value = $('sh').value; });
   })();
   ['gap', 'sw', 'sd', 'sh', 'tw', 'tl', 'eave', 'peak'].forEach(function (i) { $(i).addEventListener('input', update); });
   var drag = null;
