@@ -477,3 +477,4 @@ a.ls-card * {
 .fr-sl-opts .fr-sl-field{text-shadow:-1px -1px 0 #fff,1px -1px 0 #fff,-1px 1px 0 #fff,1px 1px 0 #fff,0 -1px 0 #fff,0 1px 0 #fff,-1px 0 0 #fff,1px 0 0 #fff}
 
 .fr-toolkit-all{margin:var(--ls-space-sm) 0 0;text-align:center;font-weight:600}
+.fr-sl-opts .fr-sl-toggle{background:#fff}
