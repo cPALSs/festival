@@ -347,3 +347,7 @@ a.ls-card * {
 .fr-sl-c-gable .fr-sl-field{margin-top:1rem}
 .fr-sl-c-map .fr-sl-mapwrap{margin:0}
 @media (max-width:1100px){.fr-sl-pads{grid-template-columns:1fr}.fr-sl-c-stage,.fr-sl-c-deck,.fr-sl-c-map,.fr-sl-c-gap,.fr-sl-c-tent,.fr-sl-c-gable{grid-column:1;grid-row:auto}}
+
+.fr-sl #sl-wrap .fr-sl-views{position:absolute;left:.6rem;bottom:.6rem;margin:0;gap:.4rem;flex-wrap:nowrap;z-index:2}
+.fr-sl-views button svg{width:20px;height:20px;display:block;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.fr-sl #sl-wrap .fr-sl-views button{padding:.4rem;line-height:0;background:rgba(255,255,255,.92)}

@@ -5,13 +5,15 @@ crumb_parent: Toolkit
 crumb_parent_url: /toolkit
 ---
 
-**How to use it.** Drag to rotate the view. Click a chair on the seat map, then press **Seat view** to stand in that chair at eye level and look at the stage. Switch *Performers on* to **ground in front of the stage** to test lion dance and anything else that happens at floor level.
+**How to use it.** Drag to rotate the view. Click a chair on the seat map, then press the eye icon at the lower left of the 3D view to stand in that chair at eye level and look at the stage. Switch *Performers on* to **Ground** to test lion dance and anything else that happens at floor level.
 
 <div class="fr-sl" markdown="0">
-<div id="sl-wrap"><canvas id="sl-cv"></canvas></div>
-<div class="fr-sl-views" id="sl-views">
-  <button type="button" data-v="orbit" class="on">Orbit</button><button type="button" data-v="top">Top</button><button type="button" data-v="seat">Seat view (eye level)</button>
-</div>
+<div id="sl-wrap"><canvas id="sl-cv"></canvas>
+<div class="fr-sl-views" id="sl-views" role="group" aria-label="View">
+  <button type="button" data-v="orbit" class="on" title="Orbit view" aria-label="Orbit view"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4 7.5v9L12 21l8-4.5v-9L12 3Z"/><path d="M4 7.5 12 12l8-4.5M12 12v9"/></svg></button>
+  <button type="button" data-v="top" title="Top view" aria-label="Top view"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M4 9h16M12 9v11"/></svg></button>
+  <button type="button" data-v="seat" title="Seat view (eye level)" aria-label="Seat view (eye level)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.6-6.5 10-6.5S22 12 22 12s-3.6 6.5-10 6.5S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg></button>
+</div></div>
 <div class="fr-sl-pads">
 <div class="fr-sl-c fr-sl-c-stage">
   <div class="fr-sl-pad fr-sl-pad-stagebox"><div class="fr-sl-padtitle">Stage</div>
