@@ -32,7 +32,7 @@ plugins:
 exclude:
   - _site
 
-# Default social share image (1024×536, site-width OG)
+# Default social share image (1200×630, from a screenshot supplied by Bao 2026-12-17)
 defaults:
   - scope:
       path: ""
