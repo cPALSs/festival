@@ -411,3 +411,8 @@ a.ls-card * {
 
 .fr-sl-mv{position:absolute;left:50%;top:6px;transform:translateX(-50%);width:26px;height:26px;border-radius:50%;background:#fff;border:2px solid #c0392b;display:flex;align-items:center;justify-content:center;cursor:move;touch-action:none;z-index:3;box-sizing:border-box}
 .fr-sl-mv svg{width:16px;height:16px;fill:none;stroke:#c0392b;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+
+.fr-sl-gstack{display:flex;flex-direction:column;gap:.55rem}
+.fr-sl-gstack .fr-sl-padbox{flex:none;height:130px;width:100%;box-sizing:border-box}
+.fr-sl-gstack .fr-sl-padbox svg{width:100%;height:100%;display:block}
+.fr-sl-gstack .fr-sl-padw{margin:0}
