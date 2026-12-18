@@ -24,7 +24,7 @@ Before you pay for a tent, a stage, and 300 chairs, check who can see the show. 
   <label>Peak height: <b id="v-pk"></b><input id="peak" type="range" min="10" max="24" step="0.5" value="15"></label>
   <label>Performers on: <select id="pon"><option value="stage">The stage deck</option><option value="ground">Ground in front of the stage</option></select></label>
   <label>Performer height: <b id="v-ph"></b><input id="ph" type="range" min="4" max="14" step="0.5" value="6"></label>
-  <label>Eye height: <select id="eye"><option value="3.75">Seated (3.75 ft)</option><option value="5.5">Standing (5.5 ft)</option></select></label>
+  <div class="fr-sl-field">Eye height <input type="hidden" id="eye" value="3.75"><span class="fr-sl-toggle" id="eye-tg" role="group" aria-label="Eye height"><button type="button" class="on" data-v="3.75" aria-pressed="true">Sitting</button><button type="button" data-v="5.5" aria-pressed="false">Standing</button></span></div>
   <label>Your row: <b id="v-row"></b><input id="row" type="range" min="0" max="19" step="1" value="9"></label>
   <label>Your chair, left to right: <b id="v-chair"></b><input id="chair" type="range" min="0" max="17" step="1" value="13"></label>
 </div>

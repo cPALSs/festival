@@ -292,3 +292,8 @@ a.ls-card * {
 .fr-sl-key span { display: inline-block; width: 0.7rem; height: 0.7rem; border-radius: 2px; margin: 0 0.3rem 0 0.9rem; }
 .fr-sl-key span:first-child { margin-left: 0; }
 .fr-sl-sep { width: 1px; background: var(--ls-border, #ccc); margin: 0 0.25rem; }
+
+.fr-sl-field{display:flex;flex-direction:column;gap:.25rem;font-size:.9rem}
+.fr-sl-toggle{display:inline-flex;border:1px solid var(--line,#d9d3c7);border-radius:999px;overflow:hidden;align-self:flex-start}
+.fr-sl-toggle button{font:inherit;padding:.35rem .9rem;border:0;background:transparent;color:inherit;cursor:pointer}
+.fr-sl-toggle button.on{background:var(--ink,#2b2118);color:#fff}

@@ -213,6 +213,13 @@
       document.querySelectorAll('#sl-views button').forEach(function (o) { o.classList.toggle('on', o === b); });
     });
   });
+  var tg = $('eye-tg');
+  tg.addEventListener('click', function (e) {
+    var b = e.target.closest('button'); if (!b) return;
+    $('eye').value = b.getAttribute('data-v');
+    [].forEach.call(tg.children, function (x) { var on = x === b; x.classList.toggle('on', on); x.setAttribute('aria-pressed', on); });
+    update();
+  });
   ['gap', 'sw', 'sd', 'sh', 'tw', 'tl', 'eave', 'peak', 'pon', 'ph', 'eye', 'row', 'chair'].forEach(function (i) { $(i).addEventListener('input', update); });
   var drag = null;
   cv.addEventListener('pointerdown', function (e) { drag = [e.clientX, e.clientY]; cv.setPointerCapture(e.pointerId); });
