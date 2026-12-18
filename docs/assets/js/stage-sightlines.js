@@ -88,7 +88,7 @@
     if (+cs.value > perRow - 1) cs.value = perRow - 1;
     P.r = +rs.value; P.ci = +cs.value;
     P.x = RXs[P.ci]; P.d = FIRST_ROW + P.r * ROW_PITCH;
-    sizeRect($('rect-stage'), P.sw / 60, P.sd / 40); sizeRect($('rect-tent'), P.tw / 60, P.tl / 100);
+    sizeRect($('rect-stage'), P.sw / 60, P.sd / 40);
     $('v-gap').textContent = P.g + ' ft'; $('v-sw').textContent = P.sw + ' ft'; $('v-sd').textContent = P.sd + ' ft';
     $('v-sh').textContent = P.sh + ' ft'; $('v-tw').textContent = P.tw + ' ft'; $('v-tl').textContent = P.tl + ' ft';
     $('v-ev').textContent = P.ev + ' ft'; $('v-pk').textContent = P.pk + ' ft';
