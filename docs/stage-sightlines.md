@@ -31,7 +31,7 @@ crumb_parent_url: /toolkit
 </div>
 <div class="fr-sl-c fr-sl-c-deck">
   <div class="fr-sl-pad"><div class="fr-sl-padtitle">&nbsp;</div>
-    <label class="fr-sl-padw"><span>Stage deck height</span> <b id="v-sh"></b><input id="sh" type="range" min="0" max="8" step="0.5" value="4"></label>
+    <label class="fr-sl-padw"><span>Stage deck height</span> <b id="v-sh"></b><input id="sh" type="range" min="0" max="4" step="0.5" value="4"></label>
     <div class="fr-sl-field">Performers on <input type="hidden" id="pon" value="stage"><span class="fr-sl-toggle" id="pon-tg" role="group" aria-label="Performers on"><button type="button" class="on" data-v="stage" aria-pressed="true">Stage</button><button type="button" data-v="ground" aria-pressed="false">Ground</button></span></div></div>
 </div>
 <div class="fr-sl-c fr-sl-c-map">
