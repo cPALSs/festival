@@ -291,3 +291,4 @@ a.ls-card * {
 .fr-sl-key { font-size: 0.85rem; margin: 0; }
 .fr-sl-key span { display: inline-block; width: 0.7rem; height: 0.7rem; border-radius: 2px; margin: 0 0.3rem 0 0.9rem; }
 .fr-sl-key span:first-child { margin-left: 0; }
+.fr-sl-sep { width: 1px; background: var(--ls-border, #ccc); margin: 0 0.25rem; }

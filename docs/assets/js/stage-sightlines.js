@@ -33,11 +33,11 @@
 
   var P = {}, chairs = [], perfs = [], rows = 1, perRow = 2, RXs = [];
 
-  function label(txt) {
+  function label(txt, color) {
     var c = document.createElement('canvas'); c.width = 160; c.height = 72;
     var x = c.getContext('2d'); x.lineJoin = 'round'; x.lineWidth = 8; x.strokeStyle = 'rgba(255,255,255,0.95)';
     x.font = 'bold 44px system-ui,sans-serif'; x.textAlign = 'center'; x.textBaseline = 'middle'; x.strokeText(txt, 80, 38);
-    x.fillStyle = '#111'; x.font = 'bold 44px system-ui,sans-serif'; x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillText(txt, 80, 38);
+    x.fillStyle = color || '#111'; x.font = 'bold 44px system-ui,sans-serif'; x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillText(txt, 80, 38);
     var t = new THREE.CanvasTexture(c);
     var s = new THREE.Sprite(new THREE.SpriteMaterial({ map: t, depthTest: false, transparent: true }));
     s.scale.set(8.5, 3.8, 1); s.renderOrder = 10; return s;
@@ -159,6 +159,9 @@
     dim([-hw, 0.3, z1 + 3], [hw, 0.3, z1 + 3], P.tw + "'", 1.8);
     dim([m * hw, 0, z0], [m * hw, P.ev, z0], P.ev + "'", 0);
     dim([0, 0, z0], [0, P.pk, z0], P.pk + "'", 0);
+    var top = Math.max(P.sh, 0) + 2.5;
+    [['A', -sx, -0], ['B', sx, 0], ['C', sx, -P.sd], ['D', -sx, -P.sd]].forEach(function (c) { var l = label(c[0], '#c0392b'); l.scale.set(12, 5.3, 1); l.position.set(c[1], top, c[2]); dimG.add(l); });
+    [['E', -hw, z0], ['F', hw, z0], ['G', hw, z1], ['H', -hw, z1]].forEach(function (c) { var l = label(c[0], '#c0392b'); l.scale.set(12, 5.3, 1); l.position.set(c[1], 2.5, c[2]); dimG.add(l); });
   }
   function buildPerfs() {
     clear(perfG);
@@ -186,7 +189,7 @@
   }
   function view(v) {
     curView = v;
-    [].forEach.call(document.querySelectorAll('#sl-views button'), function (b) { b.classList.toggle('on', b.dataset.v === v); });
+    [].forEach.call(document.querySelectorAll('#sl-views button'), function (b) { b.classList.toggle('on', !b.dataset.az && b.dataset.v === v); });
     var seat = v === 'seat'; eyeM.visible = !seat; dimG.visible = !seat; if (ray) ray.visible = !seat;
     cam.fov = seat ? 70 : 50; cam.near = seat ? 0.1 : 0.5; cam.updateProjectionMatrix();
     var mid = P.g / 2 + P.tl / 2 - P.sd / 2;
@@ -199,7 +202,9 @@
   [].forEach.call(document.querySelectorAll('#sl-views button'), function (b) {
     b.addEventListener('click', function () {
       if (b.dataset.v === 'seat') { lyaw = -Math.atan2(0 - P.x, P.g + P.d + 12); lpitch = 0.12; }
+      if (b.dataset.az) { az = +b.dataset.az; el = 0.42; dist = 135; }
       view(b.dataset.v);
+      document.querySelectorAll('#sl-views button').forEach(function (o) { o.classList.toggle('on', o === b); });
     });
   });
   ['gap', 'sw', 'sd', 'sh', 'tw', 'tl', 'eave', 'peak', 'ori', 'pon', 'ph', 'eye', 'row', 'chair'].forEach(function (i) { $(i).addEventListener('input', update); });
