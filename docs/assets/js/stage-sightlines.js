@@ -78,6 +78,7 @@
   /* Gable end to scale (3.6 px per foot): width, eave and peak. */
   function drawGable() {
     var k = 3.6, base = 124, cx = 110, hw = P.tw / 2 * k, ev = base - P.ev * k, pk = base - P.pk * k;
+    var dh = P.sh * k, dw = P.sw * k; $('deck-rect').setAttribute('x', cx - dw / 2); $('deck-rect').setAttribute('width', dw); $('deck-rect').setAttribute('y', 20 - dh); $('deck-rect').setAttribute('height', dh);
     $('gable-poly').setAttribute('points', [[cx - hw, base], [cx - hw, ev], [cx, pk], [cx + hw, ev], [cx + hw, base]].map(function (q) { return q.join(','); }).join(' '));
   }
   /* Stage and tent rectangles share one scale (2.2 px per foot), so they compare true to size. */

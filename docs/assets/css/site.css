@@ -383,3 +383,11 @@ a.ls-card * {
 
 .fr-sl #sl-wrap .fr-sl-opts{position:absolute;right:.6rem;bottom:.6rem;display:flex;gap:.6rem;z-index:2}
 .fr-sl-opts .fr-sl-field{background:rgba(255,255,255,.92);padding:.35rem .5rem;border-radius:8px;font-size:.75rem;align-items:center;gap:.2rem}
+
+.fr-sl-gcol{flex:1;display:flex;flex-direction:column;gap:.4rem;min-width:0}
+.fr-sl-gcol .fr-sl-padbox{flex:none}
+.fr-sl-gablebody .fr-sl-gcol .fr-sl-deckbox{height:34px}
+.fr-sl-gcol .fr-sl-deckbox svg{width:100%;height:100%;display:block}
+.fr-sl-gcol .fr-sl-padw{margin:0}
+.fr-sl-c-gable{grid-row:1}
+.fr-sl-gablebody .fr-sl-padd{align-self:flex-start;height:130px}
