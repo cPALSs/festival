@@ -334,3 +334,5 @@ a.ls-card * {
 .fr-sl-padw input,.fr-sl-gap input{flex:0 0 100%}
 .fr-sl-grid label{flex-direction:row;flex-wrap:wrap;align-items:baseline;column-gap:.4rem}
 .fr-sl-grid label input[type=range]{flex:0 0 100%}
+.fr-sl-pads{flex-direction:column;align-items:flex-start;gap:.75rem}
+.fr-sl-row{display:flex;flex-wrap:wrap;gap:1.25rem 2rem;align-items:flex-start}
