@@ -327,3 +327,6 @@ a.ls-card * {
 .fr-sl-gap{display:flex;flex-direction:column;gap:.15rem;font-size:.85rem;width:calc(320px - 44px - .6rem);box-sizing:border-box;margin-right:0}
 .fr-sl-gap b{font-weight:600}
 .fr-sl-gap input{width:100%}
+#rect-stage{max-width:100%}
+.fr-sl-pad-stagebox .fr-sl-padbox{height:calc(40 * 2.2px + 2px)}
+.fr-sl-pad-tentbox .fr-sl-padbox{height:calc(100 * 2.2px + 2px)}

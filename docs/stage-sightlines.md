@@ -14,12 +14,12 @@ crumb_parent_url: /toolkit
 </div>
 <div class="fr-sl-pads">
 <div class="fr-sl-col">
-  <div class="fr-sl-pad"><div class="fr-sl-padtitle">Stage</div>
+  <div class="fr-sl-pad fr-sl-pad-stagebox"><div class="fr-sl-padtitle">Stage</div>
     <label class="fr-sl-padw fr-sl-padw-stage">Width <b id="v-sw"></b><input id="sw" type="range" min="16" max="60" step="2" value="32"></label>
     <div class="fr-sl-padbody"><div class="fr-sl-padbox"><div class="fr-sl-rect fr-sl-rect-stage" id="rect-stage"></div></div>
     <label class="fr-sl-padd">Depth <b id="v-sd"></b><input id="sd" type="range" min="12" max="40" step="2" value="24" orient="vertical"></label></div></div>
   <label class="fr-sl-gap fr-sl-padw-stage">Gap, stage to tent <b id="v-gap"></b><input id="gap" type="range" min="0" max="40" step="1" value="20"></label>
-  <div class="fr-sl-pad"><div class="fr-sl-padtitle">Tent</div>
+  <div class="fr-sl-pad fr-sl-pad-tentbox"><div class="fr-sl-padtitle">Tent</div>
     <label class="fr-sl-padw fr-sl-padw-stage">Width <b id="v-tw"></b><input id="tw" type="range" min="20" max="60" step="2" value="40"></label>
     <div class="fr-sl-padbody"><div class="fr-sl-padbox"><div class="fr-sl-rect fr-sl-rect-tent" id="rect-tent"></div></div>
     <label class="fr-sl-padd">Length <b id="v-tl"></b><input id="tl" type="range" min="20" max="100" step="2" value="60" orient="vertical"></label></div></div>

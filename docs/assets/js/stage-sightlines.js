@@ -78,7 +78,8 @@
     var k = 3.6, base = 124, cx = 110, hw = P.tw / 2 * k, ev = base - P.ev * k, pk = base - P.pk * k;
     $('gable-poly').setAttribute('points', [[cx - hw, base], [cx - hw, ev], [cx, pk], [cx + hw, ev], [cx + hw, base]].map(function (q) { return q.join(','); }).join(' '));
   }
-  function sizeRect(el, fw, fd) { el.style.width = (fw * 100) + '%'; el.style.height = (fd * 100) + '%'; }
+  /* Stage and tent rectangles share one scale (2.2 px per foot), so they compare true to size. */
+  function sizeRect(el, w, d) { el.style.width = (w * 2.2) + 'px'; el.style.height = (d * 2.2) + 'px'; }
   function read() {
     P = {
       g: +$('gap').value, sw: +$('sw').value, sd: +$('sd').value, sh: +$('sh').value,
@@ -93,8 +94,8 @@
     if (+cs.value > perRow - 1) cs.value = perRow - 1;
     P.r = +rs.value; P.ci = +cs.value;
     P.x = RXs[P.ci]; P.d = FIRST_ROW + P.r * ROW_PITCH;
-    drawGable(); sizeRect($('rect-tent'), P.tw / 60, P.tl / 100);
-    sizeRect($('rect-stage'), P.sw / 60, P.sd / 40);
+    drawGable(); sizeRect($('rect-tent'), P.tw, P.tl);
+    sizeRect($('rect-stage'), P.sw, P.sd);
     $('v-gap').textContent = P.g + ' ft'; $('v-sw').textContent = P.sw + ' ft'; $('v-sd').textContent = P.sd + ' ft';
     $('v-sh').textContent = P.sh + ' ft'; $('v-tw').textContent = P.tw + ' ft'; $('v-tl').textContent = P.tl + ' ft';
     $('v-ev').textContent = P.ev + ' ft'; $('v-pk').textContent = P.pk + ' ft';
