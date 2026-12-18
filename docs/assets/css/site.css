@@ -330,3 +330,7 @@ a.ls-card * {
 #rect-stage{max-width:100%}
 .fr-sl-pad-stagebox .fr-sl-padbox{height:calc(40 * 2.2px + 2px)}
 .fr-sl-pad-tentbox .fr-sl-padbox{height:calc(100 * 2.2px + 2px)}
+.fr-sl-pad label.fr-sl-padw,.fr-sl-gap{flex-direction:row;flex-wrap:wrap;align-items:baseline;column-gap:.4rem}
+.fr-sl-padw input,.fr-sl-gap input{flex:0 0 100%}
+.fr-sl-grid label{flex-direction:row;flex-wrap:wrap;align-items:baseline;column-gap:.4rem}
+.fr-sl-grid label input[type=range]{flex:0 0 100%}
