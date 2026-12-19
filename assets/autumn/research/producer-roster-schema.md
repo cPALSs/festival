@@ -9,6 +9,6 @@ replacement: ../research/producer-roster-schema.md
 
 # Moved
 
-This schema is now **[Event Producer Roster](../research/producer-roster-schema.md)** (`season-producer-roster`).
+This schema is now **[Event Producer Roster](producer-roster-schema.md)** (`season-producer-roster`).
 
 The roster covers **LNY + Autumn event POCs** and **Network event producers** — not Autumn-only.

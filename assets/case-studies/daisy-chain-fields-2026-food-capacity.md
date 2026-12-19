@@ -51,7 +51,7 @@ Keep [Market Modeling](https://github.com/cPALSs/cPALSs/blob/main/Programs/Lunar
 
 ## Related
 
-- [LNY 2026 food curation backtest](./lny-2026-food-curation-backtest.md) — opposite error (oversupply)
+- [LNY 2026 food curation backtest](lny-2026-food-curation-backtest.md) — opposite error (oversupply)
 - [Food Vendor Sizing Analysis](../../../../Programs/Lunar%20New%20Year/2026/Business%20Development/Research/Food%20Vendor%20Sizing%20Analysis.md)
 
 *Last updated: August 2026*
