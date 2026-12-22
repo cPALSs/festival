@@ -3,7 +3,8 @@
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-{% seo %}
+    <title>{% if page.title and page.url != '/' %}{{ page.title | escape }} — {{ site.title | escape }}{% else %}{{ site.title | escape }}{% endif %}</title>
+{% seo title=false %}
     <meta name="theme-color" content="#8c2328">
     <link rel="stylesheet" href="{{ '/vendor/lsds/fonts/metropolis.css' | relative_url }}">
     <link rel="stylesheet" href="{{ '/vendor/lsds/lsds.css' | relative_url }}">
