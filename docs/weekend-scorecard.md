@@ -28,7 +28,9 @@ The decision engines hold the reasoning behind each scale; the scorecard below t
 
 ## How it works (Lunar New Year)
 
-Each candidate weekend, from two weeks before Tết to three weeks after, gets a 0–5 score per factor (higher is better). Weights run 0–5 per factor, and the total is the percent of the maximum. A factor with no data for a weekend is left out of that weekend's total instead of counting as zero.
+Each candidate weekend, from two weeks before Tết to three weeks after, gets a 0–5 score per factor (higher is better). Weekends count from the Saturday on or after Tết.
+
+**Which Tết date.** Each season file's Tết date follows Vietnam's lunar calendar (new moon reckoned at UTC+7). From 2006 to 2046, Vietnam and China (UTC+8) disagree only twice, both times because the new moon falls between 11 PM and midnight in Vietnam: 2007 (Tết Sat Feb 17, Chinese New Year Sun Feb 18) and 2030 (Tết Sat Feb 2, Chinese New Year Sun Feb 3). Both Tết dates are Saturdays, so the Tết weekend is the same either way. Communities in California celebrate on the date from Asia's calendars. Working out the new moon in Pacific time instead would put the date a day early in most years, so don't compute it locally. Weights run 0–5 per factor, and the total is the percent of the maximum. A factor with no data for a weekend is left out of that weekend's total instead of counting as zero.
 
 | Factor | What it rewards |
 |--------|-----------------|
