@@ -1,15 +1,20 @@
-/* Stage and tent sightlines: 3D planning model (three.js r128, loaded by the page). Units: feet.
+/* Stage and tent sightlines: 3D planning model (three.js, served from docs/vendor/three). Units: feet.
    Axes: x = left/right, y = up, z = away from the stage front toward the audience (stage sits at negative z). */
+import * as THREE from '../../vendor/three/three.module.min.js';
+
+// The colors and light levels below were tuned without color management, so keep it off.
+THREE.ColorManagement.enabled = false;
+
 (function () {
-  if (!window.THREE) { var o = document.getElementById('sl-out'); if (o) o.textContent = 'The 3D library did not load. Check your connection and reload.'; return; }
   var $ = function (i) { return document.getElementById(i); };
   var cv = $('sl-cv'), wrap = $('sl-wrap');
   var R = new THREE.WebGLRenderer({ canvas: cv, antialias: true, alpha: true });
+  R.outputColorSpace = THREE.LinearSRGBColorSpace;
   R.setPixelRatio(Math.min(2, window.devicePixelRatio || 1));
   var S = new THREE.Scene();
   var cam = new THREE.PerspectiveCamera(50, 1, 0.5, 800);
-  S.add(new THREE.AmbientLight(0xffffff, 0.9));
-  var dl = new THREE.DirectionalLight(0xffffff, 0.4); dl.position.set(40, 80, 60); S.add(dl);
+  S.add(new THREE.AmbientLight(0xffffff, 0.9 * Math.PI));
+  var dl = new THREE.DirectionalLight(0xffffff, 0.4 * Math.PI); dl.position.set(40, 80, 60); S.add(dl);
 
   var ROW_PITCH = 3, FIRST_ROW = 2, CHAIR_PITCH = 1.75, AISLE = 5, HR = 0.4, HY = 4.0, MAX_CHAIRS = 1800;
   var ground = new THREE.Mesh(new THREE.PlaneGeometry(400, 400), new THREE.MeshBasicMaterial({ color: 0x8a8f98, transparent: true, opacity: 0.12, side: THREE.DoubleSide }));

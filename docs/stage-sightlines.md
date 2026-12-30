@@ -52,6 +52,5 @@ image: /assets/images/og-stage-sightlines.png
   </div>
 </div>
 </div>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
-<script src="{{ '/assets/js/stage-sightlines.js' | relative_url }}" defer></script>
+<script src="{{ '/assets/js/stage-sightlines.js' | relative_url }}" type="module"></script>
 </div>
